@@ -12,6 +12,11 @@ VERSION = 1
 # Mismos nombres que usa la página del catálogo.
 TEMAS = {"cat": "Trombosis y cáncer", "ici": "ICI y terapias dirigidas", "cpnm": "CPNM",
          "anticoag": "Anticoagulación", "etev": "Otra ETEV / arterial", "guia": "Guías y consensos"}
+CATEGORIAS = {"tep": "TEP", "tvp": "TVP y síndrome postrombótico", "cancer": "Trombosis y cáncer",
+              "anticoagulantes": "Anticoagulantes y sangrado", "profilaxis": "Profilaxis y perioperatorio",
+              "trombofilia": "Trombofilia, NMP y causas inusuales", "embarazo": "Embarazo y hormonas",
+              "arterial": "Trombosis arterial e ictus"}
+SUBTEMAS = {"cpnm": "CPNM", "ici": "ICI y terapias dirigidas"}  # se deducen de temas
 TEXTOS = ["titular", "cita", "diseno", "n", "dato", "mensaje", "ojo", "nota", "doi"]
 RELEVANCIA = {"alta", "media-alta", "media", "baja"}
 FUENTE = {"abstract", "titulo", "sin-abstract", "secundaria"}
@@ -29,7 +34,7 @@ def leer(ruta):
 def articulo(doc, errores):
     i, d = doc["id"], doc["data"]
     def error(m): errores.append(f"artículo {i}: {m}")
-    conocidos = set(TEXTOS) | OMITIDOS | {"pmid", "revision", "imprescindible", "orden", "relevancia", "fuente", "temas"}
+    conocidos = set(TEXTOS) | OMITIDOS | {"pmid", "revision", "imprescindible", "orden", "relevancia", "fuente", "temas", "categorias"}
     if set(d) - conocidos:
         error(f"campos nuevos sin describir: {sorted(set(d) - conocidos)}")
     pmid = d.get("pmid") or ""
@@ -43,8 +48,14 @@ def articulo(doc, errores):
     if d.get("fuente") not in FUENTE: error(f"fuente desconocida: {d.get('fuente')}")
     temas = d.get("temas") or []
     if not temas or set(temas) - set(TEMAS): error(f"temas no válidos: {temas}")
+    cats = d.get("categorias") or []
+    if not isinstance(cats, list) or set(cats) - set(CATEGORIAS) or len(cats) > 3 or len(set(cats)) != len(cats):
+        error(f"categorias no válidas: {cats}"); cats = []
+    subtemas = [t for t in SUBTEMAS if t in temas]
+    if cats and subtemas and "cancer" not in cats: error("lleva cpnm o ici, pero no la categoría cancer")
     sale = {"id": i, "pmid": pmid, "revision": d.get("revision"), "imprescindible": d.get("imprescindible"),
-            "orden": d.get("orden"), "relevancia": d.get("relevancia"), "fuente": d.get("fuente"), "temas": temas}
+            "orden": d.get("orden"), "relevancia": d.get("relevancia"), "fuente": d.get("fuente"), "temas": temas,
+            "categorias": cats, "subtemas": subtemas, "guia": "guia" in temas}
     for c in TEXTOS:
         v = d.get(c)
         if v is not None and not isinstance(v, str): error(f"{c} no es texto")
@@ -79,7 +90,10 @@ def main():
     n = collections.Counter(x["revision"] for x in arts)
     for r in revs: r["total"] = n[r["fecha"]]
     ahora = a.fecha or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    datos = {"version": VERSION, "generado": ahora, "temas": TEMAS, "revisiones": revs, "articulos": arts}
+    datos = {"version": VERSION, "generado": ahora, "temas": TEMAS, "categorias": CATEGORIAS,
+             "subtemas": SUBTEMAS, "revisiones": revs, "articulos": arts}
+    sin = [x["id"] for x in arts if not x["categorias"]]
+    if sin: print(f"AVISO: {len(sin)} artículos sin categorias: {sin}")
     if previo and {**previo, "generado": ahora} == datos:
         print("SIN CAMBIOS: el archivo se deja como estaba"); return 0
     tmp = a.salida + ".tmp"

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-12-30T21:10:02Z",
+ "generado": "2026-12-30T21:33:24Z",
  "temas": {
   "cat": "Trombosis y cáncer",
   "ici": "ICI y terapias dirigidas",
@@ -8,6 +8,20 @@
   "anticoag": "Anticoagulación",
   "etev": "Otra ETEV / arterial",
   "guia": "Guías y consensos"
+ },
+ "categorias": {
+  "tep": "TEP",
+  "tvp": "TVP y síndrome postrombótico",
+  "cancer": "Trombosis y cáncer",
+  "anticoagulantes": "Anticoagulantes y sangrado",
+  "profilaxis": "Profilaxis y perioperatorio",
+  "trombofilia": "Trombofilia, NMP y causas inusuales",
+  "embarazo": "Embarazo y hormonas",
+  "arterial": "Trombosis arterial e ictus"
+ },
+ "subtemas": {
+  "cpnm": "CPNM",
+  "ici": "ICI y terapias dirigidas"
  },
  "revisiones": [
   {
@@ -119,6 +133,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tep"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "PEITHO-3: la alteplasa intravenosa a dosis reducida no mejora los desenlaces a 30 días en el TEP de riesgo intermedio",
    "cita": "Sanchez O, Pereira H, Meneveau N, et al. Lancet. 2026 Dec 14 (ahead of print).",
    "diseno": "ECA multicéntrico doble ciego (58 hospitales, 10 países, incluida España)",
@@ -140,6 +159,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tep"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La fibrinólisis dirigida por catéter probablemente reduce la descompensación en el TEP de riesgo intermedio, sin beneficio demostrado en mortalidad",
    "cita": "Moreno-Mirón A, Moreno-Mirón JM, Rodríguez-Tapia BY, et al. Chest. 2026 Dec 22 (ahead of print).",
    "diseno": "Revisión sistemática y metaanálisis (7 ECA y 21 observacionales)",
@@ -161,6 +185,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "C-TRACT: el stent venoso ilíaco mejora la calidad de vida a 24 meses en el síndrome postrombótico moderado o grave",
    "cita": "Kahn SR, Vedantham S, Wang Y, et al. Circulation. 2026 Dec 8 (ahead of print).",
    "diseno": "ECA multicéntrico (29 centros de EE. UU.), análisis preespecificado de C-TRACT",
@@ -182,6 +211,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tep"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "BNP y troponina no son intercambiables para estratificar el TEP normotenso",
    "cita": "Molina B, Briceño W, Lago L, et al. Chest. 2026 Dec 29 (ahead of print).",
    "diseno": "Análisis secundario de cohorte prospectiva multicéntrica (PROTECT)",
@@ -203,6 +237,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "ToDay: un algoritmo con una sola pregunta clínica y dímero D descarta la TVP y evita casi la mitad de las ecografías",
    "cita": "Soon L, Clayton N, Morris NF, et al. Emerg Med J. 2026 Dec 29 (ahead of print).",
    "diseno": "Estudio prospectivo de manejo diagnóstico (2 urgencias de Canadá)",
@@ -224,6 +263,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "embarazo"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Anticoncepción solo con gestágeno: el inyectable triplica el riesgo de primera TEV; píldora y DIU no lo aumentan",
    "cita": "Cavadias I, Perol S, Bedrane L, et al. Res Pract Thromb Haemost. 2026;10(8):107062.",
    "diseno": "Revisión sistemática y metaanálisis",
@@ -245,6 +289,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "trombofilia"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "El déficit grave de alfa-1-antitripsina se asocia a más del triple de riesgo de TEV entre hermanos",
    "cita": "Andersson A, Ripa O, Pirouzifard M, et al. Res Pract Thromb Haemost. 2026;10(8):107067.",
    "diseno": "Cohorte nacional de hermanos (Suecia)",
@@ -266,6 +315,12 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "embarazo",
+    "tep"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "TEP en el embarazo: el alta precoz seleccionada no tuvo eventos graves, pero en solo 24 pacientes",
    "cita": "Vinson DR, Somers MJ, Akkad JH, et al. JAMA Netw Open. 2026;9(12):e2648998.",
    "diseno": "Cohorte retrospectiva (21 hospitales, California)",
@@ -289,6 +344,11 @@
     "anticoag",
     "etev"
    ],
+   "categorias": [
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": true,
    "titular": "Guía británica de TEV en enfermedad renal avanzada: apixabán y edoxabán son opciones con filtrado de 15-29, pero no en estadio 5 o diálisis en fase aguda",
    "cita": "Parker K, Power A, Bramham K, et al. BMC Nephrol. 2026;27(1).",
    "diseno": "Guía de práctica clínica (UK Kidney Association)",
@@ -311,6 +371,11 @@
     "etev",
     "anticoag"
    ],
+   "categorias": [
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "VTE-PREDICT funciona mal en mayores de 65 años para decidir la anticoagulación extendida",
    "cita": "Will VJ, Stalder O, Rodondi N, et al. Res Pract Thromb Haemost. 2026;10(8):107065.",
    "diseno": "Validación externa en cohorte prospectiva multicéntrica",
@@ -333,6 +398,11 @@
     "guia",
     "anticoag"
    ],
+   "categorias": [
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": true,
    "titular": "Consenso de la ESC: medir niveles de ACOD puede ayudar en situaciones seleccionadas, no de rutina",
    "cita": "Gouin-Thibault I, Shaw JR, Bidkeli B, et al. Eur Heart J Cardiovasc Pharmacother. 2026 Dec 17 (ahead of print).",
    "diseno": "Consenso clínico de expertos (ESC)",
@@ -354,6 +424,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Prevención primaria de la TEV: sigue sin haber un umbral de riesgo claro para indicar profilaxis",
    "cita": "Di Nisio M, Connors JM, Le Gal G, et al. J Thromb Haemost. 2026 Dec 21 (ahead of print).",
    "diseno": "Revisión narrativa",
@@ -376,6 +451,11 @@
     "guia",
     "anticoag"
    ],
+   "categorias": [
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": true,
    "titular": "Guía CHEST: revertir y reanudar la anticoagulación tras un sangrado mayor, siempre con recomendaciones condicionales",
    "cita": "Douketis JD, Connors JM, Keshavarz H, et al. Chest. 2026 Dec 22 (ahead of print).",
    "diseno": "Guía de práctica clínica (GRADE), American College of Chest Physicians",
@@ -397,6 +477,12 @@
    "temas": [
     "anticoag"
    ],
+   "categorias": [
+    "trombofilia",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Trombocitopenia inducida por heparina: menos trombosis con fondaparinux y menos mortalidad con ACOD, en datos observacionales",
    "cita": "Sah R, Hilli J, Doddareddy NP, et al. Thromb Res. 2026;267:109938.",
    "diseno": "Cohorte retrospectiva multinacional con emparejamiento (TriNetX)",
@@ -419,6 +505,12 @@
     "etev",
     "anticoag"
    ],
+   "categorias": [
+    "trombofilia",
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Tras cirugía cardiaca, la falta de recuperación plaquetaria al 6.º día se asocia a trombocitopenia inducida por heparina",
    "cita": "Kouanou AT, Gallant RC, Nazy I, et al. J Thromb Haemost. 2026 Dec 26 (ahead of print).",
    "diseno": "Cohorte retrospectiva unicéntrica (Canadá)",
@@ -440,6 +532,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La ecografía a pie de cama hecha por un internista entrenado detectó todas las TVP en un estudio pequeño",
    "cita": "Aleman Olivares E, Hernandez E, Cifelli Torrez MC, et al. J Clin Ultrasound. 2026 Dec 27 (ahead of print).",
    "diseno": "Estudio transversal de precisión diagnóstica",
@@ -461,6 +558,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tep"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Trombectomía mecánica en TEP de riesgo intermedio con contraindicación de fibrinólisis: mortalidad del 3,9% a 30 días",
    "cita": "Stortecky S, Jaber WA, Giri J, et al. J Soc Cardiovasc Angiogr Interv. 2026;5(12):105731.",
    "diseno": "Cohorte prospectiva no aleatorizada (PEERLESS)",
@@ -484,6 +586,15 @@
     "ici",
     "cat"
    ],
+   "categorias": [
+    "cancer",
+    "profilaxis"
+   ],
+   "subtemas": [
+    "cpnm",
+    "ici"
+   ],
+   "guia": false,
    "titular": "Amivantamab + lazertinib: la TEV se concentra en los primeros 4 meses y la profilaxis precoz parece reducirla",
    "cita": "Salem S, McCrae KR, Khorana AA. Blood Vessel Thromb Hemost. 2027;4(1):100237.",
    "diseno": "Revisión narrativa",
@@ -506,6 +617,12 @@
     "etev",
     "cat"
    ],
+   "categorias": [
+    "profilaxis",
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La profilaxis tras el alta no se asoció a menos TEV después de cirugía pancreática",
    "cita": "Vierra BM, Anteby R, Clancy T, et al. J Am Coll Surg. 2026 Dec 29 (ahead of print).",
    "diseno": "Cohorte retrospectiva (2 centros)",
@@ -527,6 +644,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "JAMA mide la incidencia de TEV tras el ingreso en centros de cuidados posagudos (cifras no accesibles)",
    "cita": "Shi S, Kim EG, Chung E, et al. JAMA. 2026 Dec 29 (ahead of print).",
    "diseno": "Carta de investigación; muestra de Medicare",
@@ -549,6 +671,11 @@
     "anticoag",
     "etev"
    ],
+   "categorias": [
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Tras un sangrado mayor, la evidencia observacional apoya reanudar la anticoagulación si persiste la indicación",
    "cita": "Li R, Carrier M, Siegal D. Semin Thromb Hemost. 2026 Dec 29 (ahead of print).",
    "diseno": "Revisión narrativa",
@@ -571,6 +698,12 @@
     "cat",
     "etev"
    ],
+   "categorias": [
+    "trombofilia",
+    "arterial"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La metformina se asocia a menor riesgo de trombosis arterial en pacientes mayores con policitemia vera o trombocitemia esencial y diabetes",
    "cita": "Stempel JM, Wang R, Shallis RM, et al. Blood Adv. 2026;10(24):8178-8185.",
    "diseno": "Cohorte retrospectiva SEER-Medicare",
@@ -592,6 +725,12 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "embarazo",
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La regla clínica LEFt combinada con un dímero D negativo permite excluir la trombosis venosa profunda en el embarazo sin ecografía",
    "cita": "Righini M, Robert-Ebadi H, Ter Haar SNM, et al. Blood. 2026 Dec 23 (ahead of print).",
    "diseno": "Estudio de manejo diagnóstico, prospectivo, multinacional (Suiza, Canadá, Países Bajos, Suecia)",
@@ -613,6 +752,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "trombofilia"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La endoteliopatía y la disfunción del eje FvW-ADAMTS13 podrían explicar la hipercoagulabilidad del síndrome VEXAS",
    "cita": "Hulshof AM, Groarke EM, Schneppenheim S, et al. Blood. 2026;148(26):3365-3374.",
    "diseno": "Cohorte observacional unicéntrica (NIH)",
@@ -634,6 +778,12 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tep",
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "El término \"alta sensibilidad\" en los test de dímero D carece de una definición analítica estandarizada, a diferencia de la troponina",
    "cita": "Mitsios JV, Francischetti IMB. J Thromb Haemost. 2026 Dec 21 (ahead of print).",
    "diseno": "Revisión narrativa",
@@ -656,6 +806,11 @@
     "guia",
     "etev"
    ],
+   "categorias": [
+    "trombofilia"
+   ],
+   "subtemas": [],
+   "guia": true,
    "titular": "La ISTH publica un consenso de expertos sobre el papel de los paneles multigénicos en el estudio de la trombofilia en la TEV",
    "cita": "Verstraete A, Spyropoulos AC, Bereczky Z, et al. J Thromb Haemost. 2026 Dec 23 (ahead of print).",
    "diseno": "Comunicado de consenso de expertos (SSC-ISTH)",
@@ -677,6 +832,12 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tep",
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Un estudio cualitativo internacional identifica qué desenlaces importan realmente a los pacientes con TEV, más allá de recurrencia y sangrado",
    "cita": "Duffett L, West C, Dubois S, et al. J Thromb Haemost. 2026 Dec 24 (ahead of print).",
    "diseno": "Estudio cualitativo (entrevistas semiestructuradas), 8 países",
@@ -699,6 +860,11 @@
     "cat",
     "etev"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Las supervivientes de cáncer de mama mantienen un riesgo de TEV un 68% mayor que la población general a largo plazo, con los taxanos como principal factor modificable",
    "cita": "Kang J, Jung W, Kim B, et al. Int J Cancer. 2026;159(12):2915-2927.",
    "diseno": "Cohorte nacional emparejada 1:3, Fine-Gray",
@@ -721,6 +887,13 @@
     "etev",
     "anticoag"
    ],
+   "categorias": [
+    "arterial",
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "En el ictus con cáncer activo, la anticoagulación reduce la recurrencia frente a la antiagregación, pero con más sangrado, TEV y mortalidad",
    "cita": "Ryan D, Truong T, Lutz MW, et al. J Neurol Sci. 2026;491:126173.",
    "diseno": "Cohorte retrospectiva unicéntrica con IPTW",
@@ -742,6 +915,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La tromboelastografía identifica un fenotipo hipercoagulable concordante con el Khorana score pero con discriminación limitada para TEV",
    "cita": "Tera Y, Bucciol R, Mwubaha C, et al. Am J Hematol. 2026.",
    "diseno": "Carta/registro (WiCTEG)",
@@ -763,6 +941,12 @@
    "temas": [
     "anticoag"
    ],
+   "categorias": [
+    "anticoagulantes",
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Los inhibidores de la vía del receptor androgénico podrían reducir la exposición a apixabán y rivaroxabán, sin confirmación clínica de mayor riesgo trombótico",
    "cita": "Rodriguez AR, Caíña López S, González Fernández T, et al. Ann Pharmacother. 2026.",
    "diseno": "Revisión narrativa",
@@ -784,6 +968,12 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tep",
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "El componente del complemento C9 se asocia a trombosis venosa y mejora la discriminación diagnóstica junto al dímero D",
    "cita": "Smith P, Kotol D, Farm M, et al. J Thromb Haemost. 2026.",
    "diseno": "Multicohorte, proteómica de afinidad + MS",
@@ -806,6 +996,12 @@
     "cat",
     "etev"
    ],
+   "categorias": [
+    "cancer",
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "El inicio de quimioterapia en las primeras 24h tras el PICC triplica el riesgo de trombosis asociada al catéter en cáncer de mama",
    "cita": "Wang P, Wang Z, He L, Liu W. Support Care Cancer. 2026;35(1).",
    "diseno": "Observacional multicéntrico (3 hospitales, China)",
@@ -828,6 +1024,12 @@
     "cat",
     "etev"
    ],
+   "categorias": [
+    "cancer",
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Modelos de predicción de TEV tras cirugía abdominopélvica oncológica: buena discriminación, defectos metodológicos generalizados",
    "cita": "Zhang Z, Wu H, Lawrence LTM, Zheng B, et al. J Gastrointest Cancer. 2026;57(1).",
    "diseno": "Revisión sistemática y metaanálisis (TRIPOD-SRMA)",
@@ -850,6 +1052,13 @@
     "cpnm",
     "etev"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "cpnm"
+   ],
+   "guia": false,
    "titular": "Amivantamab se asocia a 37% de TEV en primera línea de CPNM EGFR-mutado (metaanálisis en red)",
    "cita": "Petrelli F, Rossitto M, Parati MC, Borgonovo K, et al. Crit Rev Oncol Hematol. 2026;229:105762.",
    "diseno": "Revisión sistemática y metaanálisis en red de ECA",
@@ -871,6 +1080,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Supervivientes de cáncer infantil: más del doble de riesgo de TEV tardía que la población general",
    "cita": "Jesudas R, Wang L, Chen Y, Mirzaei S, et al. Blood Adv. 2026;10(23):7918-7925.",
    "diseno": "Cohorte (St Jude Lifetime Cohort Study) con controles comunitarios",
@@ -892,6 +1106,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "trombofilia"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Hematopoyesis clonal (JAK2/TET2) como factor asociado a TEV: revisión educativa ASH",
    "cita": "Potere N, Shaw JR, Xu Y. Hematology Am Soc Hematol Educ Program. 2026;2026(1):312-322.",
    "diseno": "Revisión educativa (ASH Education Program)",
@@ -913,6 +1132,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Los reservorios implantables (PORTs) muestran menos complicaciones que PICC y Hickman en oncología adulta",
    "cita": "Geniz-Rubio DJ, de la Torre-Montero JC, Díaz-Carrasco A, Arroyo-Rodríguez A. Semin Oncol Nurs. 2026;43(1):152434.",
    "diseno": "Revisión sistemática (síntesis narrativa, PRISMA/PROSPERO)",
@@ -935,6 +1159,12 @@
     "anticoag",
     "etev"
    ],
+   "categorias": [
+    "profilaxis",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Una sola infusión intravenosa de un inhibidor del factor XI es no inferior a la enoxaparina tras prótesis de rodilla (fase 2)",
    "cita": "Yuan H, Mao X, Jiang Z, et al. JAMA Surg. 2026:e265668.",
    "diseno": "ECA fase 2 abierto, controlado con enoxaparina, 19 centros de China",
@@ -956,6 +1186,13 @@
    "temas": [
     "ici"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "ici"
+   ],
+   "guia": false,
    "titular": "Inhibidores de JAK para toxicidad inmunomediada grave: 2 eventos tromboembólicos en 17 pacientes",
    "cita": "Osman A, Faleck D, Niec R, et al. Oncologist. 2026:oyag467.",
    "diseno": "Serie retrospectiva unicéntrica (MSKCC)",
@@ -978,6 +1215,12 @@
     "etev",
     "anticoag"
    ],
+   "categorias": [
+    "arterial",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "ACASA-TAVI: ACOD en monoterapia frente a AAS tras TAVI reduce la trombosis de velo",
    "cita": "Dodgson CS, Herstad J, Kløve SF, et al. JAMA. 2026;336(21):1922-1931.",
    "diseno": "ECA abierto con objetivos ciegos, 3 centros noruegos",
@@ -1000,6 +1243,13 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "anticoagulantes",
+    "profilaxis",
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Los inhibidores del factor XI reducen a la mitad la trombosis venosa asociada a catéter central en un ensayo de fase 2",
    "cita": "Zwicker JI, Kithcart AP, Kaplan J, et al. Lancet Haematol. 2026;13(12):e885-e895.",
    "diseno": "Ensayo de fase 2, aleatorizado, doble ciego, controlado con placebo (ROXI-CATH)",
@@ -1021,6 +1271,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La transfusión de hematíes, no los ESA, se asocia a mayor riesgo de trombosis venosa en cáncer",
    "cita": "Lee BH, Yu Y, Park J, et al. Ann Med. 2026;58(1):2716953.",
    "diseno": "Estudio de casos cruzados (case-crossover) de base poblacional, Corea del Sur",
@@ -1042,6 +1297,11 @@
    "temas": [
     "anticoag"
    ],
+   "categorias": [
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Los ACOD se asocian a menor riesgo de hepatocarcinoma que la warfarina en hepatopatía por VHC o alcohol",
    "cita": "Su YW, Pai YH, Hung YM, et al. Hepatol Int. 2026;20(6):1844-1855.",
    "diseno": "Cohorte retrospectiva emparejada por puntuación de propensión, Taiwán 2012-2021",
@@ -1063,6 +1323,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "trombofilia"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "El interferón alfa se asocia a menos eventos cardiovasculares mayores que la hidroxiurea en la policitemia vera",
    "cita": "Leiva O, Feder K, Patell R, Hobbs G. Eur J Haematol. 2026 Dec 1.",
    "diseno": "Cohorte retrospectiva multicéntrica de registro, emparejada por puntuación de propensión",
@@ -1084,6 +1349,12 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer",
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Modelo de predicción de riesgo de TVP asociada a PICC en cáncer: AUC 0,79 pero infrapotenciado",
    "cita": "Zhang J, Li C, Zhang H, et al. Asia Pac J Oncol Nurs. 2025;13:100839.",
    "diseno": "Revisión sistemática y metaanálisis + validación preliminar unicéntrica",
@@ -1106,6 +1377,12 @@
     "etev",
     "anticoag"
    ],
+   "categorias": [
+    "trombofilia",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Ensayo piloto de factibilidad: apixabán vs aspirina en profilaxis primaria en NMP JAK2+, sin eventos en 6 meses",
    "cita": "Kimpton M, Cerquozzi S, Toupin D, et al. Haematologica. 2026;111(12):4224-4226.",
    "diseno": "Ensayo piloto, prospectivo, abierto, aleatorizado, con evaluación ciega de eventos (NCT04243122)",
@@ -1127,6 +1404,11 @@
    "temas": [
     "anticoag"
    ],
+   "categorias": [
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Apixabán se asocia a menos sangrado que rivaroxabán en TEV general, sin diferencias en recurrencia",
    "cita": "Lenzi MC, Ozbay MB, Montenegro MV, et al. J Thromb Thrombolysis. 2026 Dec 1.",
    "diseno": "Metaanálisis (frecuentista + bayesiano) de comparaciones directas",
@@ -1149,6 +1431,12 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Los ACOD se asocian a menor hemorragia intracraneal que la HBPM en el TEV asociado a cáncer con metástasis cerebrales",
    "cita": "Mushtaq A, Ashruf O, Hergenrother S, et al. J Thromb Haemost. 2026 Nov 23 (online ahead of print).",
    "diseno": "Cohorte retrospectiva emparejada por puntuación de propensión (TriNetX, 2014-2024)",
@@ -1170,6 +1458,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "El D-dímero basal predice supervivencia y riesgo de CAT en el cáncer biliar irresecable",
    "cita": "Masumoto T, Ikezawa K, Kai Y, et al. Int J Clin Oncol. 2026 Nov 27 (online ahead of print).",
    "diseno": "Cohorte retrospectiva unicéntrica (abril 2017-marzo 2024)",
@@ -1191,6 +1484,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "trombofilia"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Impacto de la citorreducción en la trombosis de vena esplácnica asociada a neoplasias mieloproliferativas",
    "cita": "Tremblay D, Ko A, Chrysafi P, et al. Blood Adv. 2026;10(22):7476-7484.",
    "diseno": "Cohorte retrospectiva",
@@ -1212,6 +1510,13 @@
    "temas": [
     "ici"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "ici"
+   ],
+   "guia": false,
    "titular": "Revisión sobre trombosis en inmunoterapia tumoral y estrategias antitrombóticas anticáncer",
    "cita": "Wang R, Li X, Li JY, Hu Y. Biomark Res. 2026;14(1):174.",
    "diseno": "Revisión narrativa (181 referencias)",
@@ -1233,6 +1538,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "El COVID-19 casi duplica el riesgo de trombosis venosa en pacientes con cáncer tratados con bevacizumab, sin aumento significativo del riesgo arterial",
    "cita": "Migeon A, Laurent E, Chautard R, et al. PLoS One. 2026;21(11):e0362952.",
    "diseno": "Cohorte retrospectiva nacional francesa (TIC-TAC, 2019-2021)",
@@ -1254,6 +1564,12 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer",
+    "tep"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "El tratamiento domiciliario de la embolia pulmonar incidental en pacientes oncológicos es seguro cuando el cáncer es el único factor de riesgo presente",
    "cita": "Lübeck R, Weiss N, Hoffmann RT, Werth S. Thromb Res. 2026;266:109913.",
    "diseno": "Cohorte retrospectiva unicéntrica (Alemania, ene-2020 a jun-2024)",
@@ -1275,6 +1591,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La dasatinib se asocia a menor trombosis venosa pero mayor insuficiencia cardiaca que el imatinib en la leucemia mieloide crónica tratada a largo plazo",
    "cita": "Zureigat H, et al. Oncologist. 2026 Nov 18:oyag459.",
    "diseno": "Cohorte retrospectiva unicéntrica (Cleveland Clinic, 2007-2022)",
@@ -1296,6 +1617,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La recurrencia tras TEV provocado por un factor mayor transitorio alcanza el 19,7% a dos años y obliga a detener el ensayo antes de tiempo",
    "cita": "Eichinger S, Eischer L, Kaider A, Heinze G, Quehenberger P, Kyrle PA. Blood. 2026;148(20):2489-2496.",
    "diseno": "Cohorte prospectiva",
@@ -1317,6 +1643,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "trombofilia"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Sapablursen reduce la necesidad de flebotomías en policitemia vera dependiente de flebotomía",
    "cita": "Palmer JM, How J, Bose P, et al.; IMPRSSION investigators. Blood. 2026;148(20):2477-2488.",
    "diseno": "Ensayo aleatorizado fase 2a, abierto, multicéntrico",
@@ -1338,6 +1669,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "PEPPER: ensayo de aspirina, warfarina y rivaroxabán tras artroplastia de cadera o rodilla (cifras pendientes de verificar)",
    "cita": "Pellegrini VD Jr, Lambourne CA, Magder LS, et al.; PEPPER Trial Investigators. N Engl J Med. 2026;395(19):1896-1910.",
    "diseno": "Ensayo aleatorizado de no inferioridad (según listado de PubMed)",
@@ -1359,6 +1695,12 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer",
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "ASPIRE-GCT: protocolo de ensayo fase II de aspirina como tromboprofilaxis durante quimioterapia de tumores germinales avanzados",
    "cita": "Brown LC, McCormack MJ, Ruggeri A, et al. Future Oncol. 2026 Nov 14 (online ahead of print).",
    "diseno": "Protocolo de ensayo clínico fase II (sin resultados todavía)",
@@ -1380,6 +1722,12 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer",
+    "trombofilia"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "El Factor V Leiden y la mutación de la protrombina duplican o triplican el riesgo de trombosis asociada a cáncer, pero un metaanálisis no respalda el cribado genético universal",
    "cita": "Campello E, Boccatonda A, Furlan G, et al. Thromb Haemost. 2026 Nov 2 (online ahead of print).",
    "diseno": "Revisión sistemática y metaanálisis (PRISMA 2020) de estudios observacionales",
@@ -1402,6 +1750,12 @@
     "cat",
     "etev"
    ],
+   "categorias": [
+    "cancer",
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Gran cohorte (n=270.564) sobre incidencia y factores predictivos de TEV tras cirugía de cáncer de mama",
    "cita": "Knoedler SA, Fabi A, De Silva P, et al. Breast Cancer Res Treat. 2026 Nov 2;220(1):21.",
    "diseno": "Cohorte (diseño exacto no verificado)",
@@ -1423,6 +1777,12 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer",
+    "trombofilia"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Editorial: ¿debemos hacer cribado de trombofilia hereditaria en la trombosis asociada a cáncer?",
    "cita": "Bukhari S, Ujueta F, Bikdeli B. Thromb Haemost. 2026 Nov 4.",
    "diseno": "Editorial/comentario",
@@ -1445,6 +1805,12 @@
     "etev",
     "anticoag"
    ],
+   "categorias": [
+    "tep",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "El uso de heparina no fraccionada en la embolia pulmonar hospitalaria varía mucho entre países y es menos frecuente en pacientes con cáncer activo",
    "cita": "Vinson DR, Stubblefield WB, Casey SD, et al. Thromb Haemost. 2026 Nov 6 (online ahead of print).",
    "diseno": "Registro prospectivo multinacional (RIETE)",
@@ -1467,6 +1833,12 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Carta del registro COMMAND VTE-2 sobre factores de riesgo de TEV recurrente en cáncer activo en la era de los ACOD",
    "cita": "Nakamura K, Yamashita Y, Morimoto T, Ono K, Kimura T; COMMAND VTE Registry-2 Investigators. Eur J Intern Med. 2026 Nov 6:107272.",
    "diseno": "Carta (Letter), registro COMMAND VTE Registry-2",
@@ -1489,6 +1861,13 @@
     "cat",
     "ici"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "ici"
+   ],
+   "guia": false,
    "titular": "Un análisis de farmacovigilancia de la OMS identifica 19 fármacos antineoplásicos asociados a TEV, con nintedanib como señal nueva",
    "cita": "Da Silva A, Alexandre J, Bertoletti L, et al. Blood Vessel Thromb Hemost. 2026;3(4):100212.",
    "diseno": "Análisis de desproporcionalidad (farmacovigilancia, VigiBase-OMS)",
@@ -1511,6 +1890,13 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "profilaxis",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Un anticuerpo anti-factor XI (SHR-2004) muestra eficacia comparable al régimen estándar para prevenir TEV tras cirugía de cáncer de ovario",
    "cita": "Jiang G, Tang J, Zhao H, et al. Am J Hematol. 2026;101(11):2776-2785.",
    "diseno": "Ensayo fase 2, aleatorizado, abierto, control activo, multicéntrico (China)",
@@ -1533,6 +1919,13 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "profilaxis",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La apixabán reduce el riesgo de TEV de forma consistente en todas las clases de quimioterapia, en el análisis post hoc del ensayo AVERT",
    "cita": "Feng NL, Doering J, Wang TF, et al. Cancer Med. 2026;15(11):e72423.",
    "diseno": "Análisis post hoc de ensayo aleatorizado, doble ciego, controlado con placebo (AVERT)",
@@ -1555,6 +1948,13 @@
     "ici",
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "ici"
+   ],
+   "guia": false,
    "titular": "El score ESC discrimina mejor que CARDIOSOR el riesgo cardiovascular y de TEV con atezolizumab-bevacizumab en hepatocarcinoma",
    "cita": "Stefanini B, Rimassa L, Iavarone M, et al.; ARTE Study Group. Liver Int. 2026;46(11):e70909.",
    "diseno": "Cohorte multicéntrica italiana (registro ARTE), datos prospectivos analizados retrospectivamente",
@@ -1576,6 +1976,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Uno de cada diez pacientes con cáncer avanzado en cuidados paliativos desarrolla TEV en los primeros 90 días, con el cáncer de pulmón como principal factor de riesgo",
    "cita": "Luna-Benitez MC, Benavides-Cruz J, Borda-Restrepo DC, et al. Thromb J. 2026;24(1):100.",
    "diseno": "Cohorte retrospectiva multicéntrica (Bogotá, Colombia)",
@@ -1597,6 +2002,13 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer",
+    "profilaxis",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Un metaanálisis no halla beneficio claro de monitorizar el anti-factor Xa en la profilaxis con HBPM en cáncer",
    "cita": "Jang J, Zheng D, Nold T, et al. Blood Vessel Thromb Hemost. 2026;3(4):100206.",
    "diseno": "Metaanálisis (5 estudios)",
@@ -1618,6 +2030,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Los agentes estimulantes de la eritropoyesis no aumentan el riesgo trombótico en la anemia por cáncer y se asocian a mejor supervivencia",
    "cita": "Aibani R, Collins JE, Khan D, Safi S, Kamran A. Blood Vessel Thromb Hemost. 2026;3(4):100207.",
    "diseno": "Cohorte retrospectiva emparejada por puntuación de propensión (TriNetX)",
@@ -1639,6 +2056,13 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "cancer",
+    "profilaxis",
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La reconstrucción inmediata con implante tras mastectomía se asocia a menos TVP que la mastectomía sin reconstrucción inmediata",
    "cita": "Mokhtar J, Ha JY, Haddad J, Cetrulo CL Jr, Smadja DM, Lellouch AG. Blood Vessel Thromb Hemost. 2026;3(4):100208.",
    "diseno": "Cohorte emparejada por puntuación de propensión (TriNetX)",
@@ -1660,6 +2084,12 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "trombofilia",
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La oclusión venosa retiniana se asocia a mayor riesgo posterior de linfoma, proponiéndola como signo centinela paraneoplásico",
    "cita": "Chen KY, Chan HC, Chan CM, et al. Acta Ophthalmol. 2026 Oct 27 (online ahead of print).",
    "diseno": "Revisión sistemática y metaanálisis (PRISMA, PROSPERO)",
@@ -1682,6 +2112,13 @@
     "cpnm",
     "etev"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "cpnm"
+   ],
+   "guia": false,
    "titular": "Más del 40% de los ensayos con ITC en CPNM con reordenamiento génico no prevé anticoagulación protocolizada, dificultando comparar las tasas de TEV",
    "cita": "Citarella F, Fiorenti M, Fragale C, et al. Crit Rev Oncol Hematol. 2026 Oct 27 (online ahead of print).",
    "diseno": "Revisión sistemática de seguridad/reporting (no metaanálisis de incidencia)",
@@ -1703,6 +2140,12 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "anticoagulantes",
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Dosificar la heparina no fraccionada por peso ajustado reduce los aPTT supraterapéuticos en pacientes oncológicos con sobrepeso",
    "cita": "Eslaminejad S, Dai J, Toale KM. J Thromb Thrombolysis. 2026 Oct 30 (online ahead of print).",
    "diseno": "Proyecto de mejora de calidad unicéntrico (revisión retrospectiva de historias)",
@@ -1724,6 +2167,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "El riesgo de trombosis en gliomas de alto grado se concentra en los primeros meses y supera lo que predice la herramienta de riesgo habitual",
    "cita": "Jo J, Jin R, Kopp E, et al. Neuro Oncol. 2026 Oct 24 (online ahead of print).",
    "diseno": "Cohorte retrospectiva unicéntrica (2010-2023)",
@@ -1746,6 +2194,13 @@
     "ici",
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "ici"
+   ],
+   "guia": false,
    "titular": "Uno de cada 12 pacientes con cáncer ginecológico desarrolla tromboembolismo venoso durante la inmunoterapia con inhibidores de checkpoint",
    "cita": "Abdeen CS, Sciuva J, O'Connor RM, et al. Gynecol Oncol. 2026;215:1-6.",
    "diseno": "Cohorte retrospectiva unicéntrica",
@@ -1767,6 +2222,12 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer",
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La profilaxis extendida tras la resección de cáncer colorrectal apenas se prescribe, pese a una incidencia baja de TVP sintomática",
    "cita": "Baum J, Varney P, Hughes A, et al. J Surg Res. 2026;328:176-184.",
    "diseno": "Cohorte retrospectiva unicéntrica",
@@ -1789,6 +2250,12 @@
     "cat",
     "etev"
    ],
+   "categorias": [
+    "cancer",
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La profilaxis post-alta reduce TVP, EP y mortalidad tras cirugía de cáncer torácico, pero su uso real sigue siendo muy bajo",
    "cita": "Bitar ER, Hawkins A, Cummins KC, et al. J Am Coll Surg. 2026 Oct 13 (online ahead of print).",
    "diseno": "Cohorte retrospectiva (Epic Cosmos), emparejamiento por puntuación de propensión",
@@ -1811,6 +2278,12 @@
     "anticoag",
     "etev"
    ],
+   "categorias": [
+    "arterial",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Los inhibidores del factor XIa reducen la recurrencia de ictus isquémico sin aumentar claramente el sangrado mayor",
    "cita": "Katsanos AH, Shoamanesh A, Palaiodimou L, Sharma M, Tsivgoulis G. Neurology. 2026;107(7):e218521.",
    "diseno": "Revisión sistemática y metaanálisis de ECA",
@@ -1833,6 +2306,12 @@
     "etev",
     "cat"
    ],
+   "categorias": [
+    "tep",
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La EP hospitalaria incidental tiene mejor pronóstico a un mes que la sintomática; el cáncer se asocia a más mortalidad en ambas",
    "cita": "Jiang P, Fan J, Guan W, Cui Y, Zhang Z, He J, Mei F. Phlebology. 2026 Oct 18 (online ahead of print).",
    "diseno": "Cohorte retrospectiva unicéntrica",
@@ -1855,6 +2334,11 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "trombofilia"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La aspirina a dosis bajas reduce la trombosis pero duplica el sangrado en neoplasias mieloproliferativas JAK2+",
    "cita": "Vrotniakaite-Bajerciene K, Marx CE, Tritschler T, et al. J Thromb Haemost. 2026 Oct 17 (online ahead of print).",
    "diseno": "Revisión sistemática y metaanálisis (3 ECA + 7 observacionales)",
@@ -1876,6 +2360,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "SABR neoadyuvante antes de trombectomía de vena cava inferior en carcinoma renal: fase 2 exploratoria",
    "cita": "Hannan R, Lin L, Assadi R, et al. JAMA Oncol. 2026 Oct 15 (online ahead of print).",
    "diseno": "Ensayo clínico fase 2, no aleatorizado, unicéntrico",
@@ -1897,6 +2386,12 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tep",
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Revisión Cochrane sobre estatinas tras un primer episodio de ETEV (sin foco oncológico)",
    "cita": "Peroni HJ, Rico S, Escobar Liquitay CM, Garegnani L. Cochrane Database Syst Rev. 2026 Oct 16.",
    "diseno": "Revisión sistemática Cochrane",
@@ -1919,6 +2414,12 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "API-CAT: factores asociados a recurrencia de ETEV con apixabán extendido en CAT (sin datos disponibles)",
    "cita": "Mahé I, Chidiac J, Righini M, et al. JACC CardioOncol. 2026 Oct 15 (online ahead of print).",
    "diseno": "Análisis secundario de ensayo clínico (API-CAT)",
@@ -1940,6 +2441,12 @@
    "temas": [
     "anticoag"
    ],
+   "categorias": [
+    "arterial",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Revisión sobre el factor XI/XII en el ictus experimental y los ensayos clínicos de inhibidores del FXI",
    "cita": "Mencl S, Langhauser F, Kühne Escolà J, et al. Neurol Res Pract. 2026 Oct 16 (online ahead of print).",
    "diseno": "Revisión narrativa",
@@ -1962,6 +2469,12 @@
     "cat",
     "etev"
    ],
+   "categorias": [
+    "cancer",
+    "tep"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Marcadores inflamatorios sistémicos como posibles predictores de mortalidad en la EP asociada a cáncer",
    "cita": "Arslan Aksu E, Özdemir L, Gegin S, Özdemir B. Medicine (Baltimore). 2026 Oct 16;105(42):e51137.",
    "diseno": "Cohorte retrospectiva unicéntrica",
@@ -1983,6 +2496,12 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tep",
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La NGAL plasmática no predice de forma consistente el riesgo futuro de ETEV",
    "cita": "Eide NH, Morelli VM, Ueland T, Aukrust P, Brækkan SK, Hansen JB. J Thromb Haemost. 2026 Oct 17 (online ahead of print).",
    "diseno": "Casos y controles anidado en cohorte poblacional (Tromsø)",
@@ -2004,6 +2523,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Obesidad en trombosis asociada a cáncer: menos mortalidad, más sangrado",
    "cita": "Dubois-Silva Á, Barbagelata-López C, Bikdeli B, et al. Mayo Clin Proc. 2026;101(10):1687-1699.",
    "diseno": "Cohorte del registro RIETE",
@@ -2026,6 +2550,14 @@
     "cpnm",
     "ici"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "cpnm",
+    "ici"
+   ],
+   "guia": false,
    "titular": "Osimertinib: 15% de eventos trombóticos y peor supervivencia cuando aparecen",
    "cita": "Sánchez Cánovas M, López Robles J, Fernández Reino C, et al. Clin Transl Oncol. 2026.",
    "diseno": "Cohorte retrospectiva multicéntrica (SEOM)",
@@ -2048,6 +2580,12 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "ACOD frente a HBPM en trombosis asociada a cáncer: metaanálisis de casi 50.000 pacientes",
    "cita": "Kang W, Lam BPY, Lau RTL, et al. Drug Saf. 2026;49(10):1161-1180.",
    "diseno": "Revisión sistemática y metaanálisis (5 ECA + 16 cohortes)",
@@ -2070,6 +2608,14 @@
     "cpnm",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [
+    "cpnm"
+   ],
+   "guia": false,
    "titular": "Anticoagulación junto a inhibidores de EGFR o VEGF en adenocarcinoma de pulmón: sangrado similar",
    "cita": "Fusillo TF, Leader A, Mantha S, et al. J Thromb Haemost. 2026;24(10):3553-3563.",
    "diseno": "Cohorte retrospectiva unicéntrica",
@@ -2091,6 +2637,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Mutación KRAS y riesgo de ETEV en cáncer colorrectal",
    "cita": "Wheler J, Troelsen FS, Vágó EK, et al. J Thromb Haemost. 2026.",
    "diseno": "Cohorte poblacional (registros daneses)",
@@ -2112,6 +2663,11 @@
    "temas": [
     "anticoag"
    ],
+   "categorias": [
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Anticuerpos anti-FXI/FXIa amrecibart y cenvacibart: primeros datos en humanos",
    "cita": "Chalothorn D, Kithcart AP, Marin E, et al. Blood. 2026;148(15):1867-1879.",
    "diseno": "Estudio traslacional y fase 1",
@@ -2134,6 +2690,12 @@
     "cat",
     "etev"
    ],
+   "categorias": [
+    "cancer",
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Cribado de cáncer oculto guiado por sospecha clínica tras trombosis venosa de pierna",
    "cita": "Appelboom Y, Luu IHY, Swillens A, et al. J Thromb Haemost. 2026;24(10):3669-3678.",
    "diseno": "Cohorte retrospectiva",
@@ -2156,6 +2718,16 @@
     "cpnm",
     "ici"
    ],
+   "categorias": [
+    "cancer",
+    "tvp",
+    "tep"
+   ],
+   "subtemas": [
+    "cpnm",
+    "ici"
+   ],
+   "guia": false,
    "titular": "Flegmasia cerulea dolens y TEP con terapia dual EGFR/MET en CPNM (caso clínico)",
    "cita": "Chien YS, Su J, Ten CW, Hsu KH. JTO Clin Res Rep. 2026;7(10):100996.",
    "diseno": "Caso clínico",
@@ -2178,6 +2750,12 @@
     "etev",
     "anticoag"
    ],
+   "categorias": [
+    "tep",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Anticoagulación en TEP: manejo actual (revisión)",
    "cita": "Hammerschlag G, Yo S, Lawton E, Dunn A. Thromb Res. 2026;266:109854.",
    "diseno": "Revisión",
@@ -2200,6 +2778,12 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La fragilidad estadística de los ensayos de ACOD a dosis reducida",
    "cita": "Chow R, Talwar S, Beniwal M, Abdulrehman J, Gross PL. J Thromb Haemost. 2026.",
    "diseno": "Análisis metodológico",
@@ -2222,6 +2806,13 @@
     "cat",
     "ici"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "ici"
+   ],
+   "guia": false,
    "titular": "Fármacos antineoplásicos y trombosis asociada a cáncer (revisión)",
    "cita": "Kakavand H, Aghakouchakzadeh M, Sadeghipour P, et al. Circulation. 2026;154(14):1382-1403.",
    "diseno": "Revisión",
@@ -2244,6 +2835,14 @@
     "cpnm",
     "ici"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "cpnm",
+    "ici"
+   ],
+   "guia": false,
    "titular": "AMAZE-lung: amivantamab + lazertinib + bevacizumab tras resistencia a osimertinib",
    "cita": "Soo RA, Popat S, Dafni U, et al. Lancet Respir Med. 2026.",
    "diseno": "Fase 2 de un solo brazo",
@@ -2265,6 +2864,12 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer",
+    "trombofilia"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Trombosis de vena gonadal y renal asociada a cáncer: manejo y evolución",
    "cita": "Butera E, Cavallaro C, D'Errico A, et al. Thromb Res. 2026;266:109864.",
    "diseno": "Cohorte retrospectiva (carta)",
@@ -2286,6 +2891,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Dímero D como biomarcador pronóstico en cáncer de mama metastásico (revisión narrativa)",
    "cita": "Obeagu EI. Breast Cancer (Dove Med Press). 2026;18:637558.",
    "diseno": "Revisión narrativa",
@@ -2307,6 +2917,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tep"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "TEP subsegmentario aislado: sobrediagnóstico y vigilancia estructurada (revisión)",
    "cita": "Landry TC, Kim Y, Meister R, et al. Thromb Res. 2026;266:109866.",
    "diseno": "Revisión",
@@ -2329,6 +2944,14 @@
     "cpnm",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [
+    "cpnm"
+   ],
+   "guia": false,
    "titular": "Ceritinib aumenta la exposición a rivaroxabán: propuesta de ajuste de dosis",
    "cita": "Ren J, Li Y, Zheng X, Shi J, Han X. Eur J Pharmacol. 2026.",
    "diseno": "Modelización PBPK/PD",
@@ -2351,6 +2974,12 @@
     "cat",
     "etev"
    ],
+   "categorias": [
+    "arterial",
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Intervenciones vasculares periféricas en pacientes con cáncer activo",
    "cita": "Caron E, Said S, Anan H, et al. J Vasc Surg. 2026.",
    "diseno": "Cohorte multicéntrica",
@@ -2373,6 +3002,12 @@
     "cat",
     "etev"
    ],
+   "categorias": [
+    "cancer",
+    "tep"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "HYDRA: el algoritmo YEARS descarta TEP con seguridad en pacientes con cáncer",
    "cita": "Akerboom B, Martens ESL, Stals MAM, et al. JAMA. 2026.",
    "diseno": "ECA abierto de no inferioridad, 21 hospitales (incluye España)",
@@ -2395,6 +3030,12 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "API-CAT: la recurrencia durante el tratamiento extendido es rara pero muy letal",
    "cita": "Mahé I, Chapelle C, Righini M, et al. Circulation. 2026;154(9):859-861.",
    "diseno": "Carta de investigación, análisis post hoc de ECA",
@@ -2417,6 +3058,12 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "ACOD a dosis reducida en tratamiento extendido: resultados similares en vida real",
    "cita": "Santini P, Santagata D, Mosoni C, et al. Semin Thromb Hemost. 2026.",
    "diseno": "Cohorte retrospectiva multicéntrica",
@@ -2438,6 +3085,13 @@
    "temas": [
     "ici"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "ici"
+   ],
+   "guia": false,
    "titular": "Melanoma con inmunoterapia: ETEV similar a la quimioterapia, pero el doble con ipilimumab + nivolumab",
    "cita": "Sussman TA, Vu L, Koroukian SM, Khorana AA. J Thromb Haemost. 2026.",
    "diseno": "Cohorte poblacional (SEER-Medicare)",
@@ -2459,6 +3113,13 @@
    "temas": [
     "ici"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "ici"
+   ],
+   "guia": false,
    "titular": "Ipilimumab + nivolumab frente a BRAF/MEK en melanoma: más ETEV sin más sangrado",
    "cita": "Bahar F, O'Loughlin L, Osataphan S, et al. Res Pract Thromb Haemost. 2026;10(5):106889.",
    "diseno": "Cohorte TriNetX con emparejamiento por propensión",
@@ -2480,6 +3141,13 @@
    "temas": [
     "ici"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "ici"
+   ],
+   "guia": false,
    "titular": "Inmunoterapia: la subida de los índices inflamatorios, no su valor basal, anticipa la ETEV",
    "cita": "Ay L, Pabinger I, Preusser M, et al. Eur J Clin Invest. 2026;56(8):e70243.",
    "diseno": "Cohorte retrospectiva unicéntrica",
@@ -2501,6 +3169,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Un score específico de ETEV hospitalaria para pacientes oncológicos ingresados en planta médica",
    "cita": "Martin KA, Wilkinson K, Sparks AD, et al. J Thromb Haemost. 2026;24(9):3224-3231.",
    "diseno": "Derivación y validación de modelo, 6 centros",
@@ -2522,6 +3195,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Aprendizaje automático con datos del AVERT para predecir ETEV y sangrado en cáncer ambulatorio",
    "cita": "Roy DC, Wang TF, Wells P, et al. J Thromb Haemost. 2026;24(8):2923-2936.",
    "diseno": "Desarrollo de modelos (post hoc de ECA)",
@@ -2543,6 +3221,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "TESEO: trombosis asociada a cáncer en tumores genitourinarios",
    "cita": "Pelegrín-Mateo FJ, Grau Mirete B, Vázquez Mazón F, et al. Arch Esp Urol. 2026;79(6):905-914.",
    "diseno": "Registro multicéntrico (TESEO)",
@@ -2564,6 +3247,12 @@
    "temas": [
     "anticoag"
    ],
+   "categorias": [
+    "arterial",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "LIBREXIA ACS: milvexián no reduce eventos tras síndrome coronario agudo",
    "cita": "LIBREXIA ACS Investigators. N Engl J Med. 2026.",
    "diseno": "ECA fase 3 frente a placebo",
@@ -2586,6 +3275,12 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Qué decidieron los investigadores de API-CAT al terminar el tratamiento extendido",
    "cita": "Mahé I, Happe F, Monreal M, et al. Eur Heart J Cardiovasc Pharmacother. 2026.",
    "diseno": "Análisis descriptivo",
@@ -2607,6 +3302,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Biomarcadores de trombosis y sangrado en cáncer (revisión)",
    "cita": "Roy DC, Wang TF. Eur Heart J. 2026.",
    "diseno": "Revisión",
@@ -2629,6 +3329,11 @@
     "guia",
     "anticoag"
    ],
+   "categorias": [
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": true,
    "titular": "Declaración científica del ACC 2026 sobre ACOD en prevención primaria y secundaria",
    "cita": "Kumbhani DJ, Armbruster AL, Cheng RK, et al. J Am Coll Cardiol. 2026.",
    "diseno": "Declaración científica",
@@ -2650,6 +3355,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "EPCAT III: aspirina sola basta tras artroplastia de cadera o rodilla",
    "cita": "Shivakumar S, Matino D, Zukor D, et al. N Engl J Med. 2026.",
    "diseno": "ECA doble ciego de no inferioridad",
@@ -2672,6 +3382,12 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Estado funcional (ECOG) y ACOD en trombosis asociada a cáncer",
    "cita": "Talerico R, Mancinetti F, Sacco C, et al. Eur J Intern Med. 2026.",
    "diseno": "Cohorte multicéntrica",
@@ -2694,6 +3410,14 @@
     "cpnm",
     "ici"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "cpnm",
+    "ici"
+   ],
+   "guia": false,
    "titular": "Modelo de aprendizaje automático para ETEV tras inmunoterapia en cáncer de pulmón",
    "cita": "Wang S, Wen S, Zhao M, et al. iScience. 2026;29(8):116890.",
    "diseno": "Desarrollo y validación de modelo, 3 centros",
@@ -2715,6 +3439,11 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "El score EHR-CAT se mantiene en validación temporal",
    "cita": "La J, Jafari O, Nannini K, et al. Res Pract Thromb Haemost. 2026;10(5):106830.",
    "diseno": "Validación temporal de score",
@@ -2736,6 +3465,11 @@
    "temas": [
     "anticoag"
    ],
+   "categorias": [
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Inhibidores del factor XI frente a la coagulación inducida por dispositivos (in vitro)",
    "cita": "Guo X, Fredenburgh JC, Weitz JI. J Thromb Haemost. 2026.",
    "diseno": "Estudio in vitro",
@@ -2758,6 +3492,13 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "tep",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "ONCO PE: 18 meses de rivaroxabán reducen la recurrencia en TEP de bajo riesgo sin TVP",
    "cita": "Xiong W, Yamashita Y, Morimoto T, et al. Semin Thromb Hemost. 2026.",
    "diseno": "Subanálisis post hoc de ECA",
@@ -2780,6 +3521,12 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "La evidencia de los ACOD en trombosis asociada a cáncer es frágil",
    "cita": "Zuin M, Becattini C, Vedovati MC, et al. Res Pract Thromb Haemost. 2026;10(5):106844.",
    "diseno": "Análisis de fragilidad de ECA",
@@ -2802,6 +3549,12 @@
     "cat",
     "etev"
    ],
+   "categorias": [
+    "cancer",
+    "tep"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Trombectomía mecánica por catéter en TEP asociado a cáncer: segura y con mejora del VD",
    "cita": "Banaszkiewicz M, Sławek-Szmyt S, Stępniewski J, et al. Res Pract Thromb Haemost. 2026;10(5):106883.",
    "diseno": "Registro prospectivo multicéntrico",
@@ -2824,6 +3577,12 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Hospitalizaciones por sangrado con anticoagulación en pacientes con cáncer (veteranos de EE. UU.)",
    "cita": "Afzal A, Suhong L, Mahmoud A, et al. Am J Hematol. 2026.",
    "diseno": "Cohorte nacional retrospectiva",
@@ -2845,6 +3604,13 @@
    "temas": [
     "cpnm"
    ],
+   "categorias": [
+    "cancer"
+   ],
+   "subtemas": [
+    "cpnm"
+   ],
+   "guia": false,
    "titular": "Inhibidores de ALK: señal tromboembólica específica de crizotinib en farmacovigilancia",
    "cita": "Hu R, Ai Q, Zhang H, et al. Front Pharmacol. 2026;17:1855116.",
    "diseno": "Análisis de desproporcionalidad",
@@ -2866,6 +3632,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "trombofilia"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Trastornos por anticuerpos anti-PF4 activadores de plaquetas (revisión)",
    "cita": "Warkentin TE, Greinacher A. N Engl J Med. 2026.",
    "diseno": "Revisión",
@@ -2888,6 +3659,13 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes",
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Encuesta: manejo de ACOD al insertar o retirar catéteres centrales en pacientes con cáncer (VENO CAT)",
    "cita": "Abdulrehman J, Shaw JR, Stella SF, et al. Thromb Res. 2026;265:109828.",
    "diseno": "Encuesta a profesionales",
@@ -2910,6 +3688,12 @@
     "cat",
     "anticoag"
    ],
+   "categorias": [
+    "cancer",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "ACOD frente a HBPM en pacientes asiáticos con trombosis asociada a cáncer: el beneficio se diluye al ajustar por mortalidad",
    "cita": "Wu YJ, Lin HJ, Lin YH, Hung CS. Thromb Res. 2026;265:109832.",
    "diseno": "Revisión sistemática y metaanálisis (7 estudios observacionales)",
@@ -2931,6 +3715,13 @@
    "temas": [
     "cat"
    ],
+   "categorias": [
+    "cancer",
+    "profilaxis",
+    "anticoagulantes"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "TRIM-Line: diseño del ensayo de rivaroxabán profiláctico en portadores de catéter central con cáncer",
    "cita": "Wang TF, Ikesaka R, Mahé I, et al. Thromb Haemost. 2026.",
    "diseno": "Diseño y racional de ECA",
@@ -2952,6 +3743,12 @@
    "temas": [
     "anticoag"
    ],
+   "categorias": [
+    "anticoagulantes",
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Manejo perioperatorio de pacientes con inhibidores del factor XI/XIa",
    "cita": "Spyropoulos AC, Douketis JD. J Thromb Haemost. 2026.",
    "diseno": "Perspectiva / revisión",
@@ -2973,6 +3770,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tep"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "STRATIFY a largo plazo: heparina frente a trombólisis a dosis baja en TEP de riesgo intermedio-alto",
    "cita": "Sonne-Holm E, Bang LE, Carlsen J, et al. J Thromb Haemost. 2026.",
    "diseno": "Análisis secundario de ECA",
@@ -2994,6 +3796,12 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tep",
+    "tvp"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Validación externa y actualización del modelo de riesgo de la Cleveland Clinic",
    "cita": "Hofstetter RV, Stalder O, Baumgartner C, et al. Thromb Res. 2026.",
    "diseno": "Validación externa de modelo",
@@ -3015,6 +3823,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Riesgo residual de ETEV en UCI pese a profilaxis precoz (MIMIC-IV)",
    "cita": "Fu Y, Chen X, Li S, et al. Thromb Res. 2026.",
    "diseno": "Cohorte retrospectiva",
@@ -3036,6 +3849,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "profilaxis"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Corticoides crónicos antes de cirugía y riesgo de ETEV postoperatoria",
    "cita": "Srivali N, De Giacomi F. Thromb Haemost. 2026.",
    "diseno": "Revisión sistemática y metaanálisis",
@@ -3057,6 +3875,12 @@
    "temas": [
     "anticoag"
    ],
+   "categorias": [
+    "anticoagulantes",
+    "arterial"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Coagulación durante la coronariografía en pacientes con ACOD crónicos (POPular MEASURE)",
    "cita": "Verburg A, Bor W, Nagy M, et al. J Thromb Haemost. 2026.",
    "diseno": "Subestudio de ECA",
@@ -3078,6 +3902,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "tep"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "Diagnóstico y manejo del TEP subsegmentario (revisión)",
    "cita": "Wang TF, Le Gal G, Carrier M. J Thromb Haemost. 2026.",
    "diseno": "Revisión",
@@ -3099,6 +3928,11 @@
    "temas": [
     "etev"
    ],
+   "categorias": [
+    "trombofilia"
+   ],
+   "subtemas": [],
+   "guia": false,
    "titular": "¿Explican los eventos trombóticos la mayor mortalidad por COVID-19 en hombres?",
    "cita": "Meijs DAM, Visser C, Smeets MJR, et al. J Thromb Haemost. 2026.",
    "diseno": "Cohorte multicéntrica",
