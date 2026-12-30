@@ -23,6 +23,10 @@ FUENTE = {"abstract", "titulo", "sin-abstract", "secundaria"}
 FECHA = re.compile(r"\d{4}-\d{2}-\d{2}$")
 # Campos del catálogo que se dejan fuera a propósito, porque la app es también para compañeros.
 OMITIDOS = {"paraMi"}
+# Resultado principal: cifras copiadas del abstract o del texto completo; "" si el artículo no lo dice.
+RESULTADO = ["poblacion", "comparacion", "desenlace", "medida", "valor", "ic", "nivelIc", "p", "grupos", "rar", "nnt"]
+RELACION = {"confirma", "contradice", "matiza", "relacionado"}
+RELACIONADO = ["pmid", "titulo", "cita", "relacion", "motivo"]
 
 
 def leer(ruta):
@@ -31,10 +35,39 @@ def leer(ruta):
     return [d for d in docs if "id" in d and "data" in d]
 
 
-def articulo(doc, errores):
+def resultado(v):
+    """Devuelve (resultado, problema). Un resultado mal escrito se omite: no debe frenar la publicación."""
+    if v is None: return None, None
+    if not isinstance(v, dict): return None, "resultado no es un objeto"
+    if set(v) - set(RESULTADO) - {"calculado", "fuente"}: return None, "resultado con campos desconocidos"
+    if any(not isinstance(v.get(c, ""), str) for c in RESULTADO): return None, "resultado con valores que no son texto"
+    if v.get("calculado"): return None, "resultado con cifras calculadas"
+    if v.get("fuente") not in {"abstract", "texto completo"}: return None, "resultado sin fuente válida"
+    if not v.get("poblacion") or not v.get("desenlace"): return None, "resultado sin población o desenlace"
+    if not any(v.get(c) for c in ("valor", "grupos", "rar", "nnt")): return None, "resultado sin ninguna cifra"
+    return {**{c: v.get(c, "") for c in RESULTADO}, "calculado": [], "fuente": v["fuente"]}, None
+
+
+def relacionados(v, propio, ids):
+    """Devuelve (lista, problemas). Las entradas mal escritas se omiten una a una."""
+    if v is None: return [], []
+    if not isinstance(v, list): return [], ["relacionados no es una lista"]
+    sale, mal = [], []
+    for x in v:
+        if (not isinstance(x, dict) or any(not isinstance(x.get(c), str) or not x[c] for c in RELACIONADO)
+                or not x["pmid"].isdigit() or x["pmid"] == propio or x["relacion"] not in RELACION
+                or x["pmid"] in {y["pmid"] for y in sale}):
+            mal.append(f"relacionado no válido: {str(x)[:80]}"); continue
+        sale.append({"pmid": x["pmid"], "id": x["pmid"] if x["pmid"] in ids else "",
+                     **{c: x[c] for c in RELACIONADO[1:]}})
+    return sale, mal
+
+
+def articulo(doc, errores, ids, avisos):
     i, d = doc["id"], doc["data"]
     def error(m): errores.append(f"artículo {i}: {m}")
-    conocidos = set(TEXTOS) | OMITIDOS | {"pmid", "revision", "imprescindible", "orden", "relevancia", "fuente", "temas", "categorias"}
+    conocidos = set(TEXTOS) | OMITIDOS | {"pmid", "revision", "imprescindible", "orden", "relevancia", "fuente", "temas", "categorias",
+                                          "resultado", "relacionados"}
     if set(d) - conocidos:
         error(f"campos nuevos sin describir: {sorted(set(d) - conocidos)}")
     pmid = d.get("pmid") or ""
@@ -60,6 +93,10 @@ def articulo(doc, errores):
         v = d.get(c)
         if v is not None and not isinstance(v, str): error(f"{c} no es texto")
         sale[c] = v or ""
+    sale["resultado"], mal = resultado(d.get("resultado"))
+    if mal: avisos.append(f"AVISO: artículo {i}: {mal}; se publica sin resultado")
+    sale["relacionados"], mal = relacionados(d.get("relacionados"), pmid, ids)
+    avisos += [f"AVISO: artículo {i}: {m}; se omite" for m in mal]
     return sale
 
 
@@ -67,8 +104,10 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("articulos"); p.add_argument("revisiones"); p.add_argument("salida"); p.add_argument("--fecha")
     a = p.parse_args()
-    errores = []
-    arts = [articulo(x, errores) for x in leer(a.articulos)]
+    errores, avisos = [], []
+    docs = leer(a.articulos)
+    ids = {x["id"] for x in docs}
+    arts = [articulo(x, errores, ids, avisos) for x in docs]
     revs = [{"fecha": r["id"], "titulo": r["data"].get("titulo") or "", "ventana": r["data"].get("ventana") or ""}
             for r in leer(a.revisiones)]
     if not arts or not revs: errores.append("no hay artículos o no hay revisiones")
@@ -94,6 +133,10 @@ def main():
              "subtemas": SUBTEMAS, "revisiones": revs, "articulos": arts}
     sin = [x["id"] for x in arts if not x["categorias"]]
     if sin: print(f"AVISO: {len(sin)} artículos sin categorias: {sin}")
+    vacios = [x["id"] for x in arts if x["resultado"] is None and not x["relacionados"]
+              and "resultado" not in next(d["data"] for d in docs if d["id"] == x["id"])]
+    if vacios: print(f"AVISO: {len(vacios)} artículos sin el campo resultado: {vacios}")
+    for m in avisos: print(m)
     if previo and {**previo, "generado": ahora} == datos:
         print("SIN CAMBIOS: el archivo se deja como estaba"); return 0
     tmp = a.salida + ".tmp"

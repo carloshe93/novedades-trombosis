@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-12-30T21:33:24Z",
+ "generado": "2026-12-30T22:07:58Z",
  "temas": {
   "cat": "Trombosis y cáncer",
   "ici": "ICI y terapias dirigidas",
@@ -146,7 +146,40 @@
    "mensaje": "Añadir alteplasa 0,6 mg/kg (máximo 50 mg en 15 min) a la anticoagulación no redujo de forma significativa el combinado de muerte, descompensación hemodinámica o recurrencia sintomática a 30 días.",
    "ojo": "Menos eventos de los previstos: el IC no descarta un beneficio ni un perjuicio modestos. No equivale a demostrar que la dosis reducida sea ineficaz en los pacientes más graves.",
    "nota": "Dato de fuente secundaria (Critical Care Reviews), no del abstract: descompensación hemodinámica 6 frente a 16 pacientes, OR 0,37 (IC95,1% 0,14-0,95). Es un componente del desenlace principal, que fue negativo: interpretar como exploratorio.",
-   "doi": "10.1016/S0140-6736(26)02412-8"
+   "doi": "10.1016/S0140-6736(26)02412-8",
+   "resultado": {
+    "poblacion": "798 adultos con embolia de pulmón de riesgo intermedio y al menos un criterio clínico de gravedad, en diez países",
+    "comparacion": "Alteplasa intravenosa en dosis reducida más anticoagulación frente a placebo más anticoagulación",
+    "desenlace": "Muerte, descompensación hemodinámica o embolia de pulmón recurrente sintomática a los 30 días",
+    "medida": "OR",
+    "valor": "0,69",
+    "ic": "0,34-1,38",
+    "nivelIc": "95,1 %",
+    "p": "0,29",
+    "grupos": "14/399 (4 %) frente a 20/399 (5 %). Hemorragia mortal o grave: 6/395 (2 %) frente a 0/400",
+    "rar": "-1,5 puntos porcentuales (IC 95,1 %: -4,3 a 1,3), ajustada",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "24716681",
+     "id": "",
+     "titulo": "Fibrinolysis for patients with intermediate-risk pulmonary embolism",
+     "cita": "Meyer G, et al. N Engl J Med. 2014.",
+     "relacion": "matiza",
+     "motivo": "PEITHO sí redujo la muerte o descompensación con tenecteplasa en dosis plena, con más hemorragia mayor e ictus; con alteplasa en dosis reducida no se demostró superioridad."
+    },
+    {
+     "pmid": "41910345",
+     "id": "",
+     "titulo": "Ultrasound-Facilitated, Catheter-Directed Fibrinolysis for Acute Pulmonary Embolism",
+     "cita": "Rosenfield K, et al. N Engl J Med. 2026.",
+     "relacion": "relacionado",
+     "motivo": "HI-PEITHO sí redujo los episodios a 7 días, pero con fibrinólisis dirigida por catéter y en pacientes con signos de compromiso cardiorrespiratorio."
+    }
+   ]
   },
   {
    "id": "43228260",
@@ -172,7 +205,32 @@
    "mensaje": "En los ensayos aleatorizados, añadir fibrinólisis por catéter a la anticoagulación redujo la descompensación cardiorrespiratoria (certeza moderada). Los autores no apoyan su uso sistemático en el riesgo intermedio.",
    "ojo": "El resultado depende mucho de HI-PEITHO: sin él, OR 0,33 (IC95% 0,05-2,05). El análisis en riesgo intermedio-alto es post hoc y mezcla estudios observacionales.",
    "nota": "",
-   "doi": "10.1016/j.chest.2026.12.016"
+   "doi": "10.1016/j.chest.2026.12.016",
+   "resultado": {
+    "poblacion": "Embolia de pulmón aguda de riesgo intermedio: 7 ensayos (1476 pacientes) y 21 estudios observacionales (12.845)",
+    "comparacion": "Trombólisis dirigida por catéter más anticoagulación frente a anticoagulación sola",
+    "desenlace": "Descompensación cardiorrespiratoria (ensayos aleatorizados)",
+    "medida": "OR",
+    "valor": "0,30",
+    "ic": "0,16-0,57",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Hemorragia mayor en el hospital o a 7 días: OR 1,08 (0,44-2,65)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "41910345",
+     "id": "",
+     "titulo": "Ultrasound-Facilitated, Catheter-Directed Fibrinolysis for Acute Pulmonary Embolism",
+     "cita": "Rosenfield K, et al. N Engl J Med. 2026.",
+     "relacion": "relacionado",
+     "motivo": "Es uno de los ensayos incluidos en el metaanálisis y va en el mismo sentido: menos descompensación con el catéter."
+    }
+   ]
   },
   {
    "id": "43152202",
@@ -198,7 +256,40 @@
    "mensaje": "En pacientes con síndrome postrombótico moderado-grave y obstrucción ilíaca, el tratamiento endovascular mejoró la calidad de vida específica y física a 24 meses, sin un aumento significativo de eventos graves de seguridad.",
    "ojo": "Desenlace comunicado por el paciente y comparado con tratamiento estándar solo, por lo que es sensible a expectativas. Hubo un 11,1% de cruces a stent; pocos eventos para valorar el sangrado.",
    "nota": "",
-   "doi": "10.1161/CIRCULATIONAHA.126.083155"
+   "doi": "10.1161/CIRCULATIONAHA.126.083155",
+   "resultado": {
+    "poblacion": "196 pacientes con síndrome postrombótico moderado o grave y obstrucción de la vena ilíaca",
+    "comparacion": "Stent ilíaco más tratamiento estándar frente a tratamiento estándar solo",
+    "desenlace": "Calidad de vida específica (VEINES-QOL) a 24 meses, diferencia de medias ajustada",
+    "medida": "DM",
+    "valor": "10,5",
+    "ic": "4,6-16,4",
+    "nivelIc": "95 %",
+    "p": "<0,001",
+    "grupos": "63,5 frente a 53,0 puntos. TEV recurrente: 2/97 (2,1 %) frente a 7/99 (7,1 %). Hemorragia mayor: 4/97 (4,1 %) frente a 2/99 (2,0 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "41972998",
+     "id": "",
+     "titulo": "Endovascular Therapy for Post-Thrombotic Syndrome - A Randomized Trial",
+     "cita": "Vedantham S, et al. N Engl J Med. 2026.",
+     "relacion": "relacionado",
+     "motivo": "Es el mismo ensayo (C-TRACT): la mejor calidad de vida descrita a 6 meses se mantiene a 24 meses."
+    },
+    {
+     "pmid": "29211671",
+     "id": "",
+     "titulo": "Pharmacomechanical Catheter-Directed Thrombolysis for Deep-Vein Thrombosis",
+     "cita": "Vedantham S, et al. N Engl J Med. 2017.",
+     "relacion": "relacionado",
+     "motivo": "ATTRACT evaluó la trombólisis por catéter en la fase aguda y no redujo el síndrome postrombótico; C-TRACT trata el síndrome ya establecido."
+    }
+   ]
   },
   {
    "id": "43254298",
@@ -224,7 +315,23 @@
    "mensaje": "En la cohorte PROTECT la concordancia entre ambos fue baja y cada uno se asoció de forma independiente a mala evolución a 30 días. El BNP discriminó mejor que la troponina I.",
    "ojo": "Combinar ambos apenas mejora el AUROC del BNP solo (0,688 frente a 0,684). Es un análisis secundario y no demuestra que medir los dos cambie el pronóstico.",
    "nota": "",
-   "doi": "10.1016/j.chest.2026.12.025"
+   "doi": "10.1016/j.chest.2026.12.025",
+   "resultado": {
+    "poblacion": "848 pacientes no hipotensos con embolia de pulmón aguda sintomática (cohorte PROTECT)",
+    "comparacion": "BNP positivo (>100 pg/ml) frente a negativo",
+    "desenlace": "Evolución complicada a 30 días (muerte, colapso hemodinámico o recurrencia)",
+    "medida": "OR",
+    "valor": "2,70",
+    "ic": "1,47-4,94",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Ambos biomarcadores positivos 17,6 % frente a ambos negativos 4,1 %. Troponina I positiva: OR 1,98 (1,08-3,56)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "43254577",
@@ -250,7 +357,32 @@
    "mensaje": "Si la TVP es el diagnóstico más probable, se descarta con dímero D <500 ng/mL; si no lo es, con dímero D por debajo del umbral ajustado por edad. La tasa de fallo a 90 días fue baja.",
    "ojo": "Solo dos servicios de urgencias, sin grupo comparador y con 405 de 863 pacientes excluidos. La prevalencia fue baja: requiere validación donde sea mayor.",
    "nota": "",
-   "doi": "10.1136/emermed-2026-216241"
+   "doi": "10.1136/emermed-2026-216241",
+   "resultado": {
+    "poblacion": "458 pacientes con sospecha de trombosis venosa profunda en dos urgencias canadienses",
+    "comparacion": "Algoritmo ToDay (sin comparador)",
+    "desenlace": "TEV a los 90 días en pacientes con trombosis descartada (tasa de fallo)",
+    "medida": "",
+    "valor": "0,5 %",
+    "ic": "0,1-1,7",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "2 de 425 pacientes. Sin necesidad de ecografía: 43,7 % (39,2-48,2 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "42966071",
+     "id": "",
+     "titulo": "Age-adjusted and probability-adjusted D-dimer thresholds for the diagnosis of acute DVT: a narrative review",
+     "cita": "Almuhanna F, et al. Thromb Res. 2026.",
+     "relacion": "relacionado",
+     "motivo": "Revisión de los umbrales de dímero D ajustados por edad o probabilidad, la estrategia que ToDay simplifica."
+    }
+   ]
   },
   {
    "id": "43169022",
@@ -276,7 +408,40 @@
    "mensaje": "El riesgo depende de la vía: elevado con el inyectable, ligeramente mayor con el implante y sin aumento con la píldora o el DIU.",
    "ojo": "El abstract no detalla la heterogeneidad ni el control de confusión. Analiza la primera TEV: no debe extrapolarse a mujeres con trombosis previa.",
    "nota": "",
-   "doi": "10.1016/j.rpth.2026.107062"
+   "doi": "10.1016/j.rpth.2026.107062",
+   "resultado": {
+    "poblacion": "Mujeres con anticonceptivos de solo gestágeno (metaanálisis; 5 estudios para los inyectables)",
+    "comparacion": "Gestágeno inyectable frente a no usuarias",
+    "desenlace": "Primer episodio de TEV (riesgo agrupado)",
+    "medida": "",
+    "valor": "3,14",
+    "ic": "2,18-4,53",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "DIU con gestágeno: 0,77 (0,70-0,85). Píldora: 0,92 (0,70-1,27). Implante: 1,27 (1,08-1,49)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "29745237",
+     "id": "",
+     "titulo": "Association between progestin-only contraceptive use and cardiometabolic outcomes: A systematic review and meta-analysis",
+     "cita": "Glisic M, et al. Eur J Prev Cardiol. 2018.",
+     "relacion": "confirma",
+     "motivo": "Ambos metaanálisis encuentran más TEV con el gestágeno inyectable y no con la píldora de solo gestágeno."
+    },
+    {
+     "pmid": "22872710",
+     "id": "",
+     "titulo": "Assessing the risk of venous thromboembolic events in women taking progestin-only contraception: a meta-analysis",
+     "cita": "Mantha S, et al. BMJ. 2012.",
+     "relacion": "confirma",
+     "motivo": "El metaanálisis de 2012 ya encontraba más TEV con los inyectables (RR 2,67) y no con la píldora ni el DIU."
+    }
+   ]
   },
   {
    "id": "43169359",
@@ -302,7 +467,32 @@
    "mensaje": "El estudio nacional sueco, que compara hermanos, refuerza la asociación al controlar en parte los factores familiares.",
    "ojo": "El genotipo se infirió a partir de diagnósticos de registro. No justifica por sí solo el cribado sistemático en la TEV.",
    "nota": "",
-   "doi": "10.1016/j.rpth.2026.107067"
+   "doi": "10.1016/j.rpth.2026.107067",
+   "resultado": {
+    "poblacion": "4862 personas de un estudio sueco de hermanos sobre déficit de alfa-1-antitripsina",
+    "comparacion": "Alta probabilidad de genotipo PiZZ frente a hermanos PiMM",
+    "desenlace": "TEV (HR ajustada)",
+    "medida": "HR",
+    "valor": "3,43",
+    "ic": "2,62-4,48",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Grupo mixto PiMZ-PiZZ: HR 2,03 (1,57-2,61)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "35263815",
+     "id": "",
+     "titulo": "Thrombotic risk determined by rare and common SERPINA1 variants in a population-based cohort study",
+     "cita": "Manderstedt E, et al. J Thromb Haemost. 2022.",
+     "relacion": "confirma",
+     "motivo": "En otra cohorte sueca, el genotipo ZZ también se asoció a más TEV."
+    }
+   ]
   },
   {
    "id": "43185228",
@@ -329,7 +519,23 @@
    "mensaje": "Casi un tercio de las gestantes con TEP recibió el alta en las primeras 24 horas, sobre todo con TEP distal y heparina de bajo peso molecular.",
    "ojo": "Cero eventos en 24 pacientes no demuestra seguridad; además, fueron seleccionadas por su médico.",
    "nota": "",
-   "doi": "10.1001/jamanetworkopen.2026.48998"
+   "doi": "10.1001/jamanetworkopen.2026.48998",
+   "resultado": {
+    "poblacion": "77 embarazadas adultas con embolia de pulmón aguda, atendidas de forma ambulatoria en 21 hospitales",
+    "comparacion": "Alta precoz (≤24 h) frente a estancia más larga",
+    "desenlace": "Factor asociado al alta precoz: embolia distal (riesgo relativo ajustado)",
+    "medida": "RR",
+    "valor": "3,94",
+    "ic": "1,43-14,10",
+    "nivelIc": "95 %",
+    "p": "0,006",
+    "grupos": "Alta precoz: 24/77 (31,2 %), sin efectos adversos graves ni complicaciones mayores a los 90 días",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "43199910",
@@ -357,7 +563,9 @@
    "mensaje": "La UK Kidney Association concreta fármacos, dosis y monitorización para una población excluida de los ensayos principales.",
    "ojo": "Casi todo son sugerencias de grado 2 con evidencia baja. Es una guía británica: contrastar con la ficha técnica española. Publicada en septiembre e indexada ahora en PubMed.",
    "nota": "Recomendaciones extraídas del texto completo en PMC (PMC13878855).",
-   "doi": "10.1186/s12882-026-05394-y"
+   "doi": "10.1186/s12882-026-05394-y",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "43202175",
@@ -384,7 +592,32 @@
    "mensaje": "En la validación externa, la escala discriminó poco tanto el sangrado como la recurrencia y subestimó ambos riesgos.",
    "ojo": "Se refiere solo a pacientes de 65 años o más que habían completado 3 meses de anticoagulación.",
    "nota": "",
-   "doi": "10.1016/j.rpth.2026.107065"
+   "doi": "10.1016/j.rpth.2026.107065",
+   "resultado": {
+    "poblacion": "735 pacientes de 65 años o más con TEV aguda que completaron 3 meses de anticoagulación",
+    "comparacion": "Puntuaciones VTE-PREDICT (sin comparador)",
+    "desenlace": "Discriminación para la hemorragia clínicamente relevante hasta 24 meses",
+    "medida": "AUROC",
+    "valor": "0,62",
+    "ic": "0,57-0,67",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Recurrencia de TEV: AUROC 0,54 (0,47-0,61)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "36648242",
+     "id": "",
+     "titulo": "Recurrent venous thromboembolism and bleeding with extended anticoagulation: the VTE-PREDICT risk score",
+     "cita": "de Winter MA, et al. Eur Heart J. 2023.",
+     "relacion": "matiza",
+     "motivo": "En la validación original, los riesgos predichos y observados concordaban; en mayores de 65 años la puntuación infraestima ambos riesgos y discrimina poco."
+    }
+   ]
   },
   {
    "id": "43213304",
@@ -411,7 +644,9 @@
    "mensaje": "Dos grupos de trabajo de la ESC revisan cuándo la medición puede informar decisiones: sangrado mayor, trombosis, procedimientos urgentes, trombólisis y pacientes vulnerables.",
    "ojo": "Consenso de expertos, no guía formal. El abstract no recoge umbrales concretos.",
    "nota": "",
-   "doi": "10.1093/ehjcvp/pvag112"
+   "doi": "10.1093/ehjcvp/pvag112",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "43223456",
@@ -437,7 +672,9 @@
    "mensaje": "Los autores repasan las lagunas en modelos de riesgo, pacientes frágiles o paliativos, duración de la profilaxis e inhibidores del factor XI.",
    "ojo": "Revisión narrativa: útil para docencia y para plantear preguntas de investigación, no para fijar conductas.",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.11.029"
+   "doi": "10.1016/j.jtha.2026.11.029",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "43228259",
@@ -464,7 +701,9 @@
    "mensaje": "La guía responde 8 preguntas PICO sobre sangrado grave y cirugía urgente en pacientes anticoagulados. No formula ninguna recomendación fuerte.",
    "ojo": "La evidencia es limitada. El abstract no detalla el agente de reversión de los ACOD ni cuándo reanudar: hay que consultar el texto completo.",
    "nota": "",
-   "doi": "10.1016/j.chest.2026.11.048"
+   "doi": "10.1016/j.chest.2026.11.048",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "43233816",
@@ -491,7 +730,32 @@
    "mensaje": "En comparaciones emparejadas, fondaparinux se asoció a menos trombosis que argatrobán y bivalirudina, y los ACOD a menor mortalidad que argatrobán en todas las ventanas.",
    "ojo": "Probable confusión por indicación: argatrobán y bivalirudina suelen reservarse para pacientes más graves. Genera hipótesis, no debe cambiar la elección por sí solo.",
    "nota": "",
-   "doi": "10.1016/j.thromres.2026.109938"
+   "doi": "10.1016/j.thromres.2026.109938",
+   "resultado": {
+    "poblacion": "Pacientes hospitalizados con trombocitopenia inducida por heparina (TriNetX; 326 a 1428 por grupo emparejado)",
+    "comparacion": "Argatrobán frente a fondaparinux",
+    "desenlace": "Trombosis a los 100 días",
+    "medida": "RR",
+    "valor": "1,14 a 1,31 según la ventana de exposición",
+    "ic": "",
+    "nivelIc": "",
+    "p": "<0,001",
+    "grupos": "Mortalidad de argatrobán frente a anticoagulantes orales directos: RR 1,25 a 1,45",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "25515959",
+     "id": "",
+     "titulo": "Fondaparinux for the treatment of suspected heparin-induced thrombocytopenia: a propensity score-matched study",
+     "cita": "Kang M, et al. Blood. 2015.",
+     "relacion": "matiza",
+     "motivo": "El estudio de 2015, con 239 pacientes, no halló diferencias de trombosis entre fondaparinux y argatrobán o danaparoide; la cohorte nueva, mayor, observa menos trombosis con fondaparinux."
+    }
+   ]
   },
   {
    "id": "43243097",
@@ -519,7 +783,23 @@
    "mensaje": "El nadir plaquetario fue más profundo y tardío en los pacientes con trombocitopenia inducida por heparina, y más de la mitad presentó trombosis.",
    "ojo": "Unicéntrico y retrospectivo; el abstract no aporta sensibilidad ni valores predictivos del criterio del día 6.",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.12.014"
+   "doi": "10.1016/j.jtha.2026.12.014",
+   "resultado": {
+    "poblacion": "25.040 pacientes de cirugía cardiaca (92 con trombocitopenia inducida por heparina confirmada, 0,4 %)",
+    "comparacion": "Con trombocitopenia inducida por heparina frente a sin ella",
+    "desenlace": "Descenso de plaquetas desde el valor basal (razón del cambio)",
+    "medida": "",
+    "valor": "0,54",
+    "ic": "0,52-0,57",
+    "nivelIc": "95 %",
+    "p": "<0,01",
+    "grupos": "Nadir de plaquetas: 66 frente a 124 ×10⁹/l. Trombosis en los casos: 47 (54,0 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "43244429",
@@ -545,7 +825,23 @@
    "mensaje": "La concordancia con la ecografía de radiología fue alta en pacientes ingresados en Medicina Interna.",
    "ojo": "Un centro, 53 pacientes y prevalencia muy alta; el abstract no da intervalos de confianza. El VPN no es trasladable a otra población.",
    "nota": "",
-   "doi": "10.1002/jcu.70508"
+   "doi": "10.1002/jcu.70508",
+   "resultado": {
+    "poblacion": "53 pacientes de medicina interna (67 extremidades inferiores)",
+    "comparacion": "Ecografía a pie de cama por internista frente a ecografía por radiólogo",
+    "desenlace": "Precisión diagnóstica para trombosis venosa profunda, por paciente",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "Sensibilidad 100 %, especificidad 90,9 %, valor predictivo positivo 93,9 % y negativo 100 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "43245997",
@@ -571,7 +867,40 @@
    "mensaje": "La cohorte paralela de PEERLESS mostró mejoría hemodinámica a 24 horas y un sangrado mayor similar al del ensayo principal, pese a un mayor riesgo hemorrágico basal.",
    "ojo": "Sin grupo control: no permite saber si supera a la anticoagulación sola.",
    "nota": "",
-   "doi": "10.1016/j.jscai.2026.105731"
+   "doi": "10.1016/j.jscai.2026.105731",
+   "resultado": {
+    "poblacion": "142 pacientes con embolia de pulmón y contraindicación relevante para la trombólisis (cohorte paralela de PEERLESS)",
+    "comparacion": "Trombectomía mecánica de gran calibre (sin comparador aleatorizado)",
+    "desenlace": "Mortalidad por cualquier causa a 30 días",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "3,9 %. Hemorragia mayor: 7,0 %. Deterioro clínico: 3,5 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "39470698",
+     "id": "",
+     "titulo": "Large-Bore Mechanical Thrombectomy Versus Catheter-Directed Thrombolysis in the Management of Intermediate-Risk Pulmonary Embolism: Primary Results of the PEERLESS Randomized Controlled Trial",
+     "cita": "Jaber WA, et al. Circulation. 2025.",
+     "relacion": "relacionado",
+     "motivo": "Es la cohorte paralela no aleatorizada del ensayo PEERLESS, con pacientes que tenían contraindicación para la trombólisis."
+    },
+    {
+     "pmid": "42657006",
+     "id": "42657006",
+     "titulo": "Outcomes of catheter-directed mechanical thrombectomy in patients with cancer-associated pulmonary embolism: a multicenter, prospective registry",
+     "cita": "Banaszkiewicz M, et al. Res Pract Thromb Haemost. 2026.",
+     "relacion": "relacionado",
+     "motivo": "Otra cohorte prospectiva de trombectomía mecánica, centrada en pacientes con cáncer."
+    }
+   ]
   },
   {
    "id": "43249151",
@@ -603,7 +932,26 @@
    "mensaje": "La revisión reúne los datos de MARIPOSA y PALOMA-3 y pide una comunicación homogénea de los eventos trombóticos en los ensayos con amivantamab.",
    "ojo": "Revisión narrativa; los datos de profilaxis y de vía subcutánea son exploratorios. El 37% ya figuraba en el catálogo por otro artículo.",
    "nota": "",
-   "doi": "10.1016/j.bvth.2026.100237"
+   "doi": "10.1016/j.bvth.2026.100237",
+   "resultado": null,
+   "relacionados": [
+    {
+     "pmid": "40923797",
+     "id": "",
+     "titulo": "Overall Survival with Amivantamab-Lazertinib in EGFR-Mutated Advanced NSCLC",
+     "cita": "Yang JC, et al. N Engl J Med. 2025.",
+     "relacion": "relacionado",
+     "motivo": "Análisis de supervivencia de MARIPOSA, el ensayo principal en que se apoya la revisión."
+    },
+    {
+     "pmid": "38857463",
+     "id": "",
+     "titulo": "Subcutaneous Versus Intravenous Amivantamab, Both in Combination With Lazertinib, in Refractory Epidermal Growth Factor Receptor-Mutated Non-Small Cell Lung Cancer: Primary Results From the Phase III PALOMA-3 Study",
+     "cita": "Leighl NB, et al. J Clin Oncol. 2024.",
+     "relacion": "relacionado",
+     "motivo": "PALOMA-3, analizado en la revisión: TEV en el 9 % con amivantamab subcutáneo y en el 14 % con el intravenoso."
+    }
+   ]
   },
   {
    "id": "43252986",
@@ -631,7 +979,40 @@
    "mensaje": "En dos centros con prácticas distintas, la TEV tras el alta fue infrecuente con y sin profilaxis.",
    "ojo": "Solo 29 eventos: el IC es compatible con un beneficio relevante. No permite concluir que la profilaxis extendida sea ineficaz.",
    "nota": "",
-   "doi": "10.1097/XCS.0000000000002360"
+   "doi": "10.1097/XCS.0000000000002360",
+   "resultado": {
+    "poblacion": "3321 pacientes con cirugía pancreática en dos instituciones",
+    "comparacion": "Quimioprofilaxis tras el alta frente a no profilaxis",
+    "desenlace": "TEV tras el alta en los 28 días posteriores a la cirugía (OR ajustada)",
+    "medida": "OR",
+    "valor": "0,75",
+    "ic": "0,24-1,90",
+    "nivelIc": "95 %",
+    "p": "0,57",
+    "grupos": "4/599 (0,67 %) frente a 25/2722 (0,92 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "36367398",
+     "id": "",
+     "titulo": "Extended postoperative thromboprophylaxis after pancreatic resection for pancreatic cancer is associated with decreased risk of venous thromboembolism in the minimally invasive approach",
+     "cita": "Sood D, et al. J Surg Oncol. 2023.",
+     "relacion": "confirma",
+     "motivo": "Otra serie de cirugía pancreática tampoco encontró menos TEV en conjunto con la profilaxis extendida."
+    },
+    {
+     "pmid": "42868038",
+     "id": "42868038",
+     "titulo": "Real-World Use and Outcomes of Post-Discharge Venous Thromboembolism Prophylaxis After Thoracic Cancer Operation",
+     "cita": "Bitar ER, et al. J Am Coll Surg. 2026.",
+     "relacion": "relacionado",
+     "motivo": "Misma pregunta en cirugía torácica: allí la profilaxis tras el alta sí se asoció a menos TEV después de esofagectomía."
+    }
+   ]
   },
   {
    "id": "43253164",
@@ -657,7 +1038,9 @@
    "mensaje": "Carta de investigación con datos de Medicare sobre mayores que pasan del hospital a un centro de enfermería especializada. No he podido leer los resultados.",
    "ojo": "Solo se han comprobado el título, el diseño general y la página de presentación. Conviene leer el original antes de citarlo.",
    "nota": "",
-   "doi": "10.1001/jama.2026.26934"
+   "doi": "10.1001/jama.2026.26934",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "43254048",
@@ -684,7 +1067,9 @@
    "mensaje": "La revisión ordena el manejo según el lugar del sangrado y las alternativas no farmacológicas; el momento óptimo sigue sin definirse.",
    "ojo": "Revisión narrativa basada sobre todo en estudios observacionales. Encaja con la nueva guía CHEST de esta semana.",
    "nota": "",
-   "doi": "10.1055/a-3029-9504"
+   "doi": "10.1055/a-3029-9504",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42837664",
@@ -712,7 +1097,23 @@
    "mensaje": "En una cohorte SEER-Medicare de pacientes ≥66 años con PV/ET y diabetes, el uso de metformina se asoció a un 22% menos de riesgo de trombosis, con mayor beneficio en diabetes grave y limitado a eventos arteriales.",
    "ojo": "Diseño observacional con datos administrativos (claims); posible confusión por indicación residual; el abstract no detalla el mecanismo de la disociación arterial/venosa.",
    "nota": "",
-   "doi": "10.1182/bloodadvances.2026020767"
+   "doi": "10.1182/bloodadvances.2026020767",
+   "resultado": {
+    "poblacion": "1153 pacientes de 66 años o más con policitemia vera o trombocitemia esencial y diabetes",
+    "comparacion": "Metformina frente a no metformina",
+    "desenlace": "Trombosis (riesgos competitivos)",
+    "medida": "HR",
+    "valor": "0,78",
+    "ic": "0,64-0,95",
+    "nivelIc": "95 %",
+    "p": "0,02",
+    "grupos": "Trombosis en el conjunto: 485 (42,1 %). El beneficio se observó en la trombosis arterial, no en la venosa",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "43231675",
@@ -739,7 +1140,32 @@
    "mensaje": "En un estudio multinacional prospectivo, ninguna gestante con score LEFt improbable y dímero D negativo desarrolló TEV durante el seguimiento, aunque solo el 7,4% de las de score improbable cumplió ambos criterios.",
    "ojo": "Solo el 7,4% de las pacientes con score improbable tuvo dímero D negativo, limitando el ahorro real de ecografías; IC95% amplios por el bajo número de eventos.",
    "nota": "",
-   "doi": "10.1182/blood.2026035538"
+   "doi": "10.1182/blood.2026035538",
+   "resultado": {
+    "poblacion": "359 embarazadas con sospecha de trombosis venosa profunda",
+    "comparacion": "Regla LEFt improbable más dímero D negativo, sin ecografía (sin comparador)",
+    "desenlace": "TEV a los 3 meses en las no tratadas",
+    "medida": "",
+    "valor": "0,0 %",
+    "ic": "0,0-14,9",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "0 de 22 pacientes. Dímero D negativo en 22 de las 298 con LEFt improbable (7,4 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "19620161",
+     "id": "",
+     "titulo": "Predicting deep venous thrombosis in pregnancy: out in \"LEFt\" field?",
+     "cita": "Chan WS, et al. Ann Intern Med. 2009.",
+     "relacion": "matiza",
+     "motivo": "Valida de forma prospectiva la regla LEFt derivada en 2009, pero solo 22 pacientes pudieron evitar la ecografía."
+    }
+   ]
   },
   {
    "id": "42809655",
@@ -765,7 +1191,23 @@
    "mensaje": "En una cohorte de 40 pacientes con síndrome VEXAS, el 52,5% presentó eventos trombóticos, asociados a activación endotelial y aumento del factor von Willebrand, el factor VIII y la generación de trombina.",
    "ojo": "Serie descriptiva sin ajuste multivariante; no se reporta IC95% para la proporción de trombosis.",
    "nota": "",
-   "doi": "10.1182/blood.2026035534"
+   "doi": "10.1182/blood.2026035534",
+   "resultado": {
+    "poblacion": "40 pacientes con síndrome VEXAS",
+    "comparacion": "Pacientes frente a controles de edad similar",
+    "desenlace": "Episodios trombóticos",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "21 (52,5 %) de los pacientes",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "43223458",
@@ -792,7 +1234,9 @@
    "mensaje": "Una revisión narrativa advierte de que \"alta sensibilidad\" en dímero D refleja sensibilidad clínica dentro de algoritmos diagnósticos validados, no un umbral analítico armonizado como en la troponina de alta sensibilidad.",
    "ojo": "Revisión de opinión, sin metaanálisis ni datos primarios; útil para interpretar resultados de dímero D entre distintos ensayos comerciales.",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.12.008"
+   "doi": "10.1016/j.jtha.2026.12.008",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "43234159",
@@ -819,7 +1263,9 @@
    "mensaje": "Un comunicado conjunto de dos subcomités SSC de la ISTH revisa beneficios y limitaciones de los paneles multigénicos frente al estudio clásico de 5 trombofilias y propone un consenso multidisciplinar sobre su uso clínico.",
    "ojo": "Consenso de expertos, no una guía GRADE con niveles de evidencia formales; la evidencia sobre el uso clínico de paneles multigénicos sigue siendo limitada según el propio documento.",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.12.005"
+   "doi": "10.1016/j.jtha.2026.12.005",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "43240831",
@@ -846,7 +1292,9 @@
    "mensaje": "Pacientes y profesionales señalan el retorno a la actividad previa, la carga del tratamiento, los síntomas crónicos y el impacto psicológico como desenlaces clave no siempre recogidos en los ensayos de TEV.",
    "ojo": "Diseño cualitativo exploratorio, sin datos de incidencia; informará un futuro core outcome set internacional de TEV.",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.12.011"
+   "doi": "10.1016/j.jtha.2026.12.011",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42487451",
@@ -873,7 +1321,23 @@
    "mensaje": "Cohorte coreana de 112.522 supervivientes de cáncer de mama: sHR de TEV 1,68 global, 7,78 en el primer año, persistente más allá (1,34), mayor con taxanos (1,73) que con antraciclinas (1,11).",
    "ojo": "Cohorte retrospectiva coreana; sin ajuste explícito por hormonoterapia/anti-HER2; posible sesgo de vigilancia diagnóstica en el primer año",
    "nota": "",
-   "doi": "10.1002/ijc.70662"
+   "doi": "10.1002/ijc.70662",
+   "resultado": {
+    "poblacion": "112.522 supervivientes de cáncer de mama en Corea, emparejadas 1:3 con mujeres sin cáncer",
+    "comparacion": "Supervivientes frente a mujeres sin antecedente de cáncer",
+    "desenlace": "TEV",
+    "medida": "sHR",
+    "valor": "1,68",
+    "ic": "1,61-1,75",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Primer año: sHR 7,78 (6,88-8,80). Después del primer año: sHR 1,34 (1,28-1,40)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42790256",
@@ -902,7 +1366,23 @@
    "mensaje": "Cohorte STOP-SPAM (n=311): anticoagulación vs. antiagregación en ictus con cáncer activo, sHR de recurrencia 0,31 tras IPTW, a costa de más sangrado, TEV y mortalidad.",
    "ojo": "Observacional, elección de tratamiento por el clínico; confusión residual por indicación probable pese a IPTW",
    "nota": "",
-   "doi": "10.1016/j.jns.2026.126173"
+   "doi": "10.1016/j.jns.2026.126173",
+   "resultado": {
+    "poblacion": "311 pacientes con neoplasia activa e ictus isquémico en un centro",
+    "comparacion": "Anticoagulación frente a antiagregación",
+    "desenlace": "Ictus isquémico recurrente a 180 días",
+    "medida": "sHR",
+    "valor": "0,31",
+    "ic": "0,19-0,52",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Hemorragia mayor: 13,0 % frente a 5,1 %. Mortalidad: 55,1 % frente a 25,7 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "43187048",
@@ -928,7 +1408,9 @@
    "mensaje": "Registro WiCTEG en mujeres con cáncer: fenotipo hipercoagulable por TEG concordante con Khorana score, discriminación limitada para TEV (solo título verificado).",
    "ojo": "Sin abstract disponible en la API de PubMed; solo título verificado",
    "nota": "",
-   "doi": "10.1002/ajh.70567"
+   "doi": "10.1002/ajh.70567",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "43196142",
@@ -955,7 +1437,9 @@
    "mensaje": "Revisión narrativa: enzalutamida/apalutamida reducirían por PBPK la exposición a apixabán/rivaroxabán, pero una cohorte poblacional no mostró más trombosis ni sangrado.",
    "ojo": "Sin datos primarios propios; interacción PK predicha, no confirmada in vivo",
    "nota": "",
-   "doi": "10.1177/10600280261515131"
+   "doi": "10.1177/10600280261515131",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "43216615",
@@ -982,7 +1466,23 @@
    "mensaje": "Estudio multicohorte de proteómica: C9 asociado a TEV aguda (OR 2,56) y TEV previa (OR 1,46), con mejora del AUC diagnóstico al combinarlo con dímero D.",
    "ojo": "No es un estudio oncológico; hallazgo de descubrimiento/validación temprana, pendiente de umbrales clínicos",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.12.006"
+   "doi": "10.1016/j.jtha.2026.12.006",
+   "resultado": {
+    "poblacion": "Pacientes con sospecha de TEV aguda en urgencias (cohorte VEBIOS ER, n=96); réplica en DFW-VTE (n=200)",
+    "comparacion": "Complemento C9 plasmático, por cada desviación estándar de aumento",
+    "desenlace": "TEV aguda (ajustada por edad y sexo)",
+    "medida": "OR",
+    "valor": "2,56",
+    "ic": "1,55-4,61",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Réplica en DFW-VTE: OR 2,56 (1,78-3,83)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "43149716",
@@ -1010,7 +1510,32 @@
    "mensaje": "La quimioterapia <24h postcateterización, el antecedente de catéter venoso central y varios marcadores de coagulación predicen la PICC-RVT en cáncer de mama.",
    "ojo": "Observacional/exploratorio, monoétnico, sin validación externa; random forest solo para jerarquizar variables",
    "nota": "",
-   "doi": "10.1007/s00520-026-11550-9"
+   "doi": "10.1007/s00520-026-11550-9",
+   "resultado": {
+    "poblacion": "2659 pacientes con cáncer de mama y PICC en tres hospitales de Hunan (China)",
+    "comparacion": "Quimioterapia en las 24 h siguientes a la inserción frente a más tarde",
+    "desenlace": "Trombosis venosa asociada al PICC",
+    "medida": "OR",
+    "valor": "3,00",
+    "ic": "2,09-4,29",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Incidencia global: 5,53 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "41552715",
+     "id": "41552715",
+     "titulo": "Development and preliminary validation of a PICC-related venous thrombosis risk prediction model for cancer patients: A systematic review and meta-analysis predominantly based on Chinese populations",
+     "cita": "Zhang J, et al. Asia Pac J Oncol Nurs. 2026.",
+     "relacion": "relacionado",
+     "motivo": "Metaanálisis y modelo de riesgo sobre el mismo problema, la trombosis asociada al PICC en pacientes con cáncer."
+    }
+   ]
   },
   {
    "id": "43171037",
@@ -1038,7 +1563,23 @@
    "mensaje": "AUC agrupada 0,81 pero solo el 18% de los estudios con tamaño muestral adecuado y el 73% con alto riesgo de sesgo.",
    "ojo": "Solo 18% EPV>20; 73% alto riesgo de sesgo; solo 45% validación externa",
    "nota": "",
-   "doi": "10.1007/s12029-026-01651-3"
+   "doi": "10.1007/s12029-026-01651-3",
+   "resultado": {
+    "poblacion": "Cirugía abdominopélvica por tumor maligno: 11 estudios, 8207 pacientes",
+    "comparacion": "Modelos de predicción de riesgo (sin comparador)",
+    "desenlace": "Discriminación para la TEV posoperatoria",
+    "medida": "AUC",
+    "valor": "0,81",
+    "ic": "0,76-0,85",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Incidencia agrupada de TEV: 8,4 % (IC 95 % 7,8-9,1)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "43160340",
@@ -1067,7 +1608,40 @@
    "mensaje": "Amivantamab+lazertinib y osimertinib+quimioterapia mejoran SG frente a osimertinib, con más toxicidad incluido TEV con amivantamab (37%, grado≥3 11%).",
    "ojo": "Objetivo primario oncológico, no trombosis; comparación indirecta entre estrategias no concluyente; sin IC95% para el dato de TEV",
    "nota": "",
-   "doi": "10.1016/j.critrevonc.2026.105762"
+   "doi": "10.1016/j.critrevonc.2026.105762",
+   "resultado": {
+    "poblacion": "CPNM avanzado con mutación de EGFR sin tratamiento previo: 30 ensayos (7551 pacientes para supervivencia global)",
+    "comparacion": "Amivantamab más lazertinib frente a osimertinib",
+    "desenlace": "Supervivencia global (metaanálisis en red)",
+    "medida": "HR",
+    "valor": "0,75",
+    "ic": "0,59-0,95",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "TEV asociada a amivantamab: 37 % (grado ≥3: 11 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "40923797",
+     "id": "",
+     "titulo": "Overall Survival with Amivantamab-Lazertinib in EGFR-Mutated Advanced NSCLC",
+     "cita": "Yang JC, et al. N Engl J Med. 2025.",
+     "relacion": "relacionado",
+     "motivo": "MARIPOSA aporta la comparación directa de amivantamab y lazertinib con osimertinib; la HR de mortalidad es la misma (0,75)."
+    },
+    {
+     "pmid": "37937763",
+     "id": "",
+     "titulo": "Osimertinib with or without Chemotherapy in EGFR-Mutated Advanced NSCLC",
+     "cita": "Planchard D, et al. N Engl J Med. 2023.",
+     "relacion": "relacionado",
+     "motivo": "FLAURA2 aporta la comparación directa de osimertinib más quimioterapia con osimertinib; la HR de progresión es la misma (0,62)."
+    }
+   ]
   },
   {
    "id": "42815881",
@@ -1093,7 +1667,23 @@
    "mensaje": "Prevalencia de TEV tardía 1,8% vs 0,7% en controles, con riesgo más alto en linfoma de Hodgkin y asociado a radioterapia torácica/abdominal y hormonas sexuales.",
    "ojo": "Población de supervivencia a largo plazo, no oncología activa adulta; comparación de prevalencia transversal; varios IC95% rozan 1",
    "nota": "",
-   "doi": "10.1182/bloodadvances.2026020935"
+   "doi": "10.1182/bloodadvances.2026020935",
+   "resultado": {
+    "poblacion": "5229 supervivientes de cáncer infantil y 737 controles de la comunidad",
+    "comparacion": "Supervivientes frente a controles",
+    "desenlace": "TEV tardía (≥5 años desde el diagnóstico)",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "0,02",
+    "grupos": "94 (1,8 %) frente a 5 (0,7 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "43171233",
@@ -1119,7 +1709,9 @@
    "mensaje": "Revisión narrativa sobre hematopoyesis clonal y su posible impacto pronóstico en recurrencia de TEV y sangrado por anticoagulación.",
    "ojo": "Revisión narrativa, solo referencia de contexto",
    "nota": "",
-   "doi": "10.1182/hematology.2026000792"
+   "doi": "10.1182/hematology.2026000792",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "43172078",
@@ -1145,7 +1737,9 @@
    "mensaje": "Revisión sistemática narrativa: PORTs con menor tasa de infección, trombosis y flebitis, y mayor satisfacción, que PICC/Hickman.",
    "ojo": "Síntesis narrativa por heterogeneidad; sin metaanálisis cuantitativo de trombosis",
    "nota": "",
-   "doi": "10.1016/j.soncn.2026.152434"
+   "doi": "10.1016/j.soncn.2026.152434",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "43084330",
@@ -1173,7 +1767,32 @@
    "mensaje": "KN060 en dosis única postoperatoria cumplió no inferioridad frente a enoxaparina 40 mg/día para ETEV en flebografía, sin sangrado mayor ni SNMCR.",
    "ojo": "Sin IC95% ni p en el abstract; fase 2 abierta, ~50 por brazo; contexto quirúrgico no oncológico.",
    "nota": "",
-   "doi": "10.1001/jamasurg.2026.5668"
+   "doi": "10.1001/jamasurg.2026.5668",
+   "resultado": {
+    "poblacion": "241 pacientes con artroplastia total de rodilla primaria en China (213 en el análisis de eficacia)",
+    "comparacion": "KN060 en dosis única (2,5, 5,0 o 7,5 mg/kg) frente a enoxaparina 40 mg al día",
+    "desenlace": "TEV en la venografía de los días 10 a 14",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "0/52 (0 %), 1/52 (1,9 %) y 1/54 (1,9 %) frente a 4/55 (7,3 %); no inferioridad con las tres dosis",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "34297496",
+     "id": "",
+     "titulo": "Abelacimab for Prevention of Venous Thromboembolism",
+     "cita": "Verhamme P, et al. N Engl J Med. 2021.",
+     "relacion": "confirma",
+     "motivo": "Abelacimab, otro inhibidor del factor XI en dosis única, también previno la TEV tras artroplastia de rodilla con poca hemorragia."
+    }
+   ]
   },
   {
    "id": "43122953",
@@ -1201,7 +1820,23 @@
    "mensaje": "Upadacitinib controló irAE gastrointestinales o cutáneos grado 3-4 refractarios a corticoides, pero el 24% lo suspendió por efectos adversos, 2 de ellos tromboembólicos.",
    "ojo": "Muy pequeña, sin control; no aclara si los eventos fueron venosos o arteriales ni su atribución.",
    "nota": "",
-   "doi": "10.1093/oncolo/oyag467"
+   "doi": "10.1093/oncolo/oyag467",
+   "resultado": {
+    "poblacion": "17 pacientes con efectos inmunomediados graves refractarios a corticoides",
+    "comparacion": "Inhibidores de JAK, sobre todo upadacitinib (sin comparador)",
+    "desenlace": "Respuesta del efecto inmunomediado",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "Respuesta en los 16 evaluables; retirada por efectos adversos en 4 de 17 (24 %), con 2 tromboembolismos",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42669043",
@@ -1229,7 +1864,32 @@
    "mensaje": "Menos trombosis valvular subclínica con ACOD, con seguridad no inferior a la aspirina a 12 meses.",
    "ojo": "Objetivo de eficacia de imagen, no clínico; no oncológico; online desde agosto.",
    "nota": "",
-   "doi": "10.1001/jama.2026.17036"
+   "doi": "10.1001/jama.2026.17036",
+   "resultado": {
+    "poblacion": "360 pacientes de 65 a 80 años tras TAVI",
+    "comparacion": "Monoterapia con anticoagulante oral directo anti-Xa frente a ácido acetilsalicílico, 12 meses",
+    "desenlace": "Trombosis de los velos protésicos (HALT) en la TC a los 12 meses",
+    "medida": "RR",
+    "valor": "0,55",
+    "ic": "0,37-0,82",
+    "nivelIc": "95 %",
+    "p": "0,004",
+    "grupos": "27 (16,2 %) frente a 48 (28,6 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "35373583",
+     "id": "",
+     "titulo": "Edoxaban Versus Dual Antiplatelet Therapy for Leaflet Thrombosis and Cerebral Thromboembolism After TAVR: The ADAPT-TAVR Randomized Clinical Trial",
+     "cita": "Park DW, et al. Circulation. 2022.",
+     "relacion": "matiza",
+     "motivo": "En ADAPT-TAVR la reducción de trombosis valvular con edoxabán no fue significativa frente a la doble antiagregación."
+    }
+   ]
   },
   {
    "id": "42998669",
@@ -1258,7 +1918,40 @@
    "mensaje": "Amrecibart y cenvacibart (anti-FXI/FXIa) redujeron a la mitad la TEV confirmada a los 14 días tras inserción de PICC frente a placebo, sin hemorragia mayor, en cohorte con 61,9% de cáncer activo.",
    "ojo": "IC de TEV global al 90%, no al 95%; 1 muerte por hemorragia subdural traumática en brazo cenvacibart; financiado por Regeneron; % cáncer activo (61,9%) de fuente secundaria HCPLive, no del abstract oficial.",
    "nota": "% de cáncer activo y edad media proceden de HCPLive (fuente secundaria), no del abstract de PubMed",
-   "doi": "10.1016/S2352-3026(26)00249-8"
+   "doi": "10.1016/S2352-3026(26)00249-8",
+   "resultado": {
+    "poblacion": "195 adultos a los que se inserta un PICC",
+    "comparacion": "Amrecibart o cenvacibart en dosis única frente a placebo",
+    "desenlace": "TEV adjudicada hasta el día 14 (amrecibart frente a placebo)",
+    "medida": "OR",
+    "valor": "0,37",
+    "ic": "0,18-0,65",
+    "nivelIc": "90 % (de credibilidad)",
+    "p": "",
+    "grupos": "Amrecibart 13/65 (20 %) y cenvacibart 13/66 (20 %) frente a placebo 27/63 (43 %); cenvacibart: OR 0,36 (0,17-0,64)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "34297496",
+     "id": "",
+     "titulo": "Abelacimab for Prevention of Venous Thromboembolism",
+     "cita": "Verhamme P, et al. N Engl J Med. 2021.",
+     "relacion": "relacionado",
+     "motivo": "Misma estrategia, inhibir el factor XI para prevenir la TEV, en artroplastia de rodilla."
+    },
+    {
+     "pmid": "42275249",
+     "id": "42275249",
+     "titulo": "Anticoagulation with the mechanistically distinct FXI/FXIa antibodies amrecibart (REGN9933A2) and cenvacibart (REGN7508Cat)",
+     "cita": "Chalothorn D, et al. Blood. 2026.",
+     "relacion": "relacionado",
+     "motivo": "Estudio preclínico y de fase 1 de los mismos dos anticuerpos."
+    }
+   ]
   },
   {
    "id": "42594225",
@@ -1284,7 +1977,32 @@
    "mensaje": "En >700.000 pacientes con cáncer, la transfusión de hematíes se asoció de forma independiente a mayor riesgo de TEV; los ESA perdieron la significación tras ajustar por confusores variables en el tiempo.",
    "ojo": "Posible error de transcripción en el IC95% crudo de ESA (asimétrico); diseño observacional; solo población coreana.",
    "nota": "",
-   "doi": "10.1080/07853890.2026.2716953"
+   "doi": "10.1080/07853890.2026.2716953",
+   "resultado": {
+    "poblacion": "710.910 pacientes con cáncer de nuevo diagnóstico en Corea (casos cruzados en quienes tuvieron trombosis venosa)",
+    "comparacion": "Transfusión de hematíes: 12 semanas previas a la trombosis frente a periodo de control",
+    "desenlace": "Trombosis venosa (OR ajustada)",
+    "medida": "OR",
+    "valor": "1,44",
+    "ic": "1,32-1,58",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Transfusión: 6,85 % frente a 1,79 %. Agentes eritropoyéticos: OR ajustada 1,12 (0,93-1,36)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "18314434",
+     "id": "",
+     "titulo": "Venous thromboembolism and mortality associated with recombinant erythropoietin and darbepoetin administration for the treatment of cancer-associated anemia",
+     "cita": "Bennett CL, et al. JAMA. 2008.",
+     "relacion": "contradice",
+     "motivo": "El metaanálisis de ensayos de 2008 encontró más TEV con agentes eritropoyéticos (RR 1,57); aquí la asociación desaparece tras el ajuste."
+    }
+   ]
   },
   {
    "id": "42412361",
@@ -1310,7 +2028,23 @@
    "mensaje": "En pacientes con VHB/VHC/hepatopatía alcohólica sin cáncer previo, los ACOD se asociaron a menor riesgo de hepatocarcinoma de nueva aparición que la warfarina, sobre todo en VHC y hepatopatía alcohólica.",
    "ojo": "Posible confusión por indicación; sin datos de gravedad hepática ni carga viral; sin análisis de dosis/adherencia; hallazgo hipótesis-generador.",
    "nota": "",
-   "doi": "10.1007/s12072-026-11117-0"
+   "doi": "10.1007/s12072-026-11117-0",
+   "resultado": {
+    "poblacion": "29.332 pacientes emparejados con hepatopatía por VHB, VHC o alcohol en Taiwán",
+    "comparacion": "Anticoagulantes orales directos frente a warfarina",
+    "desenlace": "Carcinoma hepatocelular de nueva aparición (HR ajustada)",
+    "medida": "HR",
+    "valor": "0,47",
+    "ic": "0,26-0,85",
+    "nivelIc": "95 %",
+    "p": "0,013",
+    "grupos": "",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "43116826",
@@ -1336,7 +2070,32 @@
    "mensaje": "En policitemia vera, el interferón-alfa se asoció a menor incidencia de un compuesto de MACE (muerte, trombosis, IC o HP de nueva aparición) que la hidroxiurea.",
    "ojo": "No aleatorizado; sin desglose de IC95% para el componente aislado de trombosis; los autores piden confirmación prospectiva.",
    "nota": "",
-   "doi": "10.1111/ejh.70383"
+   "doi": "10.1111/ejh.70383",
+   "resultado": {
+    "poblacion": "Policitemia vera: 565 pacientes por grupo emparejado",
+    "comparacion": "Interferón alfa frente a hidroxiurea",
+    "desenlace": "Muerte, trombosis arterial o venosa, insuficiencia cardiaca o hipertensión pulmonar de nueva aparición",
+    "medida": "HR",
+    "valor": "0,71",
+    "ic": "0,56-0,90",
+    "nivelIc": "95 %",
+    "p": "<0,001",
+    "grupos": "20,5 % frente a 30,3 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "35007321",
+     "id": "",
+     "titulo": "A randomized phase 3 trial of interferon-α vs hydroxyurea in polycythemia vera and essential thrombocythemia",
+     "cita": "Mascarenhas J, et al. Blood. 2022.",
+     "relacion": "matiza",
+     "motivo": "En el ensayo aleatorizado MPN-RC 112, interferón e hidroxiurea no difirieron en episodios trombóticos; la ventaja de esta cohorte es sobre un compuesto que incluye la muerte."
+    }
+   ]
   },
   {
    "id": "41552715",
@@ -1363,7 +2122,23 @@
    "mensaje": "Revisión sistemática de 32 cohortes (n=28.813) y validación preliminar en un centro (n=338, 15 eventos) de un modelo de puntos para TVP asociada a PICC en cáncer.",
    "ojo": "Validación infrapotenciada (15 eventos vs >100 recomendados); un solo centro chino; epub original dic-2025, no es hallazgo nuevo de esta semana en sentido estricto.",
    "nota": "Epub original dic-2025; alcanza ahora la eCollection de dic-2026",
-   "doi": "10.1016/j.apjon.2025.100839"
+   "doi": "10.1016/j.apjon.2025.100839",
+   "resultado": {
+    "poblacion": "Pacientes con cáncer y PICC: 32 cohortes (28.813 personas); validación en 338 pacientes",
+    "comparacion": "Modelo de riesgo derivado del metaanálisis (sin comparador)",
+    "desenlace": "Discriminación para la trombosis venosa asociada al PICC",
+    "medida": "AUC",
+    "valor": "0,792",
+    "ic": "0,653-0,931",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "15 trombosis en la validación (4,4 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42095240",
@@ -1391,7 +2166,9 @@
    "mensaje": "Ensayo piloto de factibilidad (no de eficacia) en NMP JAK2+: cumplió reclutamiento y adherencia, sin eventos trombóticos ni hemorrágicos en 6 meses.",
    "ojo": "Objetivo primario fue factibilidad, no eficacia; sin eventos no permite estimar diferencias clínicas; desequilibrio basal entre brazos (casos incidentes).",
    "nota": "",
-   "doi": "10.3324/haematol.2026.301040"
+   "doi": "10.3324/haematol.2026.301040",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "43117466",
@@ -1417,7 +2194,32 @@
    "mensaje": "Metaanálisis frecuentista y bayesiano de 24 estudios en TEV general (no específico de cáncer): sin diferencias en recurrencia, menos sangrado con apixabán.",
    "ojo": "Certeza de la evidencia baja-muy baja (GRADE); no analiza subgrupo oncológico; no es específico de CAT.",
    "nota": "",
-   "doi": "10.1007/s11239-026-03438-6"
+   "doi": "10.1007/s11239-026-03438-6",
+   "resultado": {
+    "poblacion": "Adultos con TEV: 26 estudios (24 en los metaanálisis principales)",
+    "comparacion": "Apixabán frente a rivaroxabán",
+    "desenlace": "TEV recurrente (HR ajustada)",
+    "medida": "HR",
+    "valor": "0,86",
+    "ic": "0,63-1,17",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Hemorragia: HR ajustada 0,73 (0,60-0,89)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "41812192",
+     "id": "",
+     "titulo": "Bleeding Risk with Apixaban vs. Rivaroxaban in Acute Venous Thromboembolism",
+     "cita": "Castellucci LA, et al. N Engl J Med. 2026.",
+     "relacion": "confirma",
+     "motivo": "COBRRA, aleatorizado, también encontró menos hemorragia con apixabán. El metaanálisis podría incluirlo, así que no son del todo independientes."
+    }
+   ]
   },
   {
    "id": "43072690",
@@ -1445,7 +2247,40 @@
    "mensaje": "Iniciar un ACOD en vez de HBPM en TEV con cáncer y metástasis cerebrales se asoció a menor HIC acumulada a 12 meses (HR 0,84), con beneficio consistente en los cinco tipos de cáncer analizados.",
    "ojo": "Retrospectivo, datos administrativos (TriNetX), desenlaces por códigos diagnósticos; los autores piden confirmación prospectiva; sangrado atendido y mortalidad son análisis descriptivos, no contrastes formales.",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.11.005"
+   "doi": "10.1016/j.jtha.2026.11.005",
+   "resultado": {
+    "poblacion": "Tumor sólido, metástasis cerebrales y TEV: 4252 pacientes por grupo emparejado",
+    "comparacion": "Anticoagulantes orales directos frente a HBPM",
+    "desenlace": "Hemorragia intracraneal a 12 meses",
+    "medida": "HR",
+    "valor": "0,84",
+    "ic": "0,72-0,98",
+    "nivelIc": "95 %",
+    "p": "0,03",
+    "grupos": "9,0 % (8,1-10,1 %) frente a 10,5 % (9,4-11,6 %). Mortalidad: 48,3 % frente a 54,5 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "40953341",
+     "id": "",
+     "titulo": "Intracranial Hemorrhage With Direct Oral Anticoagulants vs Low-Molecular-Weight Heparin in Brain Tumors: A Review and Meta-Analysis",
+     "cita": "Goulart TO, et al. Neurology. 2025.",
+     "relacion": "matiza",
+     "motivo": "En metástasis cerebrales, el metaanálisis previo no halló diferencia significativa (RR 0,86; 0,44-1,68); la cohorte nueva, mucho mayor, sí observa menos hemorragia intracraneal."
+    },
+    {
+     "pmid": "33351124",
+     "id": "",
+     "titulo": "Intracranial hemorrhage with direct oral anticoagulants in patients with brain metastases",
+     "cita": "Leader A, et al. Blood Adv. 2020.",
+     "relacion": "confirma",
+     "motivo": "La cohorte de 2020, con 96 pacientes, tampoco encontró más hemorragia intracraneal con los anticoagulantes orales directos."
+    }
+   ]
   },
   {
    "id": "43102749",
@@ -1471,7 +2306,23 @@
    "mensaje": "D-dímero ≥1,0 µg/mL se asoció a peor SG y SLP y a una incidencia de CAT a 6 meses unas cuatro veces mayor en cáncer biliar irresecable en quimioterapia de primera línea.",
    "ojo": "Unicéntrico y retrospectivo; el abstract no detalla el método de ajuste multivariante ni reporta IC95% para la incidencia de CAT.",
    "nota": "",
-   "doi": "10.1007/s10147-026-03254-1"
+   "doi": "10.1007/s10147-026-03254-1",
+   "resultado": {
+    "poblacion": "147 pacientes con cáncer de vía biliar irresecable y quimioterapia de primera línea",
+    "comparacion": "Dímero D ≥1,0 µg/ml frente a <1,0 µg/ml",
+    "desenlace": "Supervivencia global (riesgo de muerte)",
+    "medida": "HR",
+    "valor": "2,89",
+    "ic": "1,90-4,40",
+    "nivelIc": "95 %",
+    "p": "<0,001",
+    "grupos": "Mediana: 8,6 frente a 27,9 meses. Trombosis asociada a cáncer a 6 meses: 22,8 % frente a 5,5 % (p=0,006)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42623680",
@@ -1497,7 +2348,32 @@
    "mensaje": "Cohorte retrospectiva sobre el efecto de la terapia citorreductora en la trombosis de vena esplácnica asociada a NMP; cifras no verificadas por bloqueo de PubMed esta semana.",
    "ojo": "Pendiente de revisar con cifras en próxima sesión",
    "nota": "Solo título y cita verificados; abstract bloqueado por rate-limit persistente (4 intentos).",
-   "doi": "10.1182/bloodadvances.2026020925"
+   "doi": "10.1182/bloodadvances.2026020925",
+   "resultado": {
+    "poblacion": "757 pacientes con neoplasia mieloproliferativa y trombosis venosa esplácnica",
+    "comparacion": "Tratamiento citorreductor frente a no recibirlo",
+    "desenlace": "Recurrencia trombótica",
+    "medida": "HR",
+    "valor": "0,67",
+    "ic": "0,50-0,89",
+    "nivelIc": "95 %",
+    "p": "0,01",
+    "grupos": "Recurrencia en el conjunto: 256 (34 %). Extensión o recurrencia esplácnica: HR 0,62 (0,42-0,90)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "30420642",
+     "id": "",
+     "titulo": "Hydroxyurea prevents arterial and late venous thrombotic recurrences in patients with myeloproliferative neoplasms but fails in the splanchnic venous district. Pooled analysis of 1500 cases",
+     "cita": "De Stefano V, et al. Blood Cancer J. 2018.",
+     "relacion": "contradice",
+     "motivo": "El análisis de 2018 no encontró beneficio de la hidroxiurea en la recurrencia esplácnica; aquí la citorreducción en conjunto sí se asocia a menos recurrencia."
+    }
+   ]
   },
   {
    "id": "43104549",
@@ -1525,7 +2401,9 @@
    "mensaje": "Revisión narrativa que resume la evidencia (mayormente retrospectiva y preclínica) sobre trombosis asociada a ICI, terapias celulares y vacunas, y sobre el posible efecto antitumoral de los anticoagulantes.",
    "ojo": "Narrativa, no sistemática; no reporta estimadores propios.",
    "nota": "Revisión narrativa incluida como referencia de contexto, no como hallazgo con datos propios.",
-   "doi": "10.1186/s40364-026-01028-5"
+   "doi": "10.1186/s40364-026-01028-5",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "43056324",
@@ -1551,7 +2429,23 @@
    "mensaje": "En pacientes con cáncer en tratamiento con bevacizumab, el diagnóstico de COVID-19 se asoció a mayor riesgo de TEV a 30 días, con aumento absoluto modesto y sin asociación significativa para trombosis arterial a 90 días.",
    "ojo": "Diseño observacional retrospectivo, no permite causalidad; incremento absoluto modesto; ventana 2019-2021 con variantes/vacunación cambiantes",
    "nota": "",
-   "doi": "10.1371/journal.pone.0362952"
+   "doi": "10.1371/journal.pone.0362952",
+   "resultado": {
+    "poblacion": "58.855 pacientes con cáncer tratados con bevacizumab en Francia",
+    "comparacion": "Los 30 días tras el diagnóstico de COVID-19 frente a sin COVID-19",
+    "desenlace": "TEV (HR ajustada)",
+    "medida": "HR",
+    "valor": "1,99",
+    "ic": "1,64-2,43",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "5589 TEV en 46.750 personas-año. Con riesgos competitivos: sHR ajustada 1,70 (1,40-2,07)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "43057126",
@@ -1578,7 +2472,32 @@
    "mensaje": "En cáncer activo con EP incidental en TC de estadificación, el tratamiento domiciliario (89,2% de la cohorte) se asoció a baja mortalidad y bajas tasas de sangrado y progresión trombótica a 90 días.",
    "ojo": "Sin IC95% ni p en el resumen; excluidos los hospitalizados (posible sesgo de selección); muertes concentradas en pacientes en cuidados paliativos",
    "nota": "",
-   "doi": "10.1016/j.thromres.2026.109913"
+   "doi": "10.1016/j.thromres.2026.109913",
+   "resultado": {
+    "poblacion": "212 pacientes con cáncer activo y embolia de pulmón incidental",
+    "comparacion": "Tratamiento domiciliario (sin comparación formal)",
+    "desenlace": "Mortalidad por cualquier causa a 90 días",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "5,2 % en el conjunto. En los tratados en casa: hemorragia clínicamente relevante 1,6 % y progresión de la tromboembolia 2,1 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "24616542",
+     "id": "",
+     "titulo": "Outpatient management of pulmonary embolism in cancer: data on a prospective cohort of 138 consecutive patients",
+     "cita": "Font C, et al. J Natl Compr Canc Netw. 2014.",
+     "relacion": "confirma",
+     "motivo": "Una cohorte española de 2014 ya describía un manejo ambulatorio seguro, sobre todo en la embolia incidental."
+    }
+   ]
   },
   {
    "id": "43053278",
@@ -1604,7 +2523,23 @@
    "mensaje": "En LMC tratada con distintos ITC, el perfil de toxicidad cardiovascular varió marcadamente frente a imatinib: dasatinib menor trombosis venosa pero mayor insuficiencia cardiaca; nilotinib mayor síndrome coronario agudo.",
    "ojo": "Sin IC95% para ninguna estimación; cohorte unicéntrica; sin denominadores por brazo ni recuento separado de eventos venosos/arteriales",
    "nota": "",
-   "doi": "10.1093/oncolo/oyag459"
+   "doi": "10.1093/oncolo/oyag459",
+   "resultado": {
+    "poblacion": "357 pacientes con leucemia mieloide crónica tratados con inhibidores de tirosina cinasa",
+    "comparacion": "Nilotinib frente a imatinib",
+    "desenlace": "Síndrome coronario agudo",
+    "medida": "HR",
+    "valor": "3,5",
+    "ic": "",
+    "nivelIc": "",
+    "p": "0,02",
+    "grupos": "Trombosis venosa con dasatinib: HR 0,1 (p=0,02). Sin diferencias entre fármacos en los episodios cardiovasculares mayores",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42574295",
@@ -1630,7 +2565,32 @@
    "mensaje": "En TEV provocado sin cáncer, la recurrencia a 24 meses tras suspender la anticoagulación fue 19,7% tras factores de riesgo mayores transitorios frente a 5,0% tras factores menores.",
    "ojo": "Estudio detenido antes de tiempo por el riesgo inesperadamente alto en factores mayores (posible sesgo de detención precoz/\"stopping bias\"); excluye cáncer, trombofilia mayor y ETEV asociada al embarazo; el abstract no detalla análisis ajustado.",
    "nota": "Comentario editorial acompañante: Nagler M. Blood. 2026;148(20):2441-2442, PMID 43018995, sin abstract.",
-   "doi": "10.1182/blood.2026034774"
+   "doi": "10.1182/blood.2026034774",
+   "resultado": {
+    "poblacion": "242 pacientes con TEV provocada que completaron al menos 3 meses de anticoagulación",
+    "comparacion": "Factor de riesgo transitorio mayor frente a menor",
+    "desenlace": "TEV recurrente a 24 meses",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "19,7 % (IC 95 % 11,0-30,2) frente a 5,0 % (2,2-9,5); en el conjunto, 9,5 % (6,0-14,0)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "40888734",
+     "id": "",
+     "titulo": "Apixaban for Extended Treatment of Provoked Venous Thromboembolism",
+     "cita": "Piazza G, et al. N Engl J Med. 2025.",
+     "relacion": "relacionado",
+     "motivo": "En HI-PRO, con TEV provocada y factores de riesgo persistentes, recurrió el 10,0 % con placebo; también cuestiona que el riesgo sea siempre bajo."
+    }
+   ]
   },
   {
    "id": "42611791",
@@ -1656,7 +2616,23 @@
    "mensaje": "En un ensayo fase 2a, sapablursen redujo significativamente la frecuencia de flebotomías en pacientes con PV, con mejoría sintomática en la cohorte de mayor dosis.",
    "ojo": "Diseño abierto, fase 2a, sin grupo placebo comparado directamente en el resumen; tamaño muestral pequeño; estudio descrito como en curso (\"ongoing\"); no es ETEV ni CAT.",
    "nota": "Comentario editorial acompañante: Ross DM. Blood. 2026;148(20):2439-2441, PMID 43019000, sin abstract.",
-   "doi": "10.1182/blood.2026033792"
+   "doi": "10.1182/blood.2026033792",
+   "resultado": {
+    "poblacion": "Policitemia vera dependiente de flebotomías (32 pacientes en la cohorte A y 17 en la B)",
+    "comparacion": "Sapablursén, frecuencia de flebotomías frente a la basal (cohorte A)",
+    "desenlace": "Cambio en flebotomías por semana",
+    "medida": "DM",
+    "valor": "-0,10",
+    "ic": "-0,13 a -0,07",
+    "nivelIc": "95 %",
+    "p": "<0,0001",
+    "grupos": "Cohorte B: -0,10 (-0,14 a -0,06). Mediana de flebotomías en la cohorte A: de 5,0 a 0",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "43013818",
@@ -1682,7 +2658,48 @@
    "mensaje": "Gran ensayo aleatorizado de no inferioridad entre tres pautas de profilaxis tras artroplastia electiva; no se pudieron verificar las cifras literalmente esta semana.",
    "ojo": "No se pudo acceder al texto literal del abstract en esta ejecución (bloqueo persistente de PubMed, varios intentos); solo título, autores y cita confirmados en el listado.",
    "nota": "Cifras de eficacia/seguridad pendientes de verificar literalmente en una próxima sesión, preferiblemente interactiva.",
-   "doi": "10.1056/NEJMoa2602435"
+   "doi": "10.1056/NEJMoa2602435",
+   "resultado": {
+    "poblacion": "15.317 pacientes con artroplastia programada de cadera o rodilla en el análisis por protocolo",
+    "comparacion": "Aspirina 81 mg cada 12 h frente a rivaroxabán 10 mg al día, 30 días (tercer grupo: warfarina)",
+    "desenlace": "Muerte por cualquier causa o TEV sintomática a 6 meses, diferencia de riesgos en puntos porcentuales",
+    "medida": "DR",
+    "valor": "0,30",
+    "ic": "-0,20 a 0,81",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Aspirina 77/6090 (1,26 %), warfarina 52/4231 (1,23 %) y rivaroxabán 47/4996 (0,94 %). No se demostró la no inferioridad de la aspirina (margen 0,69)",
+    "rar": "0,30 puntos porcentuales más con aspirina que con rivaroxabán",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "42437501",
+     "id": "42437501",
+     "titulo": "Rivaroxaban Then Aspirin vs. Aspirin Alone after Total Hip or Knee Arthroplasty",
+     "cita": "Shivakumar S, et al. N Engl J Med. 2026.",
+     "relacion": "matiza",
+     "motivo": "EPCAT III concluyó que la aspirina sola no es inferior, pero la comparó con 5 días de rivaroxabán seguidos de aspirina, no con 30 días de rivaroxabán."
+    },
+    {
+     "pmid": "35997730",
+     "id": "",
+     "titulo": "Effect of Aspirin vs Enoxaparin on Symptomatic Venous Thromboembolism in Patients Undergoing Hip or Knee Arthroplasty: The CRISTAL Randomized Trial",
+     "cita": "CRISTAL Study Group, et al. JAMA. 2022.",
+     "relacion": "confirma",
+     "motivo": "En CRISTAL la aspirina tampoco cumplió el criterio de no inferioridad, en ese caso frente a enoxaparina."
+    },
+    {
+     "pmid": "29466159",
+     "id": "",
+     "titulo": "Aspirin or Rivaroxaban for VTE Prophylaxis after Hip or Knee Arthroplasty",
+     "cita": "Anderson DR, et al. N Engl J Med. 2018.",
+     "relacion": "matiza",
+     "motivo": "En EPCAT II la aspirina no fue inferior, pero todos los pacientes habían recibido antes 5 días de rivaroxabán."
+    }
+   ]
   },
   {
    "id": "43032915",
@@ -1709,7 +2726,9 @@
    "mensaje": "Protocolo de ensayo fase II que evaluará si la aspirina a dosis bajas durante 6 meses reduce con seguridad el riesgo de trombosis en varones con cáncer testicular en quimioterapia.",
    "ojo": "Es solo el protocolo; no hay datos de eficacia/seguridad todavía.",
    "nota": "Solo se confirmó literalmente el resumen en lenguaje llano (plain language summary); no el abstract científico completo. NCT06866964.",
-   "doi": "10.1080/14796694.2026.2759456"
+   "doi": "10.1080/14796694.2026.2759456",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42971251",
@@ -1736,7 +2755,32 @@
    "mensaje": "En pacientes con cáncer, el Factor V Leiden y la mutación G20210A de la protrombina se asociaron a mayor probabilidad de trombosis asociada a cáncer, con certeza de la evidencia moderada para el primero y baja o muy baja para el resto, sin apoyo para el cribado genético universal.",
    "ojo": "Certeza GRADE moderada solo para FVL, baja/muy baja para el resto; sin valores de p en el abstract; heterogeneidad I²=32% en el resultado principal; MTHFR y grupo sanguíneo basados en solo 2 estudios",
    "nota": "",
-   "doi": "10.1055/a-2994-8843"
+   "doi": "10.1055/a-2994-8843",
+   "resultado": {
+    "poblacion": "Adultos con cáncer: 21 estudios, 4479 pacientes (1115 con TEV)",
+    "comparacion": "Factor V Leiden frente a no portadores",
+    "desenlace": "Trombosis asociada a cáncer",
+    "medida": "OR",
+    "valor": "2,48",
+    "ic": "1,75-3,51",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Protrombina G20210A: OR 2,67 (1,56-4,58)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "15701913",
+     "id": "",
+     "titulo": "Malignancies, prothrombotic mutations, and the risk of venous thrombosis",
+     "cita": "Blom JW, et al. JAMA. 2005.",
+     "relacion": "confirma",
+     "motivo": "El estudio MEGA ya describía mayor riesgo de trombosis en pacientes con cáncer portadores de factor V Leiden."
+    }
+   ]
   },
   {
    "id": "42970177",
@@ -1764,7 +2808,23 @@
    "mensaje": "Cohorte de gran tamaño sobre incidencia, factores predictivos y resultados de TEV tras cirugía de cáncer de mama; abstract no recuperado por rate-limiting de PubMed.",
    "ojo": "Pendiente de verificar cifras con el abstract o texto completo en una próxima sesión",
    "nota": "Solo título y cita verificados; abstract pendiente por rate-limiting persistente de PubMed.",
-   "doi": "10.1007/s10549-026-08118-w"
+   "doi": "10.1007/s10549-026-08118-w",
+   "resultado": {
+    "poblacion": "270.564 mujeres con cirugía por cáncer de mama sin reconstrucción simultánea",
+    "comparacion": "Mastectomía total frente a parcial",
+    "desenlace": "TEV posoperatoria",
+    "medida": "OR",
+    "valor": "2,58",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "TEV en 465 pacientes (0,2 %). Mortalidad a 30 días con y sin TEV: 1,9 % frente a 0,1 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42982053",
@@ -1791,7 +2851,9 @@
    "mensaje": "Editorial que comenta el metaanálisis de Campello et al. (mismo número) sobre trombofilia hereditaria y CAT, discutiendo si el cribado genético está justificado en la práctica clínica.",
    "ojo": "Sin datos primarios propios; comentario de opinión sobre el estudio de Campello et al.",
    "nota": "Abstract marcado como 'Not applicable' en PubMed por ser editorial.",
-   "doi": "10.1055/a-2997-0434"
+   "doi": "10.1055/a-2997-0434",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42994412",
@@ -1819,7 +2881,23 @@
    "mensaje": "En el registro RIETE 2013-2024, la HBPM fue la pauta más usada en EP hospitalaria (83,2%), con amplia variación geográfica y una tendencia leve hacia más uso de heparina no fraccionada, que fue menos frecuente en pacientes con cáncer activo.",
    "ojo": "El cáncer activo se asoció negativamente al uso de HNF en el análisis multivariable, pero el abstract no reporta OR/HR ni IC95% para esta asociación; no es un estudio centrado en cáncer",
    "nota": "",
-   "doi": "10.1055/a-2998-7725"
+   "doi": "10.1055/a-2998-7725",
+   "resultado": {
+    "poblacion": "36.210 adultos hospitalizados por embolia de pulmón aguda en 31 países (RIETE)",
+    "comparacion": "Sin comparador (tendencia de 2013 a 2024)",
+    "desenlace": "Anticoagulación inicial",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "HBPM 83,2 %, heparina no fraccionada 7,1 % y anticoagulantes orales directos 6,8 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42995106",
@@ -1847,7 +2925,9 @@
    "mensaje": "Carta (Letter) sin abstract disponible en PubMed sobre factores de riesgo de recurrencia de TEV en pacientes con cáncer activo tratados con ACOD.",
    "ojo": "Sin abstract disponible; no se pueden reportar cifras",
    "nota": "",
-   "doi": "10.1016/j.ejim.2026.107272"
+   "doi": "10.1016/j.ejim.2026.107272",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42960050",
@@ -1876,7 +2956,23 @@
    "mensaje": "De 280 antineoplásicos evaluados en VigiBase, 19 muestran una señal significativa de TEV, con lenalidomida, bevacizumab y ciproterona a la cabeza y nintedanib como asociación nueva.",
    "ojo": "Diseño de farmacovigilancia: no permite incidencia real ni causalidad; sesgo de notificación/indicación; datos extraídos en marzo 2024.",
    "nota": "",
-   "doi": "10.1016/j.bvth.2026.100212"
+   "doi": "10.1016/j.bvth.2026.100212",
+   "resultado": {
+    "poblacion": "37.803 notificaciones de TEV con antineoplásicos en VigiBase",
+    "comparacion": "Lenalidomida frente al resto de fármacos de la base",
+    "desenlace": "Notificación de TEV (OR de notificación ajustada)",
+    "medida": "ROR",
+    "valor": "3,64",
+    "ic": "3,47-3,82",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Bevacizumab: ROR 3,64 (3,43-3,86). Ciproterona: ROR 3,52 (2,55-4,87)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42644221",
@@ -1905,7 +3001,32 @@
    "mensaje": "En cirugía por cáncer de ovario avanzado/recurrente, SHR-2004 mostró TEV a 28 días numéricamente menor que enoxaparina-rivaroxabán, con sangrado similar.",
    "ojo": "Fase 2 exploratoria y abierta, no diseñada para superioridad (IC cruza el 0); sin HR/OR ni p en el resumen.",
    "nota": "",
-   "doi": "10.1002/ajh.70481"
+   "doi": "10.1002/ajh.70481",
+   "resultado": {
+    "poblacion": "198 pacientes con cirugía por cáncer de ovario (181 con ecografía según protocolo)",
+    "comparacion": "SHR-2004 frente a enoxaparina seguida de rivaroxabán",
+    "desenlace": "TEV a los 28 días, diferencia en puntos porcentuales",
+    "medida": "DR",
+    "valor": "-8,4",
+    "ic": "-19,9 a 3,1",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "11 (12,6 %) frente a 19 (20,2 %). Hemorragia mayor o clínicamente relevante: 2/90 (2,2 %) frente a 2/108 (1,9 %)",
+    "rar": "8,4 puntos porcentuales menos con SHR-2004 (IC 95 %: 19,9 menos a 3,1 más)",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "34297496",
+     "id": "",
+     "titulo": "Abelacimab for Prevention of Venous Thromboembolism",
+     "cita": "Verhamme P, et al. N Engl J Med. 2021.",
+     "relacion": "relacionado",
+     "motivo": "Misma estrategia, inhibir el factor XI para prevenir la TEV posoperatoria, en artroplastia de rodilla."
+    }
+   ]
   },
   {
    "id": "42928572",
@@ -1934,7 +3055,32 @@
    "mensaje": "En pacientes ambulatorios de alto riesgo, apixabán redujo el TEV frente a placebo en todas las clases de quimioterapia, con mayor riesgo basal en regímenes con platino.",
    "ojo": "Análisis post hoc exploratorio/generador de hipótesis; interacción tratamiento×platino no significativa; sin p en el resumen.",
    "nota": "",
-   "doi": "10.1002/cam4.72423"
+   "doi": "10.1002/cam4.72423",
+   "resultado": {
+    "poblacion": "563 pacientes ambulatorios con cáncer que iniciaban quimioterapia (análisis post hoc de AVERT)",
+    "comparacion": "Apixabán 2,5 mg cada 12 h frente a placebo, en tratados con platino",
+    "desenlace": "TEV",
+    "medida": "HR",
+    "valor": "0,30",
+    "ic": "0,16-0,57",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Con taxanos: HR 0,42 (0,23-0,75). Con antimetabolitos: HR 0,25 (0,12-0,54). Sin interacción significativa con el platino",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "30511879",
+     "id": "",
+     "titulo": "Apixaban to Prevent Venous Thromboembolism in Patients with Cancer",
+     "cita": "Carrier M, et al. N Engl J Med. 2019.",
+     "relacion": "relacionado",
+     "motivo": "Es un análisis post hoc del ensayo AVERT."
+    }
+   ]
   },
   {
    "id": "42839680",
@@ -1963,7 +3109,23 @@
    "mensaje": "En hepatocarcinoma tratado con atezolizumab-bevacizumab, el score ESC discriminó mejor que CARDIOSOR el riesgo de eventos cardiovasculares mayores extendidos (incluye TEV y miocarditis).",
    "ojo": "Retrospectivo sobre cohorte prospectiva; no desglosa TEV vs miocarditis dentro del eMACE; bajo número absoluto de eventos.",
    "nota": "",
-   "doi": "10.1111/liv.70909"
+   "doi": "10.1111/liv.70909",
+   "resultado": {
+    "poblacion": "538 pacientes con hepatocarcinoma irresecable tratados con atezolizumab y bevacizumab",
+    "comparacion": "Clasificación de riesgo de la ESC (comparada con CARDIOSOR)",
+    "desenlace": "Discriminación para episodios cardiovasculares mayores",
+    "medida": "Índice C",
+    "valor": "0,68",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "CARDIOSOR: 0,59. Episodios mayores: 20 (3,7 %); con TEV y miocarditis incluidas: 30 (5,6 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42947155",
@@ -1989,7 +3151,23 @@
    "mensaje": "En cáncer avanzado en cuidados paliativos, el 10,3% desarrolló TEV a 90 días; el cáncer de pulmón y peor estado funcional fueron factores independientes.",
    "ojo": "Sin IC95% para los HR en el resumen; retrospectivo; mortalidad muy alta, limita aplicabilidad de profilaxis.",
    "nota": "",
-   "doi": "10.1186/s12959-026-00910-4"
+   "doi": "10.1186/s12959-026-00910-4",
+   "resultado": {
+    "poblacion": "782 pacientes hospitalizados con cáncer avanzado en cuidados paliativos (Bogotá)",
+    "comparacion": "Cáncer de pulmón frente a otros tumores",
+    "desenlace": "TEV a los 90 días",
+    "medida": "HR",
+    "valor": "2,34",
+    "ic": "",
+    "nivelIc": "",
+    "p": "0,010",
+    "grupos": "81 pacientes con TEV (10,3 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42866706",
@@ -2017,7 +3195,23 @@
    "mensaje": "Ajustar la dosis de HBPM profiláctica por niveles de anti-Xa en cáncer no mostró beneficio claro para prevenir TEV ni diferencias de sangrado.",
    "ojo": "Pocos estudios, IC muy amplios, heterogeneidad relevante en sangrado.",
    "nota": "",
-   "doi": "10.1016/j.bvth.2026.100206"
+   "doi": "10.1016/j.bvth.2026.100206",
+   "resultado": {
+    "poblacion": "Pacientes con cáncer y profilaxis con HBPM: 5 estudios",
+    "comparacion": "Dosis fija frente a dosis ajustada por anti-Xa",
+    "desenlace": "TEV",
+    "medida": "RR",
+    "valor": "9,27",
+    "ic": "0,90-95,29",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42904155",
@@ -2043,7 +3237,40 @@
    "mensaje": "El uso de AEE en anemia por cáncer no aumentó significativamente TVP ni EP, con menor uso posterior de anticoagulantes y mejor supervivencia a 1 año.",
    "ojo": "Excluye pacientes con TEV previa o anticoagulación; datos de códigos administrativos (TriNetX).",
    "nota": "",
-   "doi": "10.1016/j.bvth.2026.100207"
+   "doi": "10.1016/j.bvth.2026.100207",
+   "resultado": {
+    "poblacion": "Anemia relacionada con cáncer: 1606 pacientes por grupo emparejado",
+    "comparacion": "Agentes eritropoyéticos frente a no recibirlos",
+    "desenlace": "Trombosis venosa profunda",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "0,19",
+    "grupos": "1,5 % frente a 2,1 %. Embolia de pulmón: 0,75 % frente a 1,1 % (p=0,27). Mortalidad a 1 año: HR 0,82 (0,72-0,94)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "18314434",
+     "id": "",
+     "titulo": "Venous thromboembolism and mortality associated with recombinant erythropoietin and darbepoetin administration for the treatment of cancer-associated anemia",
+     "cita": "Bennett CL, et al. JAMA. 2008.",
+     "relacion": "contradice",
+     "motivo": "El metaanálisis de ensayos de 2008 encontró más TEV y mortalidad con agentes eritropoyéticos; esta cohorte observacional no observa ninguna de las dos."
+    },
+    {
+     "pmid": "42594225",
+     "id": "42594225",
+     "titulo": "Association of erythropoiesis-stimulating agents and red blood cell transfusion with venous thrombosis in patients with cancer: a nationwide case-crossover study",
+     "cita": "Lee BH, et al. Ann Med. 2026.",
+     "relacion": "confirma",
+     "motivo": "El estudio coreano tampoco encontró asociación independiente entre agentes eritropoyéticos y trombosis."
+    }
+   ]
   },
   {
    "id": "42904160",
@@ -2071,7 +3298,23 @@
    "mensaje": "En cáncer de mama, la mastectomía con reconstrucción inmediata con implante mostró menos TVP a 90 días que sin reconstrucción inmediata, sin exceso de EP.",
    "ojo": "Datos de códigos administrativos (TriNetX); sin variables perioperatorias granulares.",
    "nota": "",
-   "doi": "10.1016/j.bvth.2026.100208"
+   "doi": "10.1016/j.bvth.2026.100208",
+   "resultado": {
+    "poblacion": "11.538 mujeres con mastectomía por cáncer de mama (5769 parejas)",
+    "comparacion": "Reconstrucción inmediata directa a implante frente a mastectomía sola",
+    "desenlace": "Trombosis venosa profunda a 90 días",
+    "medida": "RR",
+    "valor": "0,458",
+    "ic": "0,28-0,76",
+    "nivelIc": "95 %",
+    "p": "0,002",
+    "grupos": "22 (0,38 %) frente a 48 (0,83 %). Embolia de pulmón: RR 0,586 (0,32-1,07)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42944583",
@@ -2098,7 +3341,23 @@
    "mensaje": "Una revisión sistemática asocia la oclusión venosa retiniana, sobre todo bilateral/central, con mayor riesgo posterior de linfoma y de cáncer en general.",
    "ojo": "Heterogeneidad relevante (I²=58,9% para linfoma); síntesis cualitativa basada en series de casos.",
    "nota": "",
-   "doi": "10.1111/aos.70243"
+   "doi": "10.1111/aos.70243",
+   "resultado": {
+    "poblacion": "Personas con oclusión venosa retiniana (7 estudios observacionales en la síntesis cuantitativa)",
+    "comparacion": "Con oclusión venosa retiniana frente a sin ella",
+    "desenlace": "Linfoma",
+    "medida": "OR",
+    "valor": "1,50",
+    "ic": "1,08-2,09",
+    "nivelIc": "95 %",
+    "p": "0,015",
+    "grupos": "",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42946280",
@@ -2127,7 +3386,9 @@
    "mensaje": "Una revisión sistemática de 58 ensayos con ITC en CPNM con fusión génica halla heterogeneidad marcada en cómo se notifica y gestiona el TEV, limitando la comparabilidad entre estudios.",
    "ojo": ">40% de las entradas de estudio sin previsión protocolizada de anticoagulación; ~60% sin criterios de exclusión por TEV; sin datos cuantitativos de incidencia.",
    "nota": "",
-   "doi": "10.1016/j.critrevonc.2026.105677"
+   "doi": "10.1016/j.critrevonc.2026.105677",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42961730",
@@ -2154,7 +3415,23 @@
    "mensaje": "Un proyecto de mejora de calidad unicéntrico halla que dosificar la heparina no fraccionada por peso corporal ajustado reduce el sobretratamiento inicial en pacientes con cáncer y sobrepeso.",
    "ojo": "Sin tamaño muestral reportado; diseño de mejora de calidad, no ensayo controlado.",
    "nota": "",
-   "doi": "10.1007/s11239-026-03409-x"
+   "doi": "10.1007/s11239-026-03409-x",
+   "resultado": {
+    "poblacion": "Pacientes con cáncer hospitalizados, con más del 130 % del peso ideal e IMC ≤40 kg/m²",
+    "comparacion": "Heparina no fraccionada según peso ajustado frente a peso real (cohorte con bolo o transición)",
+    "desenlace": "Primer TTPa supraterapéutico",
+    "medida": "RR",
+    "valor": "0,63",
+    "ic": "0,46-0,86",
+    "nivelIc": "95 %",
+    "p": "0,004",
+    "grupos": "Cohorte sin bolo: RR 0,61 (0,38-0,97)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42921757",
@@ -2180,7 +3457,23 @@
    "mensaje": "En gliomas de alto grado, la incidencia acumulada de TEV a 6 y 12 meses fue mayor en glioblastoma IDH-wt que en gliomas IDH-mutado, y GliomaPredictVTE infraestimó significativamente el riesgo observado en ambos puntos temporales.",
    "ojo": "Sin HR/OR con IC95% para los factores de riesgo citados (edad, debilidad de miembro, dificultad para caminar, radioterapia sola); diseño retrospectivo unicéntrico.",
    "nota": "Citas textuales limitadas a fragmentos ≤125 caracteres por la herramienta de lectura.",
-   "doi": "10.1093/neuonc/noag268"
+   "doi": "10.1093/neuonc/noag268",
+   "resultado": {
+    "poblacion": "894 pacientes con glioma de alto grado de nuevo diagnóstico",
+    "comparacion": "Glioblastoma IDH no mutado frente a glioma IDH mutado",
+    "desenlace": "Incidencia acumulada de TEV a 6 meses",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "21,5 % frente a 6,3 %; a 12 meses, 26,4 % frente a 8,3 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42913285",
@@ -2209,7 +3502,23 @@
    "mensaje": "En una cohorte unicéntrica de cáncer ginecológico tratado con ICI, el 8,1% de los pacientes desarrolló TEV, con eventos descritos como mayoritariamente precoces y frecuentemente asociados a atención urgente u hospitalización.",
    "ojo": "No se pudo recuperar desglose TVP/EP, momento exacto ni HR/OR/IC95%; resto de la información parafraseada por la herramienta, no cita literal; sin grupo comparador sin ICI en lo recuperado.",
    "nota": "Solo se verificó el dato agregado de incidencia; el resto del resumen es parafraseado por la herramienta de lectura, no cita literal.",
-   "doi": "10.1016/j.ygyno.2026.10.020"
+   "doi": "10.1016/j.ygyno.2026.10.020",
+   "resultado": {
+    "poblacion": "458 pacientes con cáncer ginecológico tratadas con inhibidores de puntos de control inmunitario",
+    "comparacion": "Sin comparador (cohorte)",
+    "desenlace": "TEV desde el inicio hasta un mes después del último ciclo",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "37/458 (8,1 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42906259",
@@ -2236,7 +3545,23 @@
    "mensaje": "Tras resección de cáncer colorrectal, solo una minoría recibió profilaxis extendida post-alta, y la incidencia de TVP sintomática a 90 días fue baja (1,1%), con ambos casos de alto riesgo; los autores proponen un enfoque estratificado por riesgo.",
    "ojo": "Unicéntrico, n pequeño, sin IC95% ni comparación estadística formal; porcentaje exacto de uso de profilaxis extendida no reportado en el abstract (solo 'minoría').",
    "nota": "",
-   "doi": "10.1016/j.jss.2026.08.017"
+   "doi": "10.1016/j.jss.2026.08.017",
+   "resultado": {
+    "poblacion": "177 pacientes con resección de cáncer colorrectal en un centro",
+    "comparacion": "Sin comparador (cohorte)",
+    "desenlace": "TEV sintomática a los 90 días",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "2 pacientes (1,1 %), ambas trombosis venosas profundas",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42868038",
@@ -2264,7 +3589,32 @@
    "mensaje": "La profilaxis farmacológica tras el alta (mayoritariamente enoxaparina) se asoció a menos TVP, EP y mortalidad tras esofagectomía y resección pulmonar oncológicas, aunque solo se empleó en el 1-11% de los pacientes elegibles.",
    "ojo": "Diseño observacional (posible confusión por indicación); solo porcentajes brutos y valores p, sin HR/OR ajustados ni IC95%; infrautilización marcada de la profilaxis.",
    "nota": "",
-   "doi": "10.1097/XCS.0000000000002256"
+   "doi": "10.1097/XCS.0000000000002256",
+   "resultado": {
+    "poblacion": "157.619 resecciones por cáncer de pulmón o esófago (emparejamiento por puntuación de propensión 1:3)",
+    "comparacion": "Profilaxis tras el alta frente a no profilaxis, tras esofagectomía abierta",
+    "desenlace": "Embolia de pulmón a los 30 días",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "0,047",
+    "grupos": "0,46 % frente a 1,44 %; trombosis venosa profunda: 1,23 % frente a 2,63 % (p=0,039)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "37670109",
+     "id": "",
+     "titulo": "Can Risk-Based Thromboprophylaxis Practice Guidelines be Safely Used in Esophagectomy Cases? Experience of an Academic Health System",
+     "cita": "Edwards MA, et al. J Gastrointest Surg. 2023.",
+     "relacion": "relacionado",
+     "motivo": "En otra serie de esofagectomías, todas las TEV tras el alta ocurrieron en pacientes sin la profilaxis indicada según Caprini."
+    }
+   ]
   },
   {
    "id": "42748394",
@@ -2292,7 +3642,48 @@
    "mensaje": "En prevención secundaria tras ictus isquémico no cardioembólico o AIT, los inhibidores del FXIa redujeron el riesgo de recurrencia de ictus y de eventos cardiovasculares compuestos, sin señal clara de más sangrado mayor.",
    "ojo": "Resultado dominado por un único ECA de fase 3 (12.327/14.239 participantes); no es población oncológica; sin valores de p en el resumen.",
    "nota": "Epub original 16-sep-2026; indexado en PubMed dentro de esta ventana el 13-oct-2026.",
-   "doi": "10.1212/WNL.0000000000218521"
+   "doi": "10.1212/WNL.0000000000218521",
+   "resultado": {
+    "poblacion": "Ictus isquémico no cardioembólico o AIT: 3 ensayos, 14.239 participantes",
+    "comparacion": "Inhibidores del factor XIa frente a placebo",
+    "desenlace": "Cualquier ictus",
+    "medida": "RR",
+    "valor": "0,75",
+    "ic": "0,66-0,84",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Hemorragia mayor: RR 1,12 (0,87-1,44)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "41985132",
+     "id": "",
+     "titulo": "Asundexian for Secondary Stroke Prevention",
+     "cita": "Sharma M, et al. N Engl J Med. 2026.",
+     "relacion": "relacionado",
+     "motivo": "OCEANIC-STROKE, con 12.327 pacientes, es el ensayo de fase 3 que determina en gran medida el resultado del metaanálisis."
+    },
+    {
+     "pmid": "36063821",
+     "id": "",
+     "titulo": "Factor XIa inhibition with asundexian after acute non-cardioembolic ischaemic stroke (PACIFIC-Stroke): an international, randomised, double-blind, placebo-controlled, phase 2b trial",
+     "cita": "Shoamanesh A, et al. Lancet. 2022.",
+     "relacion": "matiza",
+     "motivo": "El ensayo de fase 2 PACIFIC-Stroke no había mostrado reducción con asundexián."
+    },
+    {
+     "pmid": "38101902",
+     "id": "",
+     "titulo": "Safety and efficacy of factor XIa inhibition with milvexian for secondary stroke prevention (AXIOMATIC-SSP): a phase 2, international, randomised, double-blind, placebo-controlled, dose-finding trial",
+     "cita": "Sharma M, et al. Lancet Neurol. 2024.",
+     "relacion": "matiza",
+     "motivo": "El ensayo de fase 2 AXIOMATIC-SSP no había mostrado una reducción sustancial con milvexián."
+    }
+   ]
   },
   {
    "id": "42893388",
@@ -2320,7 +3711,23 @@
    "mensaje": "La EP incidental fue más frecuentemente de bajo riesgo y tuvo mejor supervivencia al mes que la sintomática, con el cáncer como factor de mortalidad en ambos grupos.",
    "ojo": "Unicéntrico y retrospectivo; diferencia de supervivencia no significativa más allá del primer mes; sin HR propio para el cáncer como covariable.",
    "nota": "",
-   "doi": "10.1177/02683555261499772"
+   "doi": "10.1177/02683555261499772",
+   "resultado": {
+    "poblacion": "287 pacientes con embolia de pulmón adquirida en el hospital (87 incidentales, 200 sintomáticas)",
+    "comparacion": "Embolia de pulmón sintomática frente a incidental",
+    "desenlace": "Mortalidad al mes",
+    "medida": "HR",
+    "valor": "5,95",
+    "ic": "2,51-16,5",
+    "nivelIc": "95 %",
+    "p": "<0,001",
+    "grupos": "Supervivencia al mes: 75,5 % frente a 95,4 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42892330",
@@ -2347,7 +3754,32 @@
    "mensaje": "En neoplasias mieloproliferativas JAK2V617F+, la aspirina a dosis bajas se asoció a menor trombosis pero más del doble de sangrado, con certeza de evidencia baja.",
    "ojo": "Heterogeneidad muy alta (I²=90-93%); certeza de evidencia baja; neoplasia mieloproliferativa, no tumor sólido.",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.09.044"
+   "doi": "10.1016/j.jtha.2026.09.044",
+   "resultado": {
+    "poblacion": "Neoplasias mieloproliferativas con JAK2 V617F: 10 estudios (1760 con aspirina, 367 sin aspirina)",
+    "comparacion": "Aspirina en dosis bajas frente a no aspirina",
+    "desenlace": "Trombosis (razón de tasas de incidencia)",
+    "medida": "IRR",
+    "valor": "0,59",
+    "ic": "0,40-0,86",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Tasa con aspirina: 2,72 por 100 personas-año (1,59-4,65). Hemorragia: IRR 2,43 (1,15-5,11)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "14711910",
+     "id": "",
+     "titulo": "Efficacy and safety of low-dose aspirin in polycythemia vera",
+     "cita": "Landolfi R, et al. N Engl J Med. 2004.",
+     "relacion": "confirma",
+     "motivo": "ECLAP, aleatorizado, ya mostró menos episodios trombóticos con aspirina en policitemia vera. El metaanálisis podría incluirlo."
+    }
+   ]
   },
   {
    "id": "42879162",
@@ -2373,7 +3805,23 @@
    "mensaje": "La radioterapia estereotáxica ablativa neoadyuvante sobre el trombo tumoral antes de nefrectomía y trombectomía en carcinoma renal superó el umbral de cribado prespecificado, pero el resultado es exploratorio y no significativo frente al histórico.",
    "ojo": "Muestra pequeña, unicéntrica, sin grupo control contemporáneo; p=0,09 no significativo; exploratorio según los autores.",
    "nota": "",
-   "doi": "10.1001/jamaoncol.2026.4172"
+   "doi": "10.1001/jamaoncol.2026.4172",
+   "resultado": {
+    "poblacion": "Carcinoma renal con trombo tumoral en la cava inferior (21 pacientes en el análisis principal)",
+    "comparacion": "Radioterapia ablativa antes de la cirugía frente a referencia histórica de cirugía sola (55,7 %)",
+    "desenlace": "Supervivencia libre de recurrencia a 1 año",
+    "medida": "",
+    "valor": "71,4 %",
+    "ic": "47,2-86,0",
+    "nivelIc": "95 %",
+    "p": "0,09",
+    "grupos": "",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42886002",
@@ -2400,7 +3848,9 @@
    "mensaje": "Revisión Cochrane sobre el uso de estatinas tras un primer episodio de ETEV, sin foco específico en pacientes con cáncer.",
    "ojo": "No se recuperó el abstract en esta ejecución.",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42886105",
@@ -2428,7 +3878,9 @@
    "mensaje": "Análisis secundario del ensayo API-CAT sobre qué factores se asocian a la recurrencia de ETEV durante la terapia extendida con apixabán en trombosis asociada a cáncer.",
    "ojo": "Sin abstract disponible en PubMed.",
    "nota": "Serie relacionada con PMID 42439484, ya comentado el 11-oct-2026.",
-   "doi": "10.1016/j.jaccao.2026.09.011"
+   "doi": "10.1016/j.jaccao.2026.09.011",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42888464",
@@ -2455,7 +3907,26 @@
    "mensaje": "Revisión narrativa sobre la biología del FXI/FXII en modelos de ictus y el estado de los ensayos clínicos con inhibidores del FXI; sin datos cuantitativos propios.",
    "ojo": "No se pudo recuperar el abstract (rate-limiting de la herramienta de lectura web).",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": null,
+   "relacionados": [
+    {
+     "pmid": "41985132",
+     "id": "",
+     "titulo": "Asundexian for Secondary Stroke Prevention",
+     "cita": "Sharma M, et al. N Engl J Med. 2026.",
+     "relacion": "relacionado",
+     "motivo": "Ensayo de fase 3 positivo que comenta la revisión."
+    },
+    {
+     "pmid": "39225267",
+     "id": "",
+     "titulo": "Asundexian versus Apixaban in Patients with Atrial Fibrillation",
+     "cita": "Piccini JP, et al. N Engl J Med. 2025.",
+     "relacion": "relacionado",
+     "motivo": "OCEANIC-AF, citado en la revisión: más ictus con asundexián que con apixabán en fibrilación auricular."
+    }
+   ]
   },
   {
    "id": "42888546",
@@ -2483,7 +3954,23 @@
    "mensaje": "En una cohorte pequeña de EP asociada a malignidad, el recuento de neutrófilos, el NLR y el lactato fueron más altos en los pacientes que fallecieron durante el ingreso.",
    "ojo": "Muestra muy pequeña; solo valores de p, sin IC95%; hallazgos exploratorios.",
    "nota": "",
-   "doi": "10.1097/MD.0000000000051137"
+   "doi": "10.1097/MD.0000000000051137",
+   "resultado": {
+    "poblacion": "75 pacientes con cáncer y tromboembolia pulmonar",
+    "comparacion": "Índice neutrófilos/linfocitos, punto de corte 4,95",
+    "desenlace": "Mortalidad hospitalaria",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "0,032",
+    "grupos": "Mortalidad global: 20 %. Sensibilidad 86,7 % y especificidad 51,7 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42892331",
@@ -2510,7 +3997,23 @@
    "mensaje": "En una cohorte poblacional general, los niveles de NGAL no se asociaron de forma consistente con el riesgo futuro de ETEV; señal transitoria a 2 años que se atenuó a los 5 años.",
    "ojo": "Población general, no oncológica; resultado inconsistente según ventana de seguimiento, compatible con hallazgo casual.",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.10.005"
+   "doi": "10.1016/j.jtha.2026.10.005",
+   "resultado": {
+    "poblacion": "416 casos de TEV y 848 controles de la cohorte de Tromsø",
+    "comparacion": "NGAL plasmático, cuartil más alto frente al más bajo",
+    "desenlace": "TEV futura en todo el seguimiento",
+    "medida": "OR",
+    "valor": "1,02",
+    "ic": "0,70-1,51",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Seguimiento limitado a 2 años: OR 3,87 (1,15-13,03)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42341875",
@@ -2536,7 +4039,23 @@
    "mensaje": "En RIETE, los pacientes obesos mueren menos a 90 días y al año, pero sangran más.",
    "ojo": "Observacional; recurrencia sin cifras en el abstract; publicado online en junio.",
    "nota": "",
-   "doi": "10.1016/j.mayocp.2026.05.018"
+   "doi": "10.1016/j.mayocp.2026.05.018",
+   "resultado": {
+    "poblacion": "10.059 pacientes con TEV asociada a cáncer del registro RIETE",
+    "comparacion": "Obesidad frente a peso normal",
+    "desenlace": "Mortalidad por cualquier causa a 90 días (OR ajustada)",
+    "medida": "OR",
+    "valor": "0,68",
+    "ic": "0,61-0,77",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "14,8 % frente a 26,9 %. Hemorragia mayor a 90 días: OR ajustada 1,38 (1,11-1,73)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42816735",
@@ -2566,7 +4085,23 @@
    "mensaje": "Cohorte del Grupo de Trombosis y Cáncer de la SEOM: las metástasis cerebrales duplican el riesgo.",
    "ojo": "Retrospectivo, sin grupo comparador.",
    "nota": "",
-   "doi": "10.1007/s12094-026-04576-2"
+   "doi": "10.1007/s12094-026-04576-2",
+   "resultado": {
+    "poblacion": "546 pacientes con cáncer de pulmón tratados con osimertinib",
+    "comparacion": "Metástasis en el sistema nervioso central frente a no tenerlas",
+    "desenlace": "Tromboembolia venosa o arterial",
+    "medida": "sHR",
+    "valor": "2,30",
+    "ic": "1,30-4,07",
+    "nivelIc": "95 %",
+    "p": "0,004",
+    "grupos": "Incidencia global: 82/546 (15,0 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42295501",
@@ -2594,7 +4129,40 @@
    "mensaje": "En los ECA, los ACOD reducen la recurrencia sin un aumento significativo del sangrado mayor.",
    "ojo": "Mezcla ECA y cohortes; búsqueda cerrada en junio de 2025.",
    "nota": "",
-   "doi": "10.1007/s40264-026-01684-4"
+   "doi": "10.1007/s40264-026-01684-4",
+   "resultado": {
+    "poblacion": "Trombosis asociada a cáncer: 5 ensayos y 16 cohortes (49.824 pacientes)",
+    "comparacion": "Anticoagulantes orales directos frente a HBPM, 6 meses",
+    "desenlace": "Recurrencia de la TEV (ensayos aleatorizados)",
+    "medida": "RR",
+    "valor": "0,66",
+    "ic": "0,49-0,87",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Hemorragia mayor en los ensayos: RR 1,28 (0,87-1,88)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "29506866",
+     "id": "",
+     "titulo": "Direct oral anticoagulant (DOAC) versus low-molecular-weight heparin (LMWH) for treatment of cancer associated thrombosis (CAT): A systematic review and meta-analysis",
+     "cita": "Li A, et al. Thromb Res. 2019.",
+     "relacion": "matiza",
+     "motivo": "El metaanálisis previo, con 2 ensayos, encontró más hemorragia mayor con los orales directos (RR 1,74); con más ensayos la diferencia ya no es significativa. La menor recurrencia se mantiene."
+    },
+    {
+     "pmid": "32223112",
+     "id": "",
+     "titulo": "Apixaban for the Treatment of Venous Thromboembolism Associated with Cancer",
+     "cita": "Agnelli G, et al. N Engl J Med. 2020.",
+     "relacion": "relacionado",
+     "motivo": "Caravaggio, uno de los ensayos principales de esta comparación: apixabán no inferior a dalteparina."
+    }
+   ]
   },
   {
    "id": "42250881",
@@ -2624,7 +4192,23 @@
    "mensaje": "El sangrado mayor a 12 meses ronda el 10% en todos los grupos.",
    "ojo": "Pocos eventos, IC amplios.",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.05.028"
+   "doi": "10.1016/j.jtha.2026.05.028",
+   "resultado": {
+    "poblacion": "464 pacientes con adenocarcinoma de pulmón anticoagulados con dosis terapéuticas",
+    "comparacion": "Inhibidores de VEGF más anticoagulación frente a tratamiento sistémico más anticoagulación",
+    "desenlace": "Hemorragia no mayor clínicamente relevante a 12 meses",
+    "medida": "HR",
+    "valor": "1,51",
+    "ic": "0,71-3,20",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Inhibidores de EGFR: HR 1,35 (0,65-2,80). Hemorragia mayor: 10 % (VEGF), 11 % (EGFR) y 9,3 % (tratamiento sistémico solo)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42829084",
@@ -2650,7 +4234,40 @@
    "mensaje": "En Dinamarca, KRAS mutado aumenta un 37% el riesgo de ETEV al año, sobre todo de TEP.",
    "ojo": "Observacional; subgrupos pequeños.",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.09.040"
+   "doi": "10.1016/j.jtha.2026.09.040",
+   "resultado": {
+    "poblacion": "10.544 pacientes con cáncer colorrectal y estudio de KRAS en Dinamarca",
+    "comparacion": "KRAS mutado frente a no mutado",
+    "desenlace": "TEV a 1 año (HR ajustada)",
+    "medida": "HR",
+    "valor": "1,37",
+    "ic": "1,12-1,67",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "4,6 % (4,0-5,2 %) frente a 3,1 % (2,7-3,6 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "38069251",
+     "id": "",
+     "titulo": "The Role of KRAS Mutation in Colorectal Cancer-Associated Thrombosis",
+     "cita": "Emilescu RA, et al. Int J Mol Sci. 2023.",
+     "relacion": "confirma",
+     "motivo": "Un estudio con 166 pacientes ya había encontrado más TEV en el cáncer colorrectal con KRAS mutado."
+    },
+    {
+     "pmid": "33270827",
+     "id": "",
+     "titulo": "Genomic profiling identifies somatic mutations predicting thromboembolic risk in patients with solid tumors",
+     "cita": "Dunbar A, et al. Blood. 2021.",
+     "relacion": "confirma",
+     "motivo": "En tumores sólidos en conjunto, las mutaciones de KRAS también se asociaron a más trombosis (HR 1,34)."
+    }
+   ]
   },
   {
    "id": "42275249",
@@ -2676,7 +4293,9 @@
    "mensaje": "",
    "ojo": "Editorial de Becker RC (PMID 42848374).",
    "nota": "",
-   "doi": "10.1182/blood.2025032276"
+   "doi": "10.1182/blood.2025032276",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42431315",
@@ -2704,7 +4323,32 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.06.044"
+   "doi": "10.1016/j.jtha.2026.06.044",
+   "resultado": {
+    "poblacion": "1285 pacientes con sospecha de trombosis venosa profunda (258 con ella, 179 con trombosis superficial y 848 controles)",
+    "comparacion": "Cribado de neoplasia oculta guiado por la sospecha clínica",
+    "desenlace": "Neoplasia en el primer año",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "Trombosis venosa profunda 6,2 %, superficial 2,2 % y controles 2,3 %. Valor predictivo negativo en la profunda: 98,2 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "26095467",
+     "id": "",
+     "titulo": "Screening for Occult Cancer in Unprovoked Venous Thromboembolism",
+     "cita": "Carrier M, et al. N Engl J Med. 2015.",
+     "relacion": "confirma",
+     "motivo": "El ensayo SOME ya mostró que ampliar el cribado con TC no aporta un beneficio clínico relevante en la TEV no provocada."
+    }
+   ]
   },
   {
    "id": "42755976",
@@ -2736,7 +4380,9 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42826568",
@@ -2764,7 +4410,9 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": "10.1016/j.thromres.2026.109854"
+   "doi": "10.1016/j.thromres.2026.109854",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42829086",
@@ -2792,7 +4440,9 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.09.039"
+   "doi": "10.1016/j.jtha.2026.09.039",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42832625",
@@ -2821,7 +4471,9 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": "10.1161/CIRCULATIONAHA.125.079141"
+   "doi": "10.1161/CIRCULATIONAHA.125.079141",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42833236",
@@ -2851,7 +4503,32 @@
    "mensaje": "",
    "ojo": "Revisar el texto completo para la toxicidad trombótica.",
    "nota": "",
-   "doi": "10.1016/S2213-2600(26)00203-1"
+   "doi": "10.1016/S2213-2600(26)00203-1",
+   "resultado": {
+    "poblacion": "60 pacientes con CPNM con mutación de EGFR y progresión a un inhibidor de tercera generación",
+    "comparacion": "Amivantamab, lazertinib y bevacizumab (sin comparador)",
+    "desenlace": "Respuesta objetiva a las 12 semanas",
+    "medida": "",
+    "valor": "33 %",
+    "ic": "21-47",
+    "nivelIc": "95,6 %",
+    "p": "",
+    "grupos": "20 de 60 pacientes. TEV relacionada con el tratamiento: 10 (17 %), de grado 3-4 en 2 (3 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "38857463",
+     "id": "",
+     "titulo": "Subcutaneous Versus Intravenous Amivantamab, Both in Combination With Lazertinib, in Refractory Epidermal Growth Factor Receptor-Mutated Non-Small Cell Lung Cancer: Primary Results From the Phase III PALOMA-3 Study",
+     "cita": "Leighl NB, et al. J Clin Oncol. 2024.",
+     "relacion": "relacionado",
+     "motivo": "PALOMA-3 estudió amivantamab más lazertinib sin bevacizumab en enfermedad refractaria; TEV en el 9-14 %, frente al 17 % de este ensayo."
+    }
+   ]
   },
   {
    "id": "42837788",
@@ -2878,7 +4555,9 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42841024",
@@ -2904,7 +4583,9 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": "10.2147/BCTT.S637558"
+   "doi": "10.2147/BCTT.S637558",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42849190",
@@ -2930,7 +4611,9 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": "10.1016/j.thromres.2026.109866"
+   "doi": "10.1016/j.thromres.2026.109866",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42849684",
@@ -2960,7 +4643,23 @@
    "mensaje": "",
    "ojo": "Modelo computacional, no datos clínicos.",
    "nota": "",
-   "doi": "10.1016/j.ejphar.2026.179399"
+   "doi": "10.1016/j.ejphar.2026.179399",
+   "resultado": {
+    "poblacion": "Población virtual china (modelo farmacocinético y farmacodinámico)",
+    "comparacion": "Rivaroxabán con ceritinib frente a rivaroxabán solo",
+    "desenlace": "Exposición a rivaroxabán (área bajo la curva, simulada)",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "Aumento del área bajo la curva del 52-63 %; riesgo simulado de hemorragia mayor, 1,64 a 1,79 veces",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42855020",
@@ -2988,7 +4687,23 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": {
+    "poblacion": "3072 pacientes con intervención vascular periférica (68 con cáncer activo, 2,2 %)",
+    "comparacion": "Cáncer activo frente a sin cáncer",
+    "desenlace": "Muerte o amputación mayor a 4 años (HR ajustada)",
+    "medida": "HR",
+    "valor": "2,24",
+    "ic": "1,61-3,10",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "63 % frente a 35,1 % (p<0,001)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42437322",
@@ -3016,7 +4731,32 @@
    "mensaje": "Primer ensayo aleatorizado del cribado clínico más dímero D en oncología: no inferior a la angioTC directa y la evita en 1 de cada 5 pacientes.",
    "ojo": "Abierto; excluye esperanza de vida <3 meses; sin potencia por tipo de tumor. El IC publicado es del 99,9%.",
    "nota": "",
-   "doi": "10.1001/jama.2026.10676"
+   "doi": "10.1001/jama.2026.10676",
+   "resultado": {
+    "poblacion": "698 pacientes con cáncer activo y sospecha de embolia de pulmón aguda",
+    "comparacion": "Algoritmo YEARS frente a angio-TC directa",
+    "desenlace": "TEV sintomática o muerte por embolia de pulmón a 90 días tras descartarla, diferencia en puntos porcentuales",
+    "medida": "DR",
+    "valor": "-3,7",
+    "ic": "-8,8 a 1,4",
+    "nivelIc": "99,9 %",
+    "p": "3,4 × 10⁻⁵ (no inferioridad)",
+    "grupos": "5/282 (1,8 %) frente a 15/273 (5,5 %). Sin angio-TC en el grupo YEARS: 77/352 (22 %)",
+    "rar": "3,7 puntos porcentuales menos con YEARS (IC 99,9 %: 8,8 menos a 1,4 más)",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "28549662",
+     "id": "",
+     "titulo": "Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study",
+     "cita": "van der Hulle T, et al. Lancet. 2017.",
+     "relacion": "confirma",
+     "motivo": "El estudio YEARS original ya mostró que el algoritmo descarta la embolia con seguridad; aquí se confirma en pacientes con cáncer."
+    }
+   ]
   },
   {
    "id": "42439484",
@@ -3044,7 +4784,18 @@
    "mensaje": "Solo un 2,5% recurre a 12 meses, pero la mitad de esos pacientes muere, con una mediana de 24 días tras el evento.",
    "ojo": "Post hoc, pocos eventos, sin IC en la fuente; 14 de 21 muertes por progresión tumoral.",
    "nota": "Relacionados: decisiones de los investigadores (PMID 42361291) y 'Beyond API-CAT' (PMID 42481162).",
-   "doi": "10.1161/CIRCULATIONAHA.126.081437"
+   "doi": "10.1161/CIRCULATIONAHA.126.081437",
+   "resultado": null,
+   "relacionados": [
+    {
+     "pmid": "40162636",
+     "id": "",
+     "titulo": "Extended Reduced-Dose Apixaban for Cancer-Associated Venous Thromboembolism",
+     "cita": "Mahé I, et al. N Engl J Med. 2025.",
+     "relacion": "relacionado",
+     "motivo": "Subanálisis del ensayo API-CAT, según su título (abstract no disponible)."
+    }
+   ]
   },
   {
    "id": "42379243",
@@ -3072,7 +4823,32 @@
    "mensaje": "Cohorte italiana que reproduce lo visto en API-CAT, aunque sin potencia para descartar diferencias.",
    "ojo": "Sesgo de indicación; IC muy amplio.",
    "nota": "",
-   "doi": "10.1055/a-2904-5824"
+   "doi": "10.1055/a-2904-5824",
+   "resultado": {
+    "poblacion": "603 pacientes con trombosis asociada a cáncer y al menos 6 meses previos de anticoagulación",
+    "comparacion": "Anticoagulantes orales directos en dosis reducida frente a dosis plena",
+    "desenlace": "TEV recurrente (HR ajustada)",
+    "medida": "HR",
+    "valor": "1,4",
+    "ic": "0,5-3,7",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "3,9 % frente a 2,7 % (p=0,4). Hemorragia mayor: 1,0 % frente a 0,9 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "40162636",
+     "id": "",
+     "titulo": "Extended Reduced-Dose Apixaban for Cancer-Associated Venous Thromboembolism",
+     "cita": "Mahé I, et al. N Engl J Med. 2025.",
+     "relacion": "confirma",
+     "motivo": "Tasas de recurrencia bajas con ambas dosis, como en API-CAT, aunque el intervalo es muy amplio y no permite descartar diferencias."
+    }
+   ]
   },
   {
    "id": "42731732",
@@ -3100,7 +4876,32 @@
    "mensaje": "El riesgo global no difiere por tratamiento; la combinación anti-CTLA-4 + anti-PD-1 concentra el exceso y la trombosis duplica la mortalidad.",
    "ojo": "Solo ≥65 años; codificación administrativa; abstract obtenido resumido.",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.09.005"
+   "doi": "10.1016/j.jtha.2026.09.005",
+   "resultado": {
+    "poblacion": "6218 pacientes con melanoma (SEER-Medicare)",
+    "comparacion": "Ipilimumab más nivolumab frente a nivolumab",
+    "desenlace": "TEV",
+    "medida": "sHR",
+    "valor": "1,66",
+    "ic": "1,09-2,54",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "A 12 meses: 11,9 % frente a 5,8 %. Por tipo de tratamiento: inmunoterapia 7,7 %, quimioterapia 8,4 % y terapia dirigida 7,4 % (p=0,80)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "42657315",
+     "id": "42657315",
+     "titulo": "Venous thromboembolism and bleeding in advanced melanoma: a propensity-matched cohort analysis comparing first-line immunotherapy and targeted therapy",
+     "cita": "Bahar F, et al. Res Pract Thromb Haemost. 2026.",
+     "relacion": "matiza",
+     "motivo": "Coincide en el mayor riesgo con ipilimumab más nivolumab, pero no ve diferencias entre inmunoterapia y terapia dirigida en conjunto."
+    }
+   ]
   },
   {
    "id": "42657315",
@@ -3128,7 +4929,23 @@
    "mensaje": "Con emparejamiento por propensión, la inmunoterapia combinada casi duplica el riesgo de ETEV a 6 meses.",
    "ojo": "Historia clínica federada; confusión residual.",
    "nota": "",
-   "doi": "10.1016/j.rpth.2026.106889"
+   "doi": "10.1016/j.rpth.2026.106889",
+   "resultado": {
+    "poblacion": "Melanoma avanzado en primera línea: 1043 pacientes por grupo emparejado",
+    "comparacion": "Ipilimumab más nivolumab frente a inhibidores de BRAF/MEK",
+    "desenlace": "TEV a 6 meses",
+    "medida": "HR",
+    "valor": "1,76",
+    "ic": "1,19-2,61",
+    "nivelIc": "95 %",
+    "p": "0,004",
+    "grupos": "7,0 % frente a 4,1 %. Hemorragia: HR 1,07 (0,79-1,45)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42495897",
@@ -3156,7 +4973,32 @@
    "mensaje": "En la cohorte de Viena, duplicar el PLR en los primeros 3 meses triplica el riesgo de ETEV.",
    "ojo": "Pocos eventos; comparaciones múltiples.",
    "nota": "",
-   "doi": "10.1111/eci.70243"
+   "doi": "10.1111/eci.70243",
+   "resultado": {
+    "poblacion": "580 pacientes con cáncer tratados con inhibidores de puntos de control inmunitario en Viena",
+    "comparacion": "Duplicación del índice plaquetas/linfocitos en los 3 primeros meses",
+    "desenlace": "TEV",
+    "medida": "sHR",
+    "valor": "3,03",
+    "ic": "1,05-8,08",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Ningún índice inflamatorio basal se asoció a la TEV",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "39801631",
+     "id": "",
+     "titulo": "Early Change in C-Reactive Protein and Venous Thromboembolism in Patients Treated With Immune Checkpoint Inhibitors",
+     "cita": "Moik F, et al. JACC CardioOncol. 2024.",
+     "relacion": "matiza",
+     "motivo": "El grupo de Viena ya asoció la subida precoz de PCR con la TEV; aquí la asociación del índice PCR/albúmina queda en el límite de la significación."
+    }
+   ]
   },
   {
    "id": "42276273",
@@ -3182,7 +5024,23 @@
    "mensaje": "Supera a los modelos no oncológicos (tipo Padua o IMPROVE), aunque con discriminación modesta.",
    "ojo": "Retrospectivo; centros académicos de EE. UU.; publicado online en junio.",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.06.007"
+   "doi": "10.1016/j.jtha.2026.06.007",
+   "resultado": {
+    "poblacion": "Ingresos médicos de pacientes con cáncer activo (65.626 de desarrollo y 58.124 de validación)",
+    "comparacion": "Modelo de riesgo nuevo (sin comparador)",
+    "desenlace": "Discriminación para la TEV adquirida en el hospital, en validación",
+    "medida": "AUC",
+    "valor": "0,64",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "TEV: 411 (0,6 %) en desarrollo y 298 (0,5 %) en validación",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42107707",
@@ -3208,7 +5066,32 @@
    "mensaje": "AUC muy altos, pero con 514 pacientes y sin validación externa: interesante como método, no aplicable aún.",
    "ojo": "Riesgo de sobreajuste; biomarcadores no rutinarios.",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.04.028"
+   "doi": "10.1016/j.jtha.2026.04.028",
+   "resultado": {
+    "poblacion": "514 pacientes ambulatorios con cáncer del ensayo AVERT",
+    "comparacion": "Modelo de aprendizaje automático con todas las variables (sin comparador)",
+    "desenlace": "Discriminación para la TEV a 7 meses, validación interna",
+    "medida": "AUC",
+    "valor": "0,92",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "Hemorragia clínicamente relevante: AUC 0,90. TEV: 8,4 % de los pacientes",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "30511879",
+     "id": "",
+     "titulo": "Apixaban to Prevent Venous Thromboembolism in Patients with Cancer",
+     "cita": "Carrier M, et al. N Engl J Med. 2019.",
+     "relacion": "relacionado",
+     "motivo": "Los modelos se desarrollaron con pacientes del ensayo AVERT."
+    }
+   ]
   },
   {
    "id": "42608360",
@@ -3234,7 +5117,23 @@
    "mensaje": "La mitad de los eventos son incidentales y el sangrado empeora la supervivencia en cáncer vesical.",
    "ojo": "Retrospectivo; sin grupo comparador.",
    "nota": "",
-   "doi": "10.56434/j.arch.esp.urol.20267906.106"
+   "doi": "10.56434/j.arch.esp.urol.20267906.106",
+   "resultado": {
+    "poblacion": "337 pacientes con cáncer genitourinario y TEV (registro TESEO)",
+    "comparacion": "Sin comparador (registro)",
+    "desenlace": "Hemorragia y recurrencia de la TEV",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "Hemorragia: 11,3 %. TEV recurrente: 4,1 %",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "librexia-acs",
@@ -3261,7 +5160,48 @@
    "mensaje": "Primer fase 3 negativo del milvexián; siguen pendientes LIBREXIA-AF y LIBREXIA-STROKE.",
    "ojo": "Datos de la nota de prensa de la ESC; primer autor y PMID sin verificar.",
    "nota": "",
-   "doi": "10.1056/NEJMoa2608717"
+   "doi": "10.1056/NEJMoa2608717",
+   "resultado": {
+    "poblacion": "14.194 pacientes con síndrome coronario agudo reciente",
+    "comparacion": "Milvexián 25 mg cada 12 h frente a placebo, añadidos al tratamiento antiagregante",
+    "desenlace": "Muerte cardiovascular, infarto de miocardio o ictus isquémico",
+    "medida": "HR",
+    "valor": "1,05",
+    "ic": "0,91-1,21",
+    "nivelIc": "95 %",
+    "p": "0,50",
+    "grupos": "384 (5,4 %) frente a 365 (5,1 %). Hemorragia BARC 3c o 5: 23 (0,3 %) frente a 22 (0,3 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "36030390",
+     "id": "",
+     "titulo": "A Multicenter, Phase 2, Randomized, Placebo-Controlled, Double-Blind, Parallel-Group, Dose-Finding Trial of the Oral Factor XIa Inhibitor Asundexian to Prevent Adverse Cardiovascular Outcomes After Acute Myocardial Infarction",
+     "cita": "Rao SV, et al. Circulation. 2022.",
+     "relacion": "confirma",
+     "motivo": "El ensayo de fase 2 PACIFIC-AMI tampoco observó menos episodios isquémicos al añadir un inhibidor del factor XIa tras el infarto."
+    },
+    {
+     "pmid": "39986336",
+     "id": "",
+     "titulo": "Oral factor xia inhibitor milvexian after a recent acute coronary syndrome: Rationale and design of the phase 3 (Librexia ACS)",
+     "cita": "Gibson CM, et al. Am Heart J. 2025.",
+     "relacion": "relacionado",
+     "motivo": "Artículo con el diseño del ensayo."
+    },
+    {
+     "pmid": "41985132",
+     "id": "",
+     "titulo": "Asundexian for Secondary Stroke Prevention",
+     "cita": "Sharma M, et al. N Engl J Med. 2026.",
+     "relacion": "relacionado",
+     "motivo": "Con otro inhibidor del factor XIa sí hubo beneficio, pero en prevención secundaria del ictus no cardioembólico."
+    }
+   ]
   },
   {
    "id": "42361291",
@@ -3289,7 +5229,32 @@
    "mensaje": "Ver también Di Nisio M, Wang TF. Beyond API-CAT (PMID 42481162).",
    "ojo": "",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": {
+    "poblacion": "1458 pacientes del ensayo API-CAT tras suspender el tratamiento ciego",
+    "comparacion": "Sin comparador (análisis descriptivo)",
+    "desenlace": "Decisión sobre la anticoagulación",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "Se mantuvo en 1260 (86,4 %) y se suspendió en 198 (13,6 %). De quienes la mantuvieron: dosis plena 790 (62,7 %) y reducida 465 (36,9 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "40162636",
+     "id": "",
+     "titulo": "Extended Reduced-Dose Apixaban for Cancer-Associated Venous Thromboembolism",
+     "cita": "Mahé I, et al. N Engl J Med. 2025.",
+     "relacion": "relacionado",
+     "motivo": "Describe qué se hizo con la anticoagulación al terminar el ensayo API-CAT."
+    }
+   ]
   },
   {
    "id": "42366807",
@@ -3315,7 +5280,9 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42377292",
@@ -3342,7 +5309,9 @@
    "mensaje": "Incluye un apartado sobre trombosis asociada a cáncer.",
    "ojo": "No he leído el texto completo.",
    "nota": "",
-   "doi": "10.1016/j.jacc.2026.05.033"
+   "doi": "10.1016/j.jacc.2026.05.033",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42437501",
@@ -3368,7 +5337,40 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": "10.1056/NEJMoa2603649"
+   "doi": "10.1056/NEJMoa2603649",
+   "resultado": {
+    "poblacion": "5429 pacientes con artroplastia total de cadera o rodilla",
+    "comparacion": "Aspirina sola frente a rivaroxabán 5 días seguido de aspirina",
+    "desenlace": "TEV sintomática a 90 días, diferencia de riesgos en puntos porcentuales",
+    "medida": "DR",
+    "valor": "0,02",
+    "ic": "-0,34 a 0,39",
+    "nivelIc": "95 %",
+    "p": "<0,001 (no inferioridad)",
+    "grupos": "13/2718 (0,48 %) frente a 12/2647 (0,45 %). Hemorragia mayor o clínicamente relevante: 45 (1,66 %) frente a 54 (2,04 %)",
+    "rar": "0,02 puntos porcentuales más con aspirina sola",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "29466159",
+     "id": "",
+     "titulo": "Aspirin or Rivaroxaban for VTE Prophylaxis after Hip or Knee Arthroplasty",
+     "cita": "Anderson DR, et al. N Engl J Med. 2018.",
+     "relacion": "relacionado",
+     "motivo": "EPCAT II ya había sustituido el rivaroxabán por aspirina tras 5 días; EPCAT III prescinde también de esos días iniciales."
+    },
+    {
+     "pmid": "35997730",
+     "id": "",
+     "titulo": "Effect of Aspirin vs Enoxaparin on Symptomatic Venous Thromboembolism in Patients Undergoing Hip or Knee Arthroplasty: The CRISTAL Randomized Trial",
+     "cita": "CRISTAL Study Group, et al. JAMA. 2022.",
+     "relacion": "matiza",
+     "motivo": "En CRISTAL la aspirina no alcanzó la no inferioridad frente a enoxaparina; difieren el comparador y la inclusión de trombosis distales."
+    }
+   ]
   },
   {
    "id": "42463352",
@@ -3396,7 +5398,23 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": {
+    "poblacion": "817 pacientes con trombosis asociada a cáncer tratados con anticoagulantes orales directos",
+    "comparacion": "ECOG 2-4 frente a ECOG 0-1",
+    "desenlace": "Hemorragia mayor",
+    "medida": "HR",
+    "valor": "2,92",
+    "ic": "1,43-5,94",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "10,3 % frente a 2,8 % pacientes-año. TEV recurrente: HR 2,16 (0,96-4,86)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42555406",
@@ -3426,7 +5444,32 @@
    "mensaje": "Supera a Khorana, PROTECHT, ONKOTEV y COMPASS-CAT en validación externa.",
    "ojo": "Población china; AUC modestos.",
    "nota": "",
-   "doi": "10.1016/j.isci.2026.116890"
+   "doi": "10.1016/j.isci.2026.116890",
+   "resultado": {
+    "poblacion": "2300 pacientes con cáncer de pulmón e inmunoterapia de primera línea, más 491 de validación externa",
+    "comparacion": "Modelo Lasso-logístico, comparado con Khorana, Padua, PROTECHT, ONKOTEV y COMPASS-CAT",
+    "desenlace": "Discriminación para la TEV a 6 meses, validación externa",
+    "medida": "AUC",
+    "valor": "0,728",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "TEV en riesgo alto frente a bajo: 12,3 % frente a 4,8 % (p=0,006)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "18216292",
+     "id": "",
+     "titulo": "Development and validation of a predictive model for chemotherapy-associated thrombosis",
+     "cita": "Khorana AA, et al. Blood. 2008.",
+     "relacion": "matiza",
+     "motivo": "La puntuación de Khorana se diseñó para quimioterapia; en pacientes con inmunoterapia rindió peor que el modelo nuevo."
+    }
+   ]
   },
   {
    "id": "42568708",
@@ -3452,7 +5495,32 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": "10.1016/j.rpth.2026.106830"
+   "doi": "10.1016/j.rpth.2026.106830",
+   "resultado": {
+    "poblacion": "65.341 pacientes con cáncer y tratamiento sistémico (Veterans Affairs)",
+    "comparacion": "Modelo EHR-CAT (sin comparador)",
+    "desenlace": "Discriminación para la TEV a 6 meses",
+    "medida": "Índice C",
+    "valor": "0,67",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "TEV a 6 meses: 5,4 %; de 1,9 % con 0 puntos o menos a 12,3 % con 5 o más",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "36626707",
+     "id": "",
+     "titulo": "Derivation and Validation of a Clinical Risk Assessment Model for Cancer-Associated Thrombosis in Two Unique US Health Care Systems",
+     "cita": "Li A, et al. J Clin Oncol. 2023.",
+     "relacion": "confirma",
+     "motivo": "Rendimiento similar al de la validación original del mismo modelo (índice C 0,67 frente a 0,68)."
+    }
+   ]
   },
   {
    "id": "42580413",
@@ -3478,7 +5546,9 @@
    "mensaje": "Abelacimab, asundexián y milvexián comparados; ver también Yin R, et al. (PMID 42568786).",
    "ojo": "",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42601051",
@@ -3507,7 +5577,32 @@
    "mensaje": "",
    "ojo": "Subgrupo post hoc, muestra pequeña.",
    "nota": "",
-   "doi": "10.1055/a-2938-3392"
+   "doi": "10.1055/a-2938-3392",
+   "resultado": {
+    "poblacion": "Cáncer y embolia de pulmón de bajo riesgo: 104 pacientes con trombosis venosa profunda y 74 sin ella (análisis post hoc de ONCO PE)",
+    "comparacion": "Rivaroxabán 18 meses frente a 6 meses, en pacientes sin trombosis venosa profunda",
+    "desenlace": "TEV recurrente a 18 meses",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "0,006",
+    "grupos": "0,0 % frente a 24,2 %. Con trombosis venosa profunda: 11,5 % frente a 20,9 % (p=0,25). Sin interacción (p=0,99)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "39556015",
+     "id": "",
+     "titulo": "Rivaroxaban for 18 Months Versus 6 Months in Patients With Cancer and Acute Low-Risk Pulmonary Embolism: An Open-Label, Multicenter, Randomized Clinical Trial (ONCO PE Trial)",
+     "cita": "Yamashita Y, et al. Circulation. 2025.",
+     "relacion": "relacionado",
+     "motivo": "Es un análisis post hoc por subgrupos del ensayo ONCO PE."
+    }
+   ]
   },
   {
    "id": "42620909",
@@ -3535,7 +5630,48 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": "10.1016/j.rpth.2026.106844"
+   "doi": "10.1016/j.rpth.2026.106844",
+   "resultado": {
+    "poblacion": "TEV asociada a cáncer: 5 ensayos aleatorizados, 3055 pacientes",
+    "comparacion": "Anticoagulantes orales directos frente a dalteparina",
+    "desenlace": "TEV recurrente",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "NNH para hemorragia mayor: 17,6 a 45 según el ensayo",
+    "rar": "",
+    "nnt": "17,7 a 41,9 según el ensayo",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "32223112",
+     "id": "",
+     "titulo": "Apixaban for the Treatment of Venous Thromboembolism Associated with Cancer",
+     "cita": "Agnelli G, et al. N Engl J Med. 2020.",
+     "relacion": "relacionado",
+     "motivo": "Es uno de los cinco ensayos analizados."
+    },
+    {
+     "pmid": "29231094",
+     "id": "",
+     "titulo": "Edoxaban for the Treatment of Cancer-Associated Venous Thromboembolism",
+     "cita": "Raskob GE, et al. N Engl J Med. 2018.",
+     "relacion": "relacionado",
+     "motivo": "Es uno de los cinco ensayos analizados."
+    },
+    {
+     "pmid": "29746227",
+     "id": "",
+     "titulo": "Comparison of an Oral Factor Xa Inhibitor With Low Molecular Weight Heparin in Patients With Cancer With Venous Thromboembolism: Results of a Randomized Trial (SELECT-D)",
+     "cita": "Young AM, et al. J Clin Oncol. 2018.",
+     "relacion": "relacionado",
+     "motivo": "Es uno de los cinco ensayos analizados."
+    }
+   ]
   },
   {
    "id": "42657006",
@@ -3563,7 +5699,23 @@
    "mensaje": "Resultados similares a los de pacientes sin cáncer en un registro prospectivo.",
    "ojo": "Observacional; pocos pacientes oncológicos. Editorial de Henkin y Piazza (PMID 42757058).",
    "nota": "",
-   "doi": "10.1016/j.rpth.2026.106883"
+   "doi": "10.1016/j.rpth.2026.106883",
+   "resultado": {
+    "poblacion": "290 pacientes con embolia de pulmón tratados con trombectomía mecánica (53 con cáncer activo)",
+    "comparacion": "Con cáncer frente a sin cáncer",
+    "desenlace": "Mortalidad hospitalaria por cualquier causa",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "0,383",
+    "grupos": "5/53 (9,4 %) frente a 6,4 %. Hemorragia mayor: 1/53 (1,9 %) frente a 2/237 (0,8 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42706619",
@@ -3591,7 +5743,9 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": "10.1002/ajh.70491"
+   "doi": "10.1002/ajh.70491",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42769446",
@@ -3619,7 +5773,23 @@
    "mensaje": "",
    "ojo": "Notificación espontánea, sin denominador.",
    "nota": "",
-   "doi": "10.3389/fphar.2026.1855116"
+   "doi": "10.3389/fphar.2026.1855116",
+   "resultado": {
+    "poblacion": "17.124 pacientes tratados con inhibidores de ALK en FAERS (251 tromboembolismos)",
+    "comparacion": "Crizotinib frente a otros inhibidores de ALK",
+    "desenlace": "Tromboembolia con desenlace mortal",
+    "medida": "OR",
+    "valor": "2,79",
+    "ic": "",
+    "nivelIc": "",
+    "p": "1,59e-05",
+    "grupos": "",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "warkentin-pf4",
@@ -3645,7 +5815,18 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": "10.1056/NEJMra2502459"
+   "doi": "10.1056/NEJMra2502459",
+   "resultado": null,
+   "relacionados": [
+    {
+     "pmid": "41671482",
+     "id": "",
+     "titulo": "Adenoviral Inciting Antigen and Somatic Hypermutation in VITT",
+     "cita": "Wang JJ, et al. N Engl J Med. 2026.",
+     "relacion": "relacionado",
+     "motivo": "Trabajo original sobre la hipermutación que explica los anticuerpos anti-PF4 tras exposición a adenovirus, descrita en la revisión."
+    }
+   ]
   },
   {
    "id": "42727375",
@@ -3674,7 +5855,9 @@
    "mensaje": "Encuesta a profesionales sobre el manejo peri-procedimiento de ACOD en catéteres venosos centrales (pacientes con cáncer y ETEV o FA).",
    "ojo": "Recoge práctica declarada, no resultados clínicos.",
    "nota": "Corregido el 25-sep: el 22-sep se presentó como estudio clínico; es una encuesta.",
-   "doi": "10.1016/j.thromres.2026.109828"
+   "doi": "10.1016/j.thromres.2026.109828",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42721543",
@@ -3702,7 +5885,32 @@
    "mensaje": "Menos recurrencia con ACOD, pero el efecto desaparece al tener en cuenta el riesgo competitivo de muerte.",
    "ojo": "Solo estudios observacionales; desequilibrio de mortalidad; más sangrado digestivo en tumores GI.",
    "nota": "Datos completados el 25-sep.",
-   "doi": "10.1016/j.thromres.2026.109832"
+   "doi": "10.1016/j.thromres.2026.109832",
+   "resultado": {
+    "poblacion": "TEV asociada a cáncer en pacientes asiáticos: 7 estudios observacionales, 13.387 pacientes",
+    "comparacion": "Anticoagulantes orales directos frente a HBPM",
+    "desenlace": "Recurrencia de la TEV (HR ponderada)",
+    "medida": "HR",
+    "valor": "0,71",
+    "ic": "0,54-0,93",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "Hemorragia mayor: HR ponderada 0,85 (0,70-1,04). Con riesgos competitivos, recurrencia: sHR 0,95 (0,67-1,33)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": [
+    {
+     "pmid": "42295501",
+     "id": "42295501",
+     "titulo": "Safety and Effectiveness of Direct Oral Anticoagulants Versus Low-Molecular-Weight Heparin for Cancer-Associated Thrombosis: A Systematic Review and Meta-analysis",
+     "cita": "Kang W, et al. Drug Saf. 2026.",
+     "relacion": "matiza",
+     "motivo": "Coincide en la menor recurrencia con los orales directos, pero la diferencia se atenúa al tener en cuenta la mortalidad como riesgo competitivo."
+    }
+   ]
   },
   {
    "id": "42767263",
@@ -3730,7 +5938,26 @@
    "mensaje": "Ensayo en marcha: rivaroxabán 10 mg frente a placebo durante 90 días tras la inserción del catéter.",
    "ojo": "Todavía sin resultados.",
    "nota": "",
-   "doi": "10.1055/a-2963-4656"
+   "doi": "10.1055/a-2963-4656",
+   "resultado": null,
+   "relacionados": [
+    {
+     "pmid": "30511879",
+     "id": "",
+     "titulo": "Apixaban to Prevent Venous Thromboembolism in Patients with Cancer",
+     "cita": "Carrier M, et al. N Engl J Med. 2019.",
+     "relacion": "relacionado",
+     "motivo": "AVERT mostró menos TEV con apixabán en pacientes ambulatorios con cáncer; TRIM-Line se centra en portadores de catéter venoso central."
+    },
+    {
+     "pmid": "30786186",
+     "id": "",
+     "titulo": "Rivaroxaban for Thromboprophylaxis in High-Risk Ambulatory Patients with Cancer",
+     "cita": "Khorana AA, et al. N Engl J Med. 2019.",
+     "relacion": "relacionado",
+     "motivo": "CASSINI evaluó el mismo fármaco, rivaroxabán 10 mg, en pacientes ambulatorios con cáncer y riesgo alto."
+    }
+   ]
   },
   {
    "id": "42767508",
@@ -3757,7 +5984,9 @@
    "mensaje": "Perspectiva sobre cómo interrumpir y reanudar la nueva clase de anticoagulantes en cirugía.",
    "ojo": "",
    "nota": "",
-   "doi": "10.1016/j.jtha.2026.09.020"
+   "doi": "10.1016/j.jtha.2026.09.020",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42762902",
@@ -3783,7 +6012,18 @@
    "mensaje": "Análisis secundario del seguimiento prolongado del ensayo STRATIFY.",
    "ojo": "",
    "nota": "Corregido el 25-sep: es un análisis secundario de un ECA.",
-   "doi": "10.1016/j.jtha.2026.09.023"
+   "doi": "10.1016/j.jtha.2026.09.023",
+   "resultado": null,
+   "relacionados": [
+    {
+     "pmid": "41610160",
+     "id": "",
+     "titulo": "Randomized trial of low-dose, ultrasound-assisted thrombolysis or heparin for pulmonary embolism",
+     "cita": "Kjaergaard J, et al. Cardiovasc Res. 2026.",
+     "relacion": "relacionado",
+     "motivo": "Resultados principales del mismo ensayo."
+    }
+   ]
   },
   {
    "id": "42710245",
@@ -3810,7 +6050,23 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": {
+    "poblacion": "1352 pacientes médicos hospitalizados en tres hospitales universitarios suizos",
+    "comparacion": "Riesgo alto frente a bajo según el modelo de Cleveland Clinic original",
+    "desenlace": "TEV sintomática a los 90 días",
+    "medida": "",
+    "valor": "",
+    "ic": "",
+    "nivelIc": "",
+    "p": "0,52",
+    "grupos": "2,48 % frente a 1,91 %; en total, 28 pacientes (2,1 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42731247",
@@ -3836,7 +6092,23 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": {
+    "poblacion": "5702 ingresos en UCI con profilaxis farmacológica en las primeras 24 h (MIMIC-IV)",
+    "comparacion": "Modelo de red elástica (sin comparador)",
+    "desenlace": "Discriminación para la TEV reconocida antes del alta",
+    "medida": "AUROC",
+    "valor": "0,709",
+    "ic": "",
+    "nivelIc": "",
+    "p": "",
+    "grupos": "TEV: 174 (3,1 %). En la validación, AUROC 0,581",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42735717",
@@ -3862,7 +6134,23 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": {
+    "poblacion": "Cirugía en adultos: 9 cohortes, 2.678.513 pacientes (97.201 con corticoides)",
+    "comparacion": "Corticoides crónicos antes de la cirugía frente a no usarlos",
+    "desenlace": "TEV posoperatoria (compuesto)",
+    "medida": "RR",
+    "valor": "1,51",
+    "ic": "1,31-1,73",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42762901",
@@ -3889,7 +6177,23 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": {
+    "poblacion": "120 pacientes con coronariografía programada",
+    "comparacion": "Anticoagulante oral directo más placebo frente a referencia sin anticoagulación oral que recibe heparina no fraccionada",
+    "desenlace": "Pico de generación de trombina (fragmento F1+2, pmol/L), diferencia de medias",
+    "medida": "DM",
+    "valor": "-133,0",
+    "ic": "",
+    "nivelIc": "",
+    "p": "<0,001",
+    "grupos": "165,5 frente a 248,7 pmol/L; límite superior del IC unilateral del 97,5 %: -36,4 (margen de no inferioridad: 100)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   },
   {
    "id": "42762903",
@@ -3915,7 +6219,9 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": null,
+   "relacionados": []
   },
   {
    "id": "42767509",
@@ -3941,7 +6247,23 @@
    "mensaje": "",
    "ojo": "",
    "nota": "",
-   "doi": ""
+   "doi": "",
+   "resultado": {
+    "poblacion": "3255 pacientes hospitalizados con COVID-19 en los Países Bajos",
+    "comparacion": "Mujeres frente a hombres",
+    "desenlace": "Mortalidad por cualquier causa",
+    "medida": "OR",
+    "valor": "0,59",
+    "ic": "0,49-0,72",
+    "nivelIc": "95 %",
+    "p": "",
+    "grupos": "15 % frente a 22 %. Proporción mediada por la TEV: 7,95 % (3,01-17,63 %)",
+    "rar": "",
+    "nnt": "",
+    "calculado": [],
+    "fuente": "abstract"
+   },
+   "relacionados": []
   }
  ]
 }
