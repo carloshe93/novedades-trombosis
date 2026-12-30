@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-12-30T22:07:58Z",
+ "generado": "2026-12-30T22:11:13Z",
  "temas": {
   "cat": "Trombosis y cáncer",
   "ici": "ICI y terapias dirigidas",
@@ -5137,7 +5137,7 @@
   },
   {
    "id": "librexia-acs",
-   "pmid": "",
+   "pmid": "42670965",
    "revision": "2026-09-25",
    "imprescindible": true,
    "orden": 10,
@@ -5793,7 +5793,7 @@
   },
   {
    "id": "warkentin-pf4",
-   "pmid": "",
+   "pmid": "42441431",
    "revision": "2026-09-25",
    "imprescindible": false,
    "orden": null,

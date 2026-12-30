@@ -58,7 +58,7 @@ def relacionados(v, propio, ids):
                 or not x["pmid"].isdigit() or x["pmid"] == propio or x["relacion"] not in RELACION
                 or x["pmid"] in {y["pmid"] for y in sale}):
             mal.append(f"relacionado no válido: {str(x)[:80]}"); continue
-        sale.append({"pmid": x["pmid"], "id": x["pmid"] if x["pmid"] in ids else "",
+        sale.append({"pmid": x["pmid"], "id": ids.get(x["pmid"], ""),
                      **{c: x[c] for c in RELACIONADO[1:]}})
     return sale, mal
 
@@ -71,7 +71,8 @@ def articulo(doc, errores, ids, avisos):
     if set(d) - conocidos:
         error(f"campos nuevos sin describir: {sorted(set(d) - conocidos)}")
     pmid = d.get("pmid") or ""
-    if pmid and (not pmid.isdigit() or pmid != i): error("PMID no válido o distinto del id")
+    # Los artículos dados de alta sin PMID conservan su id de texto cuando lo reciben.
+    if pmid and (not pmid.isdigit() or (i.isdigit() and pmid != i)): error("PMID no válido o distinto del id")
     if d.get("doi") and not re.match(r"10\.\d{4,}/\S+$", d["doi"]): error("DOI con formato no válido")
     if not d.get("titular") or not d.get("cita"): error("falta titular o cita")
     if not FECHA.match(d.get("revision") or ""): error("fecha de revisión no válida")
@@ -106,12 +107,12 @@ def main():
     a = p.parse_args()
     errores, avisos = [], []
     docs = leer(a.articulos)
-    ids = {x["id"] for x in docs}
+    ids = {x["data"].get("pmid") or x["id"]: x["id"] for x in docs}  # PMID -> id del catálogo
     arts = [articulo(x, errores, ids, avisos) for x in docs]
     revs = [{"fecha": r["id"], "titulo": r["data"].get("titulo") or "", "ventana": r["data"].get("ventana") or ""}
             for r in leer(a.revisiones)]
     if not arts or not revs: errores.append("no hay artículos o no hay revisiones")
-    for nombre, ids in (("artículo", [x["id"] for x in arts]), ("revisión", [r["fecha"] for r in revs])):
+    for nombre, ids in (("artículo", [x["id"] for x in arts]), ("PMID", [x["pmid"] for x in arts if x["pmid"]]), ("revisión", [r["fecha"] for r in revs])):
         rep = [k for k, n in collections.Counter(ids).items() if n > 1]
         if rep: errores.append(f"{nombre} repetido: {rep}")
     huerfanos = {x["revision"] for x in arts} - {r["fecha"] for r in revs}
