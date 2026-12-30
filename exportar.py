@@ -4,6 +4,7 @@
 Uso: python3 -I exportar.py ARTICULOS REVISIONES SALIDA [--fecha AAAA-MM-DDTHH:MM:SSZ]
 ARTICULOS y REVISIONES son los listados de db_list (un documento JSON por línea).
 Copia los textos tal cual. Si algo no cuadra, termina con error y no toca SALIDA.
+Si no hay novedades respecto a SALIDA, tampoco la toca.
 """
 import argparse, collections, datetime, json, os, re, sys
 
@@ -65,9 +66,10 @@ def main():
         if rep: errores.append(f"{nombre} repetido: {rep}")
     huerfanos = {x["revision"] for x in arts} - {r["fecha"] for r in revs}
     if huerfanos: errores.append(f"artículos de revisiones que no existen: {sorted(map(str, huerfanos))}")
+    previo = None
     if os.path.exists(a.salida):
-        with open(a.salida, encoding="utf-8") as f: antes = {x["id"] for x in json.load(f)["articulos"]}
-        perdidos = antes - {x["id"] for x in arts}
+        with open(a.salida, encoding="utf-8") as f: previo = json.load(f)
+        perdidos = {x["id"] for x in previo["articulos"]} - {x["id"] for x in arts}
         if perdidos: errores.append(f"faltan artículos ya publicados (¿lectura incompleta?): {sorted(perdidos)}")
     if errores:
         print("NO se ha generado el archivo:", *errores, sep="\n- ", file=sys.stderr); return 1
@@ -78,6 +80,8 @@ def main():
     for r in revs: r["total"] = n[r["fecha"]]
     ahora = a.fecha or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     datos = {"version": VERSION, "generado": ahora, "temas": TEMAS, "revisiones": revs, "articulos": arts}
+    if previo and {**previo, "generado": ahora} == datos:
+        print("SIN CAMBIOS: el archivo se deja como estaba"); return 0
     tmp = a.salida + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(datos, f, ensure_ascii=False, indent=1); f.write("\n")
