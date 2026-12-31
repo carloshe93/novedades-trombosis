@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Trombosis">
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="icon" href="icono-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="color-scheme" content="light dark">
+<title>Novedades en trombosis</title>
+<link rel="stylesheet" href="estilo.css"></head><body>
+<div id="lista">
+  <header class="top"><h1 id="titulo">Trombosis</h1>
+    <div><button type="button" class="ico" id="verQ" aria-label="Buscar" aria-expanded="false" aria-controls="buscador"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg></button><button type="button" class="ico" id="verF" aria-label="Filtros" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/></svg></button></div>
+  </header>
+  <div class="caja" id="buscador" hidden><input type="search" id="q" placeholder="Buscar artículo, autor o revista" aria-label="Buscar" autocomplete="off"></div>
+  <div class="caja" id="panel" hidden>
+    <select id="rev" aria-label="Revisión"></select>
+    <select id="tipo" aria-label="Tipo de estudio"></select>
+    <div id="chips" class="acc" role="group" aria-label="Más filtros"></div>
+  </div>
+  <div id="oferta" hidden><p>¿Quieres un aviso en el móvil cuando haya una revisión nueva?</p><div class="acc"><button type="button" class="lleno" id="ofSi">Activar avisos</button><button type="button" id="ofNo">Ahora no</button></div></div>
+  <div id="instalar" hidden><b>Instala la app en tu iPhone</b><p>En Safari, toca Compartir (puede estar dentro del botón de los tres puntos), elige «Añadir a pantalla de inicio» y ábrela desde el icono. Hazlo antes de guardar favoritos o notas: lo que guardes en Safari no pasa a la app.</p></div>
+  <div id="mapa" role="group" aria-label="Categorías"></div>
+  <div id="subs" class="acc" role="group" aria-label="Dentro de la categoría" hidden></div>
+  <div id="estado"><p id="cuenta" role="status"></p><button type="button" id="limpiar" hidden>Quitar filtros</button></div>
+  <main id="grupos"></main>
+  <p class="ia">Resúmenes hechos con ayuda de IA: contrástalos con el artículo original.</p>
+</div>
+<div id="ficha" hidden></div>
+<div id="ajustes" hidden>
+  <header class="top"><h1>Ajustes</h1></header>
+  <section><h2>Datos</h2><p id="resumen"></p><p id="origen"></p>
+    <div class="acc"><button type="button" class="lleno" id="actualizar" hidden>Buscar novedades</button><button type="button" id="cargar">Cargar archivo de datos</button></div>
+    <input type="file" id="archivo" accept="application/json,.json,text/plain,application/octet-stream" hidden></section>
+  <section id="secAvisos" hidden><h2>Avisos en el móvil</h2><p id="avisosTxt"></p><div class="acc"><button type="button" id="avisos"></button></div></section>
+  <section><h2>Avisos</h2><p>Esta versión no envía avisos. Busca las novedades cada vez que la abres; se publican los lunes y los miércoles.</p></section>
+  <section><h2>Tus favoritos y notas</h2><p>Los favoritos, las marcas de leído y las notas se guardan solo en este móvil. Se pierden si quitas la app de la pantalla de inicio.</p></section>
+  <section><h2>Sobre los resúmenes</h2><p>Están hechos con ayuda de IA a partir de las publicaciones. Consulta el artículo original antes de tomar una decisión clínica.</p></section>
+</div>
+<p id="aviso" role="status" hidden></p>
+<nav aria-label="Secciones">
+  <a href="#/" data-v="rev"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>Revisiones</a>
+  <a href="#/practica" data-v="pra"><svg viewBox="0 0 24 24"><path d="M4 13l5 5L20 6"/></svg>Mi práctica</a>
+  <a href="#/favoritos" data-v="fav"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>Favoritos</a>
+  <a href="#/ajustes" data-v="aju"><svg viewBox="0 0 24 24"><path d="M4 8h9M19 8h1M4 16h1M11 16h9"/><circle cx="16" cy="8" r="2.6"/><circle cx="8" cy="16" r="2.6"/></svg>Ajustes</a>
+</nav>
+<script src="config.js"></script>
+<script src="datos-iniciales.js"></script>
+<script src="referencias.js"></script>
+<script src="mio.js"></script>
+<script src="citas.js"></script>
+<script src="datos.js"></script>
+<script src="movil-web.js"></script>
+<script src="app.js"></script>
+</body></html>
