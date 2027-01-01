@@ -58,6 +58,7 @@ nav a[aria-current]{color:var(--ink);font-weight:750}nav a[aria-current] svg{str
 .vinc{display:block;color:inherit;text-decoration:none;padding:11px 0 12px;border-bottom:1px solid var(--lin)}.vinc strong{display:block;font-weight:650;line-height:1.25;margin:5px 0 3px}.vinc p{font-size:16px;line-height:1.35;margin-bottom:3px}.rel h2:not(:first-child){margin-top:20px}.rel>.sm{margin-top:11px}
 .tipo{display:inline-block;font-size:15px;line-height:1;font-weight:700;padding:5px 9px;border-radius:7px;background:var(--suave)}.tipo.confirma{background:var(--c4);color:#fff}.tipo.contradice{background:var(--c3);color:#fff}.tipo.matiza{background:var(--c5);color:#fff}
 .efecto b.largo{font-size:22px}
+.det h3{font-size:16px;line-height:1.3;font-weight:700;margin:15px 0 3px}.det p{margin:0 0 8px;line-height:1.45}.det ul{margin:2px 0 0;padding-left:18px}.det li{font-size:16px;line-height:1.35;padding:5px 0}.det a{color:inherit;overflow-wrap:anywhere}
 
 /* Solo en la versión web */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}

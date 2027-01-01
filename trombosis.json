@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-12-30T22:25:01Z",
+ "generado": "2027-01-01T16:30:00Z",
  "temas": {
   "cat": "Trombosis y cáncer",
   "ici": "ICI y terapias dirigidas",
@@ -179,6 +179,29 @@
      "relacion": "relacionado",
      "motivo": "HI-PEITHO sí redujo los episodios a 7 días, pero con fibrinólisis dirigida por catéter y en pacientes con signos de compromiso cardiorrespiratorio."
     }
+   ],
+   "detalle": {
+    "contexto": "En la embolia de pulmón (TEP) de riesgo intermedio, el ensayo PEITHO mostró que la tenecteplasa a dosis plena evitaba descompensaciones, pero a costa de más hemorragia mayor e ictus. PEITHO-3 pregunta si una dosis reducida de alteplasa conserva el beneficio con menos sangrado.",
+    "poblacion": "800 adultos aleatorizados en 58 hospitales de diez países, España incluida, entre agosto de 2021 y marzo de 2026; se analizaron 798 (399 por grupo). Mediana de edad de 70,2 años y 48 % de mujeres.\nTenían dilatación del ventrículo derecho (cociente VD/VI >1,0), troponina elevada y al menos un criterio de gravedad: presión sistólica <110 mmHg, más de 20 respiraciones por minuto o hipoxemia, o insuficiencia cardiaca crónica. El criterio respiratorio lo cumplían casi todos.",
+    "intervencion": "Alteplasa intravenosa, 0,6 mg/kg hasta un máximo de 50 mg en 15 minutos, frente a placebo, ambos con anticoagulación terapéutica. Doble ciego, con reperfusión de rescate permitida si había descompensación hemodinámica.",
+    "resultados": "Desenlace principal a 30 días (muerte, descompensación hemodinámica o recurrencia sintomática): 14/399 (4 %) frente a 20/399 (5 %). Diferencia ajustada de -1,5 puntos (IC 95,1 %: -4,3 a 1,3); OR 0,69 (0,34-1,38); p = 0,29.\nComponentes, según el análisis de Critical Care Reviews: descompensación en 6 frente a 16 pacientes (OR 0,37; 0,14-0,95) y muerte por cualquier causa en 6 frente a 8. Necesitaron reperfusión de rescate 6 frente a 25.\nPor edad, la misma fuente recoge 4/262 frente a 14/264 episodios en menores de 75 años y 10/137 frente a 6/135 a partir de esa edad (p de interacción = 0,021).",
+    "seguridad": "Hemorragia mortal o grave (criterios GUSTO) en 6/395 (2 %) frente a 0/400; OR 13,39 (IC 95 %: 0,82-217,59). Fueron 2 hemorragias intracraneales y 4 con compromiso hemodinámico; ninguna fue mortal.",
+    "limitaciones": "Hubo muchos menos episodios de los previstos: se había supuesto un 11,2 % en el grupo control y se observó un 5 %. El intervalo no descarta un beneficio ni un perjuicio modestos.\nLa menor descompensación es un componente de un desenlace principal negativo, y la diferencia por edad es un análisis de subgrupos. Ambos generan hipótesis.\nAún no se han comunicado los resultados funcionales a más largo plazo.",
+    "implicacion": "No apoya dar alteplasa a dosis reducida de forma sistemática en el TEP de riesgo intermedio. La conducta sigue siendo anticoagular, vigilar de cerca y reservar la reperfusión para quien se descompensa; los pacientes de rescate del ensayo sobrevivieron a los 30 días.\nLa señal desfavorable en mayores de 75 años invita a una prudencia especial en ese grupo."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43186684/"
+    },
+    {
+     "titulo": "Análisis del ensayo en Critical Care Reviews (componentes, rescate, edad y tamaño muestral)",
+     "url": "https://criticalcarereviews.com/trial-summaries-critiques/peitho-3"
+    },
+    {
+     "titulo": "Meyer et al., N Engl J Med 2014 (PEITHO)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24716681/"
+    }
    ]
   },
   {
@@ -229,6 +252,25 @@
      "cita": "Rosenfield K, et al. N Engl J Med. 2026.",
      "relacion": "relacionado",
      "motivo": "Es uno de los ensayos incluidos en el metaanálisis y va en el mismo sentido: menos descompensación con el catéter."
+    }
+   ],
+   "detalle": {
+    "contexto": "La fibrinólisis dirigida por catéter administra menos fármaco que la sistémica y busca descargar el ventrículo derecho con menos sangrado. Tras los ensayos HI-PEITHO y PRAGUE-26, el metaanálisis pregunta cuánto se sostiene el beneficio y a qué pacientes se puede aplicar.",
+    "poblacion": "28 estudios y 14.321 pacientes adultos con TEP agudo de riesgo intermedio: 7 ensayos aleatorizados (1.476 pacientes) y 21 estudios observacionales (12.845). Se excluyó el TEP de alto riesgo con inestabilidad hemodinámica.",
+    "intervencion": "Comparó la fibrinólisis por catéter más anticoagulación con la anticoagulación sola. Los ensayos aleatorizados fueron la evidencia principal y los observacionales se analizaron aparte. La búsqueda llegó hasta septiembre de 2026 y el protocolo estaba registrado en PROSPERO.",
+    "resultados": "Descompensación cardiorrespiratoria en los ensayos: OR 0,30 (IC 95 %: 0,16-0,57), con certeza moderada. Al retirar HI-PEITHO se mantiene el sentido, pero se pierde la precisión: OR 0,33 (0,05-2,05).\nMortalidad a 90 días: OR 0,59 (0,06-5,34), con evidencia muy incierta.\nComo referencia, en HI-PEITHO el desenlace principal a 7 días ocurrió en el 4,0 % con catéter y el 10,3 % con anticoagulación sola (RR 0,39; 0,20-0,77).",
+    "seguridad": "Hemorragia mayor en los ensayos, intrahospitalaria o a 7 días: OR 1,08 (0,44-2,65). Hemorragia menor: OR 2,53 (0,90-7,12).\nEn el análisis post hoc centrado en el riesgo intermedio-alto, que incluye estudios no aleatorizados, aumentaron la hemorragia mayor (OR 1,91; 1,14-3,21) y la menor (OR 4,56; 2,51-8,28).",
+    "limitaciones": "El resultado depende en gran parte de un solo ensayo.\nLos datos de hemorragia en los ensayos son imprecisos y la señal de más sangrado procede de un análisis post hoc con estudios observacionales.\nNo compara el catéter con la fibrinólisis intravenosa a dosis reducida, de modo que no aclara si el catéter aporta algo por sí mismo.",
+    "implicacion": "Hay motivos para plantear la técnica en pacientes seleccionados, con signos de deterioro y en centros con experiencia, pero no para usarla de rutina en todo el riesgo intermedio: los propios autores lo desaconsejan.\nAl informar al paciente conviene separar lo probable (menos descompensación) de lo no demostrado (menos mortalidad)."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43228260/"
+    },
+    {
+     "titulo": "Rosenfield et al., N Engl J Med 2026 (HI-PEITHO)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41910345/"
     }
    ]
   },
@@ -289,6 +331,25 @@
      "relacion": "relacionado",
      "motivo": "ATTRACT evaluó la trombólisis por catéter en la fase aguda y no redujo el síndrome postrombótico; C-TRACT trata el síndrome ya establecido."
     }
+   ],
+   "detalle": {
+    "contexto": "El síndrome postrombótico aparece en torno al 40 % de los pacientes tras una trombosis venosa profunda (TVP) de las piernas, y ningún tratamiento había mostrado un beneficio claro en los casos establecidos. C-TRACT ya había descrito mejoría a los 6 meses tras abrir la vena ilíaca con un stent, con más sangrado. Como el stent es permanente, faltaba saber si el efecto dura.",
+    "poblacion": "197 pacientes de 29 centros de EE. UU. con síndrome postrombótico moderado o grave y oclusión o estenosis ≥50 % de la vena ilíaca; se analizaron 196. Edad media de 55,1 años y 44,9 % de mujeres; en torno al 70 % tenía un índice de masa corporal ≥30.\nSe excluyó, entre otros, a quienes tenían una TVP de menos de 3 meses, mal flujo de entrada a la vena femoral común o un stent previo.",
+    "intervencion": "Stent ilíaco más anticoagulación terapéutica y aspirina 81 mg al día durante al menos 6 meses, añadido al tratamiento habitual (compresión y antitrombóticos), frente al tratamiento habitual solo. Ensayo abierto, con evaluación clínica ciega. Este análisis, preespecificado, mide la calidad de vida hasta los 24 meses.",
+    "resultados": "Calidad de vida específica (VEINES-QOL) a 24 meses: 63,5 frente a 53,0 puntos; diferencia ajustada de 10,5 (IC 95 %: 4,6-16,4; p <0,001). Un cambio de 4-6 puntos ya se considera relevante para el paciente.\nLa ventaja era mayor al principio: 19,8 puntos a los 6 meses y 13,1 a los 12.\nCalidad de vida física (SF-36): diferencia de 5,2 puntos (1,5-8,9). En la esfera mental no hubo diferencia a 24 meses.\nPermeabilidad primaria estimada del stent: 90,9 % al año y 84,1 % a los 2 años. Se reintervino a 16 de 97 pacientes.",
+    "seguridad": "Hemorragia mayor en 4/97 (4,1 %) frente a 2/99 (2,0 %), con una hemorragia intracraneal mortal en el grupo del stent. Cualquier hemorragia: 15,5 % frente a 8,1 % (RR 1,91; 0,85-4,31).\nRecurrencia sintomática: 2/97 (2,1 %) frente a 7/99 (7,1 %). Las dos del grupo intervenido fueron trombosis del stent, a los 10 y a los 37 días.",
+    "limitaciones": "El paciente sabía qué tratamiento recibía y él mismo valoraba el resultado, lo que puede inflar el beneficio.\nEl 11,1 % del grupo control acabó recibiendo tratamiento endovascular, lo que tiende a reducir la diferencia.\nLa muestra se recortó durante el ensayo y los episodios de seguridad son pocos. Tampoco hubo imagen de control sistemática, así que la permeabilidad puede estar sobrestimada.",
+    "implicacion": "En un paciente con síndrome postrombótico moderado o grave y mucha limitación, conviene buscar obstrucción ilíaca y valorar la derivación. Orientan hacia ella el antecedente de trombosis iliofemoral, los síntomas en el muslo, la claudicación venosa o las colaterales pélvicas.\nHay que explicar el coste: meses de anticoagulación con aspirina, posibles reintervenciones y un implante de por vida."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43152202/"
+    },
+    {
+     "titulo": "Texto completo en PubMed Central",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849414/"
+    }
    ]
   },
   {
@@ -331,7 +392,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Las clasificaciones del TEP suelen tratar la troponina y los péptidos natriuréticos como equivalentes, aunque una refleja daño miocárdico y los otros, sobrecarga de la pared. Si no miden lo mismo, usar una u otra puede clasificar de forma distinta a un mismo paciente.",
+    "poblacion": "848 pacientes sin hipotensión, con TEP agudo sintomático confirmado, de la cohorte prospectiva multicéntrica PROTECT.",
+    "intervencion": "Análisis secundario que clasificó a los pacientes según la troponina I (positiva si >0,05 ng/mL) y el BNP (positivo si >100 pg/mL). El desenlace fue la evolución complicada a 30 días: muerte, colapso hemodinámico o TEP recurrente.",
+    "resultados": "La concordancia entre ambos fue baja: kappa 0,232 (IC 95 %: 0,179-0,285).\nLos dos se asociaron de forma independiente a mala evolución: troponina I, OR 1,98 (1,08-3,56); BNP, OR 2,70 (1,47-4,94), sin interacción entre ellos.\nHubo complicaciones en el 17,6 % de los pacientes con ambos positivos y en el 4,1 % de los que tenían los dos negativos.\nEl BNP discriminó mejor que la troponina I (AUROC 0,684 frente a 0,595; p = 0,021). Sumar los dos apenas mejoró la discriminación (0,688), aunque sí la reclasificación.",
+    "seguridad": "",
+    "limitaciones": "Es un análisis secundario y la capacidad de discriminar es modesta incluso con los dos marcadores.\nUsa puntos de corte únicos para BNP y troponina I; no se puede trasladar sin más a NT-proBNP ni a troponina de alta sensibilidad.\nNo demuestra que medir los dos y actuar en consecuencia mejore el pronóstico.",
+    "implicacion": "Cuando la decisión dependa de la estratificación (vigilancia, ingreso en intermedios, alta precoz), un solo marcador negativo tranquiliza menos de lo que parece: medir los dos identifica mejor los extremos. El resultado completa la clínica y la valoración del ventrículo derecho, no las sustituye."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43254298/"
+    }
+   ]
   },
   {
    "id": "43254577",
@@ -382,6 +458,25 @@
      "relacion": "relacionado",
      "motivo": "Revisión de los umbrales de dímero D ajustados por edad o probabilidad, la estrategia que ToDay simplifica."
     }
+   ],
+   "detalle": {
+    "contexto": "Los algoritmos de sospecha de TVP combinan escalas clínicas, dímero D y ecografía, y en urgencias se aplican de forma irregular. ToDay reduce la parte clínica a una sola pregunta: si la TVP es el diagnóstico más probable.",
+    "poblacion": "458 pacientes con sospecha de TVP en dos servicios de urgencias de Canadá, entre diciembre de 2022 y diciembre de 2023. Se habían evaluado 863 y se excluyeron 405.",
+    "intervencion": "Si el médico creía que la TVP era lo más probable, se descartaba con dímero D <500 ng/mL. Si no lo era, con un dímero D inferior al umbral ajustado por edad. El resto pasaba a ecografía. Seguimiento de 90 días con adjudicación de los episodios.",
+    "resultados": "TVP al inicio en 33 pacientes (7,2 %).\nEntre los 425 en los que se descartó, hubo 2 episodios de tromboembolia durante el seguimiento: tasa de fallo del 0,5 % (IC 95 %: 0,1-1,7).\nSe evitó la ecografía en 200 pacientes: eficiencia del 43,7 % (39,2-48,2).",
+    "seguridad": "",
+    "limitaciones": "Sin grupo comparador, en dos urgencias y con casi la mitad de los evaluados excluidos.\nLa prevalencia fue baja (7,2 %); con más casos reales, el mismo algoritmo fallaría más.\nLa pregunta clave es subjetiva y depende de la experiencia de quien explora. El abstract no mide la concordancia entre médicos.",
+    "implicacion": "Es una alternativa atractiva donde las escalas no se aplican, sobre todo por su sencillez. Antes de adoptarla conviene comprobar que la prevalencia local sea parecida y que el laboratorio informe el dímero D en las mismas unidades (equivalentes de fibrinógeno). Si ya se usa un algoritmo validado, no hay razón para cambiarlo."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43254577/"
+    },
+    {
+     "titulo": "Trabajo académico del mismo estudio, Queen's University",
+     "url": "https://qspace.library.queensu.ca/items/97aee8f8-9d47-4c4b-9778-e3191ea1db7f"
+    }
    ]
   },
   {
@@ -424,7 +519,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Ajustar el umbral del dímero D a la edad o a la probabilidad clínica evita muchas angio-TC. Algunas validaciones hechas a posteriori habían puesto en duda su seguridad; aquí se reúnen solo estudios en los que el umbral adaptado decidió de verdad quién se hacía la prueba.",
+    "poblacion": "6 estudios prospectivos de manejo diagnóstico, con 12.194 pacientes con sospecha de TEP y una prevalencia del 7,0 % al 19,2 %. No se admitieron estudios hechos solo en niños o en embarazadas.",
+    "intervencion": "Metaanálisis de efectos aleatorios. Fallo diagnóstico: TEV, muerte por TEP o muerte inexplicada en los 3 meses siguientes. La pregunta central eran los pacientes de la «ventana adaptada»: dímero D >500 ng/mL, pero por debajo del umbral ajustado.",
+    "resultados": "Fallo global al descartar sin angio-TC: 0,12 % (IC 95 %: 0,06-0,26; I² = 0 %).\nFallo en la ventana adaptada: 0,50 % (0,20-1,11; I² = 0 %).\nSe evitó la angio-TC en el 60,8 % (49,2-71,2), con una heterogeneidad muy alta entre estudios (I² = 99,3 %).",
+    "seguridad": "",
+    "limitaciones": "Solo seis estudios.\nCuántas pruebas se ahorran depende mucho del medio y del algoritmo: la cifra del 60,8 % no se puede trasladar sin más.\nEl resultado no cubre a las embarazadas ni, al menos según el abstract, a subgrupos como los pacientes con cáncer.",
+    "implicacion": "Respalda usar los umbrales adaptados dentro de un algoritmo validado completo, con su valoración clínica previa. Un dímero D de 700 ng/mL en una persona mayor con probabilidad no alta no obliga por sí solo a pedir la angio-TC.\nLo que no avala es aplicar el umbral suelto, sin estimar antes la probabilidad clínica."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42790624/"
+    }
+   ]
   },
   {
    "id": "42810427",
@@ -466,7 +576,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La clasificación AHA/ACC de 2026 ordena el TEP desde formas subclínicas hasta el fallo cardiopulmonar, mientras que la ESC de 2019 reserva el alto riesgo para la inestabilidad hemodinámica. No se sabía cuál separa mejor a los pacientes según su mortalidad.",
+    "poblacion": "2.251 pacientes hospitalizados con TEP agudo en un hospital terciario chino con dos sedes, entre 2013 y 2025.",
+    "intervencion": "Estudio retrospectivo que aplicó las dos clasificaciones a los mismos pacientes. Desenlace principal: mortalidad por cualquier causa a 30 días. Las categorías D y E de la AHA/ACC se tomaron como alto riesgo.",
+    "resultados": "Murieron 127 pacientes (5,6 %), 80 de ellos por el TEP.\nAUC para la mortalidad a 30 días: 0,885 (IC 95 %: 0,858-0,912) con la AHA/ACC y 0,763 (0,721-0,806) con la ESC.\nSensibilidad para la muerte por TEP en el umbral de alto riesgo: 83,8 % frente a 58,8 %, con especificidades parecidas (95,1 % y 95,8 %).\nDe los 37 pacientes en categorías D o E que la ESC consideraba de riesgo intermedio, murió el 75,7 %.",
+    "seguridad": "",
+    "limitaciones": "Retrospectivo y de un solo hospital. El subgrupo más llamativo tiene solo 37 pacientes.\nParte de la ventaja procede de los extremos: al excluir las categorías A y E, la diferencia de AUC bajó a 0,112 (0,038-0,186).\nMide quién muere, no quién se beneficia de un tratamiento más intensivo.",
+    "implicacion": "Invita a prestar atención a los pacientes normotensos con signos de mala perfusión o fallo respiratorio, que la ESC deja en riesgo intermedio.\nAntes de cambiar de clasificación en un protocolo conviene esperar a validaciones externas. Mientras tanto, se pueden mirar las dos en los casos dudosos."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42810427/"
+    }
+   ]
   },
   {
    "id": "42835926",
@@ -512,7 +637,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "En el cáncer de pulmón, muchos TEP se descubren en la TC de control, sin que el paciente note nada. Su frecuencia real en la práctica se conoce mal.",
+    "poblacion": "373 pacientes con cáncer de pulmón en primera línea o inducción (261 no microcítico y 112 microcítico), tratados entre 2019 y 2022 en un centro. Mediana de edad de 66 años; predominaba la enfermedad avanzada.",
+    "intervencion": "Análisis retrospectivo. A todos se les hizo TC torácica con contraste y técnica adecuada para detectar TEP, con reevaluación a las semanas 6 y 12.",
+    "resultados": "TEP en 61 pacientes, subclínico en 58 (95 %).\nFactores asociados en el no microcítico: índice de masa corporal (OR 1,111; p = 0,005). En el microcítico: localización central (OR 5,637; p = 0,028) e infiltración vascular (OR 7,683; p = 0,010).",
+    "seguridad": "Todos recibieron anticoagulación y no hubo muertes por TEP. El abstract no informa de hemorragias.",
+    "limitaciones": "Retrospectivo, de un solo centro y sin intervalos de confianza en el abstract.\nCon tan pocos episodios por subtipo, las asociaciones son frágiles.\nSin grupo no anticoagulado, no aclara si tratar estos hallazgos mejora el pronóstico.",
+    "implicacion": "Al revisar una TC de respuesta en cáncer de pulmón, conviene mirar expresamente las arterias pulmonares y acordar con radiología que se informe.\nUn TEP incidental merece una valoración completa: localización, carga trombótica, síntomas que el paciente no relacionaba y riesgo de sangrado."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42835926/"
+    }
+   ]
   },
   {
    "id": "42898096",
@@ -556,7 +696,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La TEV incidental suele tratarse igual que la sintomática, pero apenas hay datos de qué ocurre después con apixabán a largo plazo.",
+    "poblacion": "284 pacientes con cáncer y TEV del estudio CAP: 163 (57 %) con trombosis incidental. Este grupo tenía más metástasis (79 % frente a 57 %) y más cáncer colorrectal (31,9 % frente a 19,0 %).",
+    "intervencion": "Análisis post hoc. Todos recibieron apixabán 5 mg cada 12 horas durante 6 meses y después 2,5 mg cada 12 horas durante 30 meses. Seguimiento de 36 meses.",
+    "resultados": "Recurrencia de TEV: 9,8 % en la incidental y 6,6 % en la sintomática; sHR 1,5 (IC 95 %: 0,6-3,5).",
+    "seguridad": "Sangrado clínicamente relevante: 24,5 % frente a 13,2 %; sHR 1,9 (1,1-3,4). La hemoglobina baja y la TEV incidental se asociaron a sangrado de forma independiente.",
+    "limitaciones": "Análisis post hoc con pocos episodios: la recurrencia se estimó con un intervalo muy amplio.\nLa trombosis incidental puede ser un marcador de cáncer más extendido, no la causa del sangrado.\nSin otro anticoagulante con el que comparar.",
+    "implicacion": "«Incidental» no quiere decir leve: la recurrencia no fue menor y el sangrado fue mayor. No apoya dejar de tratar, sino vigilar más de cerca.\nAntes de iniciar apixabán en estos pacientes, merece la pena revisar la hemoglobina, el tumor digestivo sin resecar y los fármacos que favorecen el sangrado."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42898096/"
+    }
+   ]
   },
   {
    "id": "42906223",
@@ -600,7 +755,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "A los 3 meses de un TEP hay que decidir si se prolonga la anticoagulación, y eso exige estimar el riesgo de sangrado. Hay varias escalas y no se sabía cuál funciona mejor en esa fase.",
+    "poblacion": "4.896 pacientes con TEP agudo que siguieron anticoagulados 90 días o más, del registro CURES-2.",
+    "intervencion": "Comparó seis escalas (PE-SARD, BACS, Kuijer, RIETE, HAS-BLED y VTE-BLEED) para predecir la hemorragia mayor durante el primer año de tratamiento prolongado.",
+    "resultados": "Hubo hemorragia mayor en 18 pacientes (0,4 %).\nVTE-BLEED obtuvo la mejor discriminación: AUC 0,72 (IC 95 %: 0,63-0,81), y superó 0,70 tanto con antivitamina K como con anticoagulantes orales directos (ACOD).",
+    "seguridad": "",
+    "limitaciones": "Con 18 hemorragias, cualquier diferencia entre escalas es incierta.\nHubo pérdidas de seguimiento, reconocidas por los autores.\nUna incidencia tan baja indica una población seleccionada, que había tolerado los 3 primeros meses; puede no parecerse a la de una consulta con pacientes mayores o con cáncer.",
+    "implicacion": "Si se va a usar una escala a los 3 meses, VTE-BLEED es una elección razonable.\nÚsala para localizar factores corregibles (presión arterial, anemia, función renal), no para suspender por sí sola la anticoagulación en quien tiene un riesgo alto de recurrencia."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42906223/"
+    }
+   ]
   },
   {
    "id": "42912389",
@@ -644,7 +814,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Las guías aceptan los ACOD para muchos pacientes con TEV asociada a cáncer, pero su llegada a la práctica ha sido desigual.",
+    "poblacion": "683.184 adultos con un primer episodio tratado de TEV en Francia entre 2016 y 2022, de una base de datos que cubre en torno al 99 % de la población. Tenían cáncer activo 91.954 (13,5 %).",
+    "intervencion": "Estudio de cohorte con datos administrativos. Midió si se iniciaba un ACOD en los 30 días siguientes al episodio y qué factores influían.",
+    "resultados": "Con cáncer activo, el uso de ACOD pasó del 15,3 % en 2016-2018 al 32,6 % en 2021-2022. Sin cáncer activo, del 63,5 % al 81,1 %.\nEl aumento en cáncer superó lo esperable por la tendencia previa: 41,3 % más en 2021-2022 (intervalo de credibilidad 95 %: 32,9-50,2).\nSe usaron menos con comorbilidad, sangrado previo, cáncer digestivo o ginecológico, metástasis cerebrales activas o tratamiento sistémico, y cuando prescribía un médico hospitalario.",
+    "seguridad": "",
+    "limitaciones": "Describe qué se prescribe, no si funciona ni si es seguro.\nLos datos acaban en 2022 y pueden haber quedado antiguos.\nNo se conoce el motivo de cada elección: parte del menor uso puede ser prudencia justificada.",
+    "implicacion": "Es un buen punto de comparación para revisar la práctica propia: conviene preguntarse si la heparina se mantiene por una razón concreta (tumor digestivo sin resecar, interacciones, vómitos, trombopenia) o por costumbre.\nTambién recuerda que se debe reevaluar el fármaco en las revisiones, no solo al inicio."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42912389/"
+    }
+   ]
   },
   {
    "id": "42914739",
@@ -686,7 +871,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La TEV se asocia a peor pronóstico en el cáncer. La trombosis venosa superficial aislada se ha considerado banal y apenas se había estudiado en estos pacientes.",
+    "poblacion": "700 pacientes con cáncer de un centro oncológico de Niza (Francia); se analizaron 516, con mediana de edad de 65 años y 53,3 % de hombres.",
+    "intervencion": "Cohorte prospectiva de 12 meses con visitas a los 6 y a los 12. Las trombosis se confirmaron con imagen y la TEV se analizó como variable dependiente del tiempo.",
+    "resultados": "50 episodios de TEV en 12 meses: 147,5 por 1.000 personas-año.\nTrombosis superficial aislada: 25,4 por 1.000 personas-año.\nLa TEV se asoció a mayor mortalidad: HR ajustada 2,07 (IC 95 %: 1,36-3,15; p <0,001).",
+    "seguridad": "",
+    "limitaciones": "Un solo centro, y se analizaron 516 de los 700 incluidos; el abstract no explica por qué.\nAsociación no es causa: la trombosis puede reflejar un tumor más agresivo. El ajuste incluyó edad, sexo, localización del tumor y estado funcional, pero el abstract no menciona el estadio.",
+    "implicacion": "Un episodio de TEV en un paciente con cáncer es también una señal pronóstica: buen momento para revisar la situación oncológica y los objetivos del tratamiento.\nNo demuestra que ampliar la profilaxis reduzca la mortalidad. Ante una trombosis superficial, conviene explorar con ecografía si hay afectación profunda."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42914739/"
+    }
+   ]
   },
   {
    "id": "42946461",
@@ -730,7 +930,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Un estudio previo encontró TVP en el 28 % de los pacientes con cáncer avanzado ingresados en unidades tipo hospice, lo que cuestionaba la utilidad de la profilaxis. Se ignoraba si ocurre lo mismo en los que ingresan en un hospital de agudos.",
+    "poblacion": "207 adultos con cáncer atendidos por cuidados paliativos, ingresados en tres hospitales de agudos. Edad media de 66,7 años, escala de Karnofsky media de 61,2 y mediana de supervivencia de 122 días.",
+    "intervencion": "Estudio prospectivo con ecografía Doppler de ambas piernas al ingreso para detectar TVP proximal, y seguimiento de 90 días.",
+    "resultados": "TVP aguda en 1 de 180 ecografías evaluables (0,56 %); cambios crónicos en 4 (2,2 %).\nTEV en los 90 días siguientes en 9 pacientes (4,3 %): 5 con síntomas y 4 como hallazgo incidental.",
+    "seguridad": "",
+    "limitaciones": "Un único caso agudo no permite estudiar factores de riesgo.\nLa ecografía buscó solo TVP proximal y 27 pacientes no tuvieron un estudio evaluable.\nNo evaluó la profilaxis: ni su eficacia ni sus hemorragias.",
+    "implicacion": "No hace falta buscar TVP con ecografía en pacientes sin síntomas que ingresan en esta situación.\nLa profilaxis se decide caso a caso: pesa a favor una causa aguda reversible y un pronóstico de meses; en contra, el riesgo de sangrado, las molestias de la inyección y unos objetivos centrados en el confort."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42946461/"
+    }
+   ]
   },
   {
    "id": "42958169",
@@ -775,7 +990,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La TEV es frecuente en el CPNM avanzado. Saber cuándo aparece y en quién ayudaría a decidir la profilaxis.",
+    "poblacion": "164 pacientes consecutivos con CPNM en estadio IIIB-IV que iniciaron tratamiento sistémico entre enero de 2021 y diciembre de 2025 en un solo centro.",
+    "intervencion": "Cohorte retrospectiva con la muerte como riesgo competitivo y la TEV analizada como variable dependiente del tiempo.",
+    "resultados": "29 pacientes presentaron TEV. Incidencia acumulada: 8,00 % a los 3 meses, 15,04 % a los 6 y 17,97 % a los 12. El 82,76 % de los episodios ocurrió en los 6 primeros meses.\nDímero D basal más alto: HR 2,714 (IC 95 %: 1,970-3,741).\nAntiangiogénicos, en un análisis de sensibilidad: HR 2,810 (1,320-5,984).\nLa TEV se asoció a peor supervivencia global (HR 4,464; 2,162-9,216), pero no a peor supervivencia libre de progresión.",
+    "seguridad": "",
+    "limitaciones": "Muestra pequeña, retrospectiva y de un centro: 29 episodios no sostienen modelos con muchas variables.\nEl abstract no da un punto de corte de dímero D, así que no se puede aplicar directamente.\nLa asociación con la mortalidad no demuestra que la trombosis sea la causa.",
+    "implicacion": "Los primeros 6 meses son el periodo en que más rinde vigilar, explicar síntomas de alarma y replantear la profilaxis en quien acumula factores de riesgo.\nEl dímero D puede sumar en esa valoración, pero este estudio no permite usarlo como único criterio."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42958169/"
+    }
+   ]
   },
   {
    "id": "43026762",
@@ -818,7 +1048,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "El TEP puede ser la primera manifestación de un cáncer. Buscarlo en todos tiene poco rendimiento, y por eso interesa una escala que oriente a quién estudiar más.",
+    "poblacion": "2.615 pacientes con TEP agudo del registro multicéntrico REPER: 91 con un cáncer diagnosticado en ese ingreso, 265 con cáncer ya conocido y 2.259 sin cáncer.",
+    "intervencion": "Derivación retrospectiva de un modelo diagnóstico. El OncoScore suma de 0 a 7 puntos con cuatro datos: hemoglobina, proteína C reactiva, plaquetas y leucocitos.",
+    "resultados": "AUC 0,702 (IC 95 %: 0,653-0,751).\nPrevalencia de cáncer: 1,1 % con 2 puntos o menos, 5,5 % con 3-4 y 10,8 % con 5 o más.\nCon el corte en 3 puntos: sensibilidad del 87,5 %, especificidad del 46,5 %, valor predictivo positivo del 6,4 % y negativo del 98,9 %.",
+    "seguridad": "",
+    "limitaciones": "Sin validación externa. Al repetir toda la construcción del modelo, la AUC corregida cae a 0,6560.\nSolo cuenta los cánceres hallados en el ingreso; los que aparecen meses después quedan fuera.\nEl valor predictivo negativo alto se debe en buena parte a que el cáncer oculto es infrecuente.",
+    "implicacion": "Todavía no es una herramienta para la práctica. Con un valor predictivo positivo del 6,4 %, pedir pruebas extensas a todos los positivos generaría muchos estudios innecesarios.\nSí recuerda que una anemia, una trombocitosis o una leucocitosis sin explicación en un TEP merecen seguimiento, además de la historia, la exploración y los cribados que tocan por edad."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43026762/"
+    }
+   ]
   },
   {
    "id": "43032401",
@@ -870,6 +1115,21 @@
      "relacion": "relacionado",
      "motivo": "Es el ensayo HYDRA principal; este artículo analiza a los pacientes en los que se diagnosticó TEP."
     }
+   ],
+   "detalle": {
+    "contexto": "Se sabe poco de cómo se trata y cómo vive una persona con cáncer tras un TEP. Este análisis aporta datos recogidos dentro de un ensayo.",
+    "poblacion": "125 pacientes con cáncer y TEP del ensayo Hydra: 103 lo tenían al inicio y 22 lo presentaron durante el seguimiento.",
+    "intervencion": "Análisis secundario de un ensayo que comparaba el algoritmo YEARS con la angio-TC directa. Registró recurrencia, hemorragia, muerte, uso de anticoagulantes y calidad de vida (PEmb-QoL, donde más puntos es peor).",
+    "resultados": "A 90 días, recurrencia del 2,5 % (IC 95 %: 0,67-6,6) y mortalidad del 32 % (23-40).\nCalidad de vida a 90 días: mediana del 33 %, frente al 20 % en la población general con TEP del estudio FOCUS.\nDos tercios de los pacientes siguieron anticoagulados hasta menos de 24 horas antes de morir.",
+    "seguridad": "Hemorragia mayor a 90 días: 2,5 % (0,68-6,7).",
+    "limitaciones": "Solo 125 pacientes, con muy pocas recurrencias y hemorragias.\nLa calidad de vida se comparó con otro estudio, sin ajuste: parte de la diferencia se debe al propio cáncer.\nAl proceder de un ensayo, puede no representar a los pacientes más frágiles.",
+    "implicacion": "La mortalidad a 90 días supera con mucho a la recurrencia y la hemorragia. Conviene hablar pronto de objetivos y dejar previsto cuándo suspender la anticoagulación, sin esperar a los últimos días.\nEn la revisión a los 3 meses, preguntar por disnea, ánimo y limitaciones es tan útil como repasar la pauta."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43032401/"
+    }
    ]
   },
   {
@@ -914,7 +1174,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Al decidir cuánto dura la anticoagulación se compara el riesgo de recurrencia con el de sangrado, pero no son equivalentes: interesa saber cuál se asocia más a la muerte.",
+    "poblacion": "5.197 pacientes con TEV del registro japonés COMMAND VTE Registry-2, en la era de los ACOD.",
+    "intervencion": "Cohorte observacional. La recurrencia y la hemorragia mayor se analizaron como variables que cambian en el tiempo, en el conjunto y según hubiera cáncer activo.",
+    "resultados": "283 recurrencias, 470 hemorragias mayores y 1.323 muertes.\nCon cáncer activo, ambas se asociaron a mortalidad: recurrencia, HR 1,95 (IC 95 %: 1,45-2,62); hemorragia mayor, HR 2,96 (2,42-3,61).\nSin cáncer activo, solo la hemorragia mayor: HR 3,78 (2,88-4,97). La recurrencia no: HR 0,93 (0,55-1,56).",
+    "seguridad": "",
+    "limitaciones": "Observacional: sangrar puede ser la consecuencia de estar más enfermo.\nQue la recurrencia no se asocie a mortalidad sin cáncer no significa que sea inocua: el intervalo es amplio y una recurrencia detectada suele tratarse a tiempo.\nPoblación japonesa, con riesgo hemorrágico y dosis que pueden diferir de las nuestras.",
+    "implicacion": "Refuerza dar a la prevención del sangrado el mismo peso que a la de la trombosis. Sin cáncer, apoya revisar cada año si compensa seguir y con qué dosis.\nCon cáncer activo cuentan las dos complicaciones, y por eso no hay una duración única válida para todos."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43033162/"
+    }
+   ]
   },
   {
    "id": "43034677",
@@ -958,7 +1233,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La drepanocitosis predispone a la TEV, y los ensayos de los ACOD apenas incluyeron a estos pacientes. Los antivitamina K obligan a controles frecuentes en personas que ya tienen muchas visitas.",
+    "poblacion": "4 estudios retrospectivos con 271 adultos con drepanocitosis y TEV: 155 con ACOD y 116 con antivitamina K.",
+    "intervencion": "Revisión sistemática y metaanálisis bayesiano, un método útil cuando hay pocos datos y estudios sin episodios. Búsqueda hasta marzo de 2026.",
+    "resultados": "Recurrencia de TEV: OR 0,82 (intervalo de credibilidad 95 %: 0,38-1,75), sin diferencia clara.",
+    "seguridad": "Hemorragia mayor: OR 0,25 (0,07-0,80) a favor de los ACOD, con una probabilidad del 99,2 % de que sean mejores.",
+    "limitaciones": "Son 271 pacientes de estudios retrospectivos. Una probabilidad del 99,2 % mide la coherencia de los datos, no su calidad: si la selección de pacientes estaba sesgada, el método no lo corrige.\nCon tan pocos datos, el resultado puede depender de los supuestos previos del modelo.\nEl abstract no separa por fármaco ni por función renal.",
+    "implicacion": "Apoya los ACOD como opción razonable en la drepanocitosis, coherente con lo que se hace en la población general.\nAntes de elegir, conviene revisar la función renal, que a menudo está alterada en esta enfermedad, y las interacciones. En mujeres en edad fértil, también la posibilidad de embarazo y el sangrado menstrual."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43034677/"
+    }
+   ]
   },
   {
    "id": "43043532",
@@ -1001,7 +1291,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La TEV es una complicación relevante de la cirugía del cáncer colorrectal. No estaba claro si el estadio influye por sí mismo.",
+    "poblacion": "18.830 pacientes operados de adenocarcinoma colorrectal en 2022-2023, de la base quirúrgica estadounidense NSQIP: estadio I, 4.418; II, 6.509; III, 6.402; y IV, 1.501.",
+    "intervencion": "Cohorte retrospectiva con regresión logística multivariable.",
+    "resultados": "TEV posoperatoria en 302 pacientes (2 %): 0,9 % en estadio I, 1,7 % en II, 1,8 % en III y 2,5 % en IV.\nFrente al estadio I, ajustado: estadio II, OR 1,57 (IC 95 %: 1,08-2,27); III, OR 1,77 (1,22-2,55); IV, OR 1,73 (1,07-2,79).",
+    "seguridad": "",
+    "limitaciones": "El abstract no indica qué profilaxis se dio ni cuánto duró, un dato decisivo para interpretar el resultado.\nTampoco detalla por qué variables se ajustó, como el abordaje quirúrgico o la quimioterapia previa.\nLas diferencias absolutas son pequeñas, de alrededor de un punto entre el estadio I y los intermedios.",
+    "implicacion": "El estadio II o superior es un argumento más para cumplir bien la profilaxis prolongada tras la cirugía, junto con la edad, la obesidad, la TEV previa o una cirugía complicada.\nNo permite retirarla en el estadio I: el riesgo es menor, pero no nulo."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43043532/"
+    }
+   ]
   },
   {
    "id": "43044262",
@@ -1046,7 +1351,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Un factor desencadenante transitorio, como una cirugía, suele indicar bajo riesgo de recurrencia y permite acortar el tratamiento. En las enfermedades autoinmunes, que mantienen un riesgo persistente, esa regla podría no servir.",
+    "poblacion": "6.022 pacientes con TEV aguda sintomática y sin cáncer activo de los registros japoneses COMMAND VTE: 734 con enfermedad autoinmune y 5.288 sin ella.",
+    "intervencion": "Cohorte retrospectiva multicéntrica. Comparó la evolución según hubiera un factor desencadenante transitorio mayor, menor o ninguno.",
+    "resultados": "Con enfermedad autoinmune hubo más recurrencia: HR ajustada 1,73 (IC 95 %: 1,31-2,28).\nSin enfermedad autoinmune, un factor transitorio mayor se asoció a menos recurrencia: HR 0,30 (0,19-0,48). Con ella, no de forma clara: HR 0,92 (0,36-2,35).",
+    "seguridad": "También hubo más hemorragia mayor con enfermedad autoinmune: HR 1,45 (1,14-1,83).",
+    "limitaciones": "El intervalo de 0,36 a 2,35 admite tanto una protección importante como lo contrario: no demuestra que la regla falle.\nAgrupa enfermedades muy distintas, y el abstract no separa las que tienen anticuerpos antifosfolípido.\nTampoco detalla la actividad de la enfermedad ni el uso de corticoides.",
+    "implicacion": "Ante una TEV «provocada» en un paciente con enfermedad autoinmune, conviene no dar por hecho que bastan 3 meses: hay que valorar la actividad, los corticoides, los anticuerpos antifosfolípido y el sangrado antes de suspender.\nComo también sangran más, prolongar el tratamiento tampoco debe ser automático."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43044262/"
+    }
+   ]
   },
   {
    "id": "43051620",
@@ -1090,7 +1410,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La fibrinólisis dirigida por catéter se extiende en el TEP agudo, pero no había un modelo para prever quién sangrará. Las escalas disponibles se pensaron para otras situaciones.",
+    "poblacion": "Derivación con 1.246 pacientes de 16 cohortes y ensayos, sin contraindicación para la trombólisis. Se probó después en 566 pacientes del registro RIETE.",
+    "intervencion": "Selección estadística de los predictores más estables. El modelo F-HARP usa cuatro datos basales: sexo femenino, hipertensión, edad y TEP de alto riesgo.",
+    "resultados": "Hemorragia mayor en 75 pacientes de la derivación (6,0 %), con 10 hemorragias intracraneales.\nDiscriminación interna: AUC corregida de 0,695 (IC 95 %: 0,639-0,755).\nEn RIETE, los clasificados de alto riesgo sangraron más: 11,2 % frente a 3,8 % (OR 3,18; 1,44-7,05), con una AUC de 0,638 (0,519-0,742).",
+    "seguridad": "",
+    "limitaciones": "La capacidad de discriminar fuera de la muestra original es modesta, y el intervalo casi llega al azar.\nLa pendiente de calibración de 0,630 indica que exagera los extremos: los porcentajes individuales no son fiables.\nSolo incluye pacientes a quienes ya se había decidido tratar.",
+    "implicacion": "Sirve para situar a un paciente en un grupo con más o menos riesgo y abrir la conversación, no para dar un porcentaje ni para descartar el procedimiento.\nEn una mujer mayor e hipertensa con TEP de riesgo intermedio, inclina a exigir una indicación más clara o a valorar técnicas sin fibrinolítico."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43051620/"
+    }
+   ]
   },
   {
    "id": "43057585",
@@ -1132,7 +1467,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Diagnosticar una segunda TVP en la misma pierna es difícil, porque las secuelas de la primera se confunden con un trombo nuevo. Lo habitual es comparar con ecografías previas, que muchas veces no existen.",
+    "poblacion": "466 pacientes ambulatorios consecutivos con sospecha de recurrencia en la misma pierna, en 27 centros de Francia.",
+    "intervencion": "Estudio prospectivo de manejo. El Doppler color con criterios estandarizados clasificaba el hallazgo como trombosis aguda oclusiva o suboclusiva, cambios crónicos o normal. Si no era concluyente, dímero D y, si era positivo, nueva ecografía alrededor del día 7. Con resultado negativo no se anticoagulaba.",
+    "resultados": "Ecografía negativa en 280 (60,1 %), positiva en 176 (37,8 %) y no concluyente en solo 10 (2,1 %).\nTEV sintomática a 3 meses en los no tratados con resultado negativo: 3 pacientes (1,1 %; IC 95 %: 0,0-2,2).",
+    "seguridad": "",
+    "limitaciones": "Sin grupo comparador: mide la seguridad de descartar, pero no si se trató de más a quienes dieron positivo.\nLos criterios son nuevos y los aplicaron centros participantes en el estudio; el rendimiento en manos menos entrenadas está por ver.",
+    "implicacion": "Ofrece una salida práctica cuando no hay imagen previa: fijarse en si la vena está ocluida o casi ocluida, no solo en si se comprime.\nPara incorporarlo, hay que acordar los criterios con quien hace la ecografía. Sigue siendo muy útil guardar una ecografía de referencia al terminar el tratamiento de la primera TVP."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43057585/"
+    }
+   ]
   },
   {
    "id": "43077868",
@@ -1174,7 +1524,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La mielofibrosis conlleva un riesgo trombótico importante, pero se valora con escalas pensadas para otras neoplasias mieloproliferativas.",
+    "poblacion": "289 pacientes con mielofibrosis de seis centros croatas; el modelo se construyó con los 192 que tenían datos completos.",
+    "intervencion": "Estudio retrospectivo con la muerte como riesgo competitivo. La escala ZEBRA da 5 puntos por leucocitosis (≥11 × 10⁹/L) y 1 punto por cada uno de estos: linfocitos ≤1,5 × 10⁹/L, monocitos ≤0,7 × 10⁹/L, amplitud de distribución eritrocitaria ≥20 % e índice de Charlson ajustado por edad ≥4.",
+    "resultados": "Incidencia de trombosis: 3,66 % pacientes-año, mayor en la mielofibrosis secundaria a policitemia vera.\nTrombosis a 24 meses: 2 % con 0-3 puntos, 6,9 % con 4-6 y 22,7 % con 7-9.\nÍndice C de 0,769, que baja a 0,672-0,747 al corregir el optimismo.",
+    "seguridad": "Hemorragia mayor: 1,91 % pacientes-año. La relación entre trombosis y hemorragia pasó de 0,38 en riesgo bajo a 7,33 en riesgo alto.",
+    "limitaciones": "Construida con 192 pacientes y sin validación externa: es probable que rinda menos en otros centros.\nRetrospectiva, y se excluyó a un tercio de los pacientes por falta de datos.\nNo demuestra que dar profilaxis al grupo de alto riesgo sea beneficioso.",
+    "implicacion": "Usa datos de un hemograma corriente y puede servir para identificar a pacientes que vigilar más de cerca. Todavía no basta para indicar antiagregación o anticoagulación.\nLa leucocitosis es el componente que más pesa: con ella, merece la pena comentar el caso con hematología."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43077868/"
+    }
+   ]
   },
   {
    "id": "43088231",
@@ -1217,7 +1582,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La TEV es frecuente durante la quimioterapia neoadyuvante del cáncer de ovario avanzado y puede retrasar la cirugía. No se sabe cuándo conviene empezar la profilaxis.",
+    "poblacion": "192 mujeres con cáncer epitelial de ovario en estadio III-IV, tratadas con quimioterapia neoadyuvante en un centro entre 2012 y enero de 2025, sin TEV al diagnóstico. Recibieron profilaxis precoz 148 (77,1 %).",
+    "intervencion": "Cohorte retrospectiva. Profilaxis precoz: heparina de bajo peso molecular a dosis profiláctica desde el diagnóstico o antes del primer ciclo. Se usó una regresión adaptada a episodios escasos.",
+    "resultados": "7 episodios en total (3,6 %), 6 de ellos TEP, con una mediana de 3,1 semanas desde el diagnóstico.\nCon profilaxis precoz, 1 de 148 (0,7 %); sin ella, 6 de 44 (13,6 %). OR ajustada 0,08 (IC 95 %: 0,01-0,47).",
+    "seguridad": "Ninguna hemorragia mayor ni clínicamente relevante en las 148 tratadas (IC 95 %: 0-2,46 %).",
+    "limitaciones": "Siete episodios son muy pocos para ajustar: un solo caso más cambiaría las cifras.\nNo se aleatorizó. El abstract no explica por qué 44 mujeres no recibieron profilaxis, y ese motivo puede influir en el riesgo.",
+    "implicacion": "Los episodios aparecieron muy pronto, así que, si se decide dar profilaxis, tiene sentido hacerlo desde el diagnóstico y no tras el primer ciclo.\nLa decisión debe seguir apoyándose en la escala de Khorana, el riesgo de sangrado y la función renal, a la espera de un estudio prospectivo."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43088231/"
+    }
+   ]
   },
   {
    "id": "43096048",
@@ -1264,7 +1644,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Cada tipo de tratamiento del cáncer de pulmón parece tener un riesgo trombótico distinto, pero los estudios rara vez los comparan con la misma vara de medir.",
+    "poblacion": "1.132 pacientes con cáncer de pulmón recién diagnosticado en un hospital terciario, entre junio de 2016 y junio de 2025.",
+    "intervencion": "Cohorte retrospectiva con cinco grupos según la primera línea: quimioterapia (255), fármacos dirigidos (215), inmunoterapia (179), quimioterapia con inmunoterapia (384) y quimioterapia con fármacos dirigidos (99).",
+    "resultados": "TEV a 12 meses: quimioterapia con fármacos dirigidos, 12,77 % (IC 95 %: 5,71-19,31); quimioterapia con inmunoterapia, 12,58 % (8,79-16,20); quimioterapia sola, 8,72 % (4,85-12,44); fármacos dirigidos solos, 7,16 % (3,60-10,59); inmunoterapia sola, 2,49 % (0,04-4,89).\nCombinado frente a monoterapia: HR 2,00 (1,30-3,07; p = 0,002).",
+    "seguridad": "",
+    "limitaciones": "El tratamiento no se asigna al azar: depende del estadio, la histología, las mutaciones y el estado general, que también influyen en la trombosis.\nEl abstract no dice si se tuvo en cuenta la muerte como riesgo competitivo ni quién llevaba profilaxis.\nAgrupa como «dirigidos» fármacos con riesgos muy distintos.",
+    "implicacion": "Al empezar un tratamiento combinado, conviene repasar el riesgo de TEV y avisar al paciente de los síntomas.\nLa baja incidencia con inmunoterapia sola no es prueba de que proteja; los pacientes que la reciben en monoterapia son distintos."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43096048/"
+    }
+   ]
   },
   {
    "id": "43107034",
@@ -1306,7 +1701,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "El cáncer colorrectal se diagnostica cada vez más en menores de 50 años, y se sabía poco de su riesgo trombótico.",
+    "poblacion": "469.805 adultos con cáncer colorrectal diagnosticado entre julio de 2015 y julio de 2025 en 105 centros de la red TriNetX, comparados con controles sin cáncer emparejados.",
+    "intervencion": "Cohorte retrospectiva con emparejamiento por puntuación de propensión y análisis por grupos de edad, hasta 5 años tras el diagnóstico.",
+    "resultados": "Entre 18 y 50 años, a los 6 meses del diagnóstico: TVP, RR 6,38 (IC 95 %: 5,28-7,71); TEP, RR 10,32 (8,31-12,81). Fue el exceso relativo más alto de todas las edades.\nEl riesgo fue mayor en colon que en recto y con metástasis, y aumentó con bevacizumab.\nEl infarto de miocardio aumentó solo ligeramente y el ictus isquémico no aumentó.",
+    "seguridad": "",
+    "limitaciones": "Es riesgo relativo: los jóvenes sin cáncer casi nunca tienen trombosis, y por eso la razón se dispara. El abstract no da el riesgo absoluto, que es lo que decide la profilaxis.\nDepende de códigos de la historia electrónica, sin revisión de cada caso.\nLas personas con cáncer se hacen muchas más TC, que descubren TEP incidentales.",
+    "implicacion": "La edad joven no debe tranquilizar ante una disnea o una pierna hinchada en los primeros meses de un cáncer colorrectal.\nNo cambia por sí sola la indicación de profilaxis, que depende del riesgo absoluto, el tratamiento y el sangrado. A la inversa, no significa que haya que buscar cáncer colorrectal en todo joven con TEV."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43107034/"
+    }
+   ]
   },
   {
    "id": "43119082",
@@ -1349,7 +1759,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Tras el parto muchas mujeres necesitan anticoagulación, y la información sobre los ACOD en la lactancia era escasa y dispersa. La revisión se hizo bajo el amparo de un subcomité de la ISTH.",
+    "poblacion": "10 estudios con solo 39 mujeres lactantes. Búsqueda hasta abril de 2026.",
+    "intervencion": "Revisión sistemática de farmacocinética: cuánto fármaco pasa a la leche y qué dosis recibiría el lactante. Como referencia, se considera preocupante una dosis relativa del lactante superior al 10 %.",
+    "resultados": "Rivaroxabán (10-30 mg al día): dosis relativa del 0,82-3,39 %. Fue indetectable en los 2 lactantes analizados.\nDabigatrán: dosis relativa del 0,0035 % y, además, se absorbe mal por vía oral.\nEdoxabán: dosis relativa del 3,85 %.\nApixabán: dosis relativa del 12,8-18 %, por encima del umbral.",
+    "seguridad": "No hay un seguimiento clínico suficiente de los lactantes: los datos son sobre todo de concentraciones.",
+    "limitaciones": "Con 39 mujeres, las cifras son orientativas y cada fármaco se apoya en muy pocos casos.\nEl umbral del 10 % es una convención, no un límite de toxicidad demostrado.\nLa conclusión sobre rivaroxabán se refiere a dosis profilácticas, no a las de tratamiento.",
+    "implicacion": "La heparina de bajo peso molecular y la warfarina siguen siendo las opciones con más experiencia en la lactancia.\nSi se necesita un ACOD, los datos favorecen a rivaroxabán sobre apixabán. Conviene decidirlo con la madre y el pediatra, sobre todo si el bebé es prematuro, y contrastar la ficha técnica."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43119082/"
+    }
+   ]
   },
   {
    "id": "43135756",
@@ -1394,7 +1819,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "En el TEP asociado a cáncer se recomienda tratar al menos 3-6 meses. Qué hacer después es una duda diaria con pocos datos.",
+    "poblacion": "858 pacientes con TEP asociado a cáncer diagnosticados entre 2013 y 2021 en un centro terciario, con una mediana de seguimiento de 33,4 meses.",
+    "intervencion": "Cohorte retrospectiva. Entre quienes completaron 6 meses, se comparó seguir o no con la anticoagulación, tratada como exposición que cambia en el tiempo.",
+    "resultados": "Recurrencia de TEV del 10,3 % al año. Tras suspender el tratamiento, 12,4 % al año, sobre todo en los 6 primeros meses.\nCon cáncer activo, continuar se asoció a menos recurrencia (HR ajustada 0,283; p <0,001) y a mejor resultado neto (HR 0,496; p = 0,004).\nPredijeron la recurrencia un TEP sintomático, el cáncer de pulmón, el estadio IV y haber empezado con heparina de bajo peso molecular.",
+    "seguridad": "Más hemorragia mayor al continuar: HR ajustada 6,061 (p = 0,008).",
+    "limitaciones": "No aleatorizado: se suele retirar a quien sangra o está peor, y eso favorece al grupo que continúa.\nEl abstract no da intervalos de confianza, y una HR de 6,061 probablemente se apoya en pocos episodios.\nEl resultado neto cuenta igual una recurrencia que una hemorragia mayor, aunque su gravedad sea distinta.",
+    "implicacion": "Con cáncer activo, apoya mantener la anticoagulación más allá de los 6 meses si el sangrado es asumible, y revisarlo de forma periódica.\nSi se suspende, los 6 meses siguientes son los de más riesgo: conviene dejar programada una revisión y explicar los síntomas."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43135756/"
+    }
+   ]
   },
   {
    "id": "43169022",
@@ -1453,6 +1893,21 @@
      "relacion": "confirma",
      "motivo": "El metaanálisis de 2012 ya encontraba más TEV con los inyectables (RR 2,67) y no con la píldora ni el DIU."
     }
+   ],
+   "detalle": {
+    "contexto": "Los anticonceptivos combinados aumentan el riesgo de TEV. Los de solo gestágeno son la alternativa habitual, pero incluyen productos y vías muy distintos que a menudo se meten en el mismo saco.",
+    "poblacion": "Estudios que compararon a usuarias de anticoncepción solo con gestágeno con no usuarias. Desenlace: primera TEV. Búsqueda en MEDLINE y EMBASE hasta el 15 de marzo de 2026. El abstract no da el número total de mujeres.",
+    "intervencion": "Revisión sistemática y metaanálisis de efectos aleatorios, con un cálculo separado para cada vía.",
+    "resultados": "Inyectable: riesgo agrupado de 3,14 (IC 95 %: 2,18-4,53; 5 estudios).\nImplante: 1,27 (1,08-1,49; 4 estudios).\nPíldora: 0,92 (0,70-1,27; 8 estudios).\nDIU hormonal: 0,77 (0,70-0,85; 5 estudios).",
+    "seguridad": "",
+    "limitaciones": "Son estudios observacionales: el motivo para elegir cada método influye. A una mujer con más riesgo se le suele indicar precisamente un gestágeno.\nEl 0,77 del DIU no demuestra protección; puede deberse a diferencias entre usuarias y no usuarias.\nEl abstract no informa de la heterogeneidad ni del riesgo absoluto, que en mujeres jóvenes es bajo.",
+    "implicacion": "Con factores de riesgo de TEV, el DIU hormonal y la píldora de solo gestágeno son las opciones hormonales con datos más tranquilizadores. Los autores desaconsejan el inyectable en estas mujeres.\nEl implante queda en una zona intermedia que conviene comentar.\nLos datos son de primera trombosis: no se pueden trasladar sin más a quien ya ha tenido una. En una mujer anticoagulada, el DIU hormonal tiene además la ventaja de reducir el sangrado menstrual."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43169022/"
+    }
    ]
   },
   {
@@ -1504,6 +1959,21 @@
      "relacion": "confirma",
      "motivo": "En otra cohorte sueca, el genotipo ZZ también se asoció a más TEV."
     }
+   ],
+   "detalle": {
+    "contexto": "El déficit de alfa-1-antitripsina se conoce por el enfisema y la enfermedad hepática. Tres estudios previos lo habían asociado a TEV, pero ninguno había comparado a hermanos, lo que ayuda a descontar la herencia y el ambiente compartidos.",
+    "poblacion": "4.862 personas de familias suecas con algún diagnóstico de déficit, identificadas en registros nacionales; 471 habían tenido TEV.",
+    "intervencion": "Estudio nacional de hermanos con tres grupos según el genotipo estimado: sin el alelo Z (PiMM), un grupo mixto (PiMZ-PiZZ) y otro con alta probabilidad de ser PiZZ, el déficit grave.",
+    "resultados": "Frente a los hermanos PiMM: HR 2,03 (IC 95 %: 1,57-2,61) en el grupo mixto y 3,43 (2,62-4,48) en el de probable PiZZ.",
+    "seguridad": "",
+    "limitaciones": "El genotipo se dedujo de los diagnósticos, no de un análisis genético en cada persona.\nA quien tiene diagnosticado el déficit se le vigila más, y eso puede descubrir más trombosis.\nEl abstract no separa el efecto del propio déficit del de sus complicaciones, como la enfermedad pulmonar o hepática.",
+    "implicacion": "No justifica añadir la alfa-1-antitripsina al estudio de trombofilia habitual, ni anticoagular a una persona con déficit que no ha tenido trombosis.\nSí sugiere pensar en el déficit cuando la TEV coincide con un enfisema precoz o una hepatopatía sin explicar, y contar con este riesgo en situaciones de inmovilización o cirugía."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43169359/"
+    }
    ]
   },
   {
@@ -1547,7 +2017,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "El tratamiento ambulatorio del TEP de bajo riesgo está bien estudiado, pero los estudios excluyeron a las embarazadas. Aun así, en la práctica a algunas se las da de alta pronto.",
+    "poblacion": "77 embarazadas adultas con TEP agudo de 21 hospitales comunitarios de California, entre 2011 y 2024. Mediana de edad de 31,5 años; el 32,5 % estaba en el tercer trimestre.",
+    "intervencion": "Cohorte retrospectiva. Comparó a las que se fueron a casa en las primeras 24 horas con las que permanecieron más tiempo, con seguimiento de hasta 90 días.",
+    "resultados": "Alta precoz en 24 (31,2 %).\nEstas tenían más TEP distal, segmentario o subsegmentario (87,5 % frente a 59,6 %), y todas empezaron con heparina de bajo peso molecular.\nEl TEP distal fue el único factor independiente asociado al alta precoz (RR ajustado 3,94; IC 95 %: 1,43-14,10).",
+    "seguridad": "Ningún episodio grave a 7 días ni complicación mayor a 90 días entre las 24. Dos reingresaron en la primera semana por motivos menos graves relacionados con el TEP.",
+    "limitaciones": "Cero episodios en 24 mujeres es compatible con un riesgo nada despreciable.\nLas eligió su médico, sin un criterio común: no se puede saber qué regla aplicar.\nSistema sanitario con seguimiento fácil, que puede no existir en otros lugares.",
+    "implicacion": "El alta precoz puede plantearse en casos muy seleccionados: TEP distal, estabilidad, sin hipoxemia, tolerancia a la heparina de bajo peso molecular y revisión asegurada en pocos días con obstetricia y trombosis.\nLas escalas habituales de gravedad no están validadas en el embarazo, así que pesa más el juicio clínico.\nEl estudio deja otro mensaje: de las 20 mujeres que recibieron heparina no fraccionada intravenosa, solo 3 tenían una indicación acorde con las guías."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43185228/"
+    }
+   ]
   },
   {
    "id": "43197441",
@@ -1589,7 +2074,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Con el andexanet retirado del mercado de EE. UU., el concentrado de complejo protrombínico (CCP) de cuatro factores es la opción recomendada para revertir los inhibidores del factor Xa. Hay dos formulaciones con distinto contenido en factores y heparina que nadie había comparado directamente.",
+    "poblacion": "398 pacientes de tres hospitales universitarios de EE. UU., entre enero de 2024 y agosto de 2025, con hemorragia mayor por un inhibidor del factor Xa o antes de un procedimiento urgente. Mediana de edad de 77 años.",
+    "intervencion": "Cohorte retrospectiva: 194 recibieron 4F-PCC y 204, 4F-PCC-lans. Se valoró la hemostasia en las primeras 24 horas y las trombosis hasta el séptimo día o el alta.",
+    "resultados": "Hemostasia buena o excelente en el 69 % con ambos: 120 de 175 y 140 de 202 pacientes evaluables. OR 0,97 (IC 95 %: 0,62-1,50); ajustada, 0,79 (0,30-2,07).",
+    "seguridad": "Episodios tromboembólicos: 9 (5 %) con 4F-PCC y 4 (2 %) con 4F-PCC-lans; OR 2,43 (0,74-8,03).",
+    "limitaciones": "Cada hospital usaba casi siempre el mismo producto: no es fácil separar el efecto del fármaco del efecto del centro.\nLos intervalos son amplios: no demuestra que sean equivalentes, y la diferencia en trombosis queda abierta.\nSeguimiento de solo 7 días, sin grupo no tratado.",
+    "implicacion": "No hay motivo, con estos datos, para preferir una formulación: puede usarse la que tenga el hospital, con un protocolo claro.\nEn casi un tercio no se logró una buena hemostasia. El CCP acompaña a las medidas que de verdad controlan la hemorragia (soporte, endoscopia, cirugía, embolización), no las reemplaza."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43197441/"
+    }
+   ]
   },
   {
    "id": "43199910",
@@ -1619,7 +2119,26 @@
    "nota": "Recomendaciones extraídas del texto completo en PMC (PMC13878855).",
    "doi": "10.1186/s12882-026-05394-y",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Las personas con enfermedad renal avanzada tienen más trombosis y también más hemorragias, y los ensayos de heparinas de bajo peso molecular (HBPM) y ACOD excluyeron a quienes tenían un aclaramiento <30 mL/min. Esta guía de la UK Kidney Association intenta cubrir ese hueco.",
+    "poblacion": "Adultos con enfermedad renal crónica en estadio 4 (filtrado de 15-29), estadio 5 (<15) y diálisis, y trasplantados con filtrado de 15-29. No aborda el embarazo, el síndrome nefrótico, la insuficiencia renal aguda ni la trombocitopenia inducida por heparina.",
+    "intervencion": "Revisión sistemática con búsqueda hasta marzo de 2024 y consenso Delphi de expertos. Grado 1 es recomendación fuerte y grado 2, débil; la letra, de A a D, indica la calidad de la evidencia.",
+    "resultados": "Para dosificar ACOD, HBPM y fondaparinux, usar el aclaramiento de Cockcroft-Gault (1A).\nTEV aguda en estadio 4: apixabán 10 mg cada 12 horas una semana y después 5 mg cada 12 horas (2B); edoxabán 30 mg al día tras al menos 5 días de HBPM (2B); HBPM (2C); o heparina seguida de antivitamina K (2B).\nTEV aguda en estadio 5 o diálisis: HBPM o heparina no fraccionada (2D), o heparina seguida de antivitamina K (2B). Los ACOD no figuran entre las opciones para la fase aguda.\nDosis inicial reducida de HBPM: enoxaparina 1 mg/kg al día, dalteparina 133 U/kg al día, tinzaparina 125 U/kg al día (2C-2D).\nProfilaxis en el paciente médico agudo: enoxaparina 20 mg, dalteparina 2.500 U o tinzaparina 2.500-3.500 U al día, o heparina no fraccionada 5.000 U dos o tres veces al día (2D).",
+    "seguridad": "Con HBPM terapéutica propone medir el anti-Xa valle en las cinco primeras dosis y mantenerlo por debajo de 0,3 UI/mL (2D). No aconseja medirlo en profilaxis, ni controlar niveles de ACOD salvo por un motivo concreto, como una interacción.",
+    "limitaciones": "Casi todo son sugerencias débiles y buena parte se apoya en opinión de expertos.\nLa búsqueda bibliográfica se cerró en marzo de 2024.\nEs una guía británica: algunas pautas pueden no coincidir con la ficha técnica española.",
+    "implicacion": "Es útil como tabla de consulta rápida cuando el aclaramiento baja de 30. Tres ideas aprovechables: calcular siempre Cockcroft-Gault y no el filtrado del laboratorio, reducir la dosis inicial de HBPM y decidir con el paciente, explicando la incertidumbre.\nEn estadio 5 y diálisis conviene pactar la pauta con nefrología y dejar por escrito el motivo."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43199910/"
+    },
+    {
+     "titulo": "Texto completo en PubMed Central",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13878855/"
+    }
+   ]
   },
   {
    "id": "43202175",
@@ -1671,6 +2190,21 @@
      "relacion": "matiza",
      "motivo": "En la validación original, los riesgos predichos y observados concordaban; en mayores de 65 años la puntuación infraestima ambos riesgos y discrimina poco."
     }
+   ],
+   "detalle": {
+    "contexto": "A los 3 meses de una TEV hay que decidir si se sigue anticoagulando. VTE-PREDICT estima a la vez el riesgo de sangrar y el de recurrir, pero faltaba comprobar si acierta en personas mayores, donde la duda es más frecuente.",
+    "poblacion": "735 pacientes de 65 años o más (mediana de 75) con TEV aguda que habían completado 3 meses de anticoagulación, de una cohorte prospectiva multicéntrica.",
+    "intervencion": "Validación externa: se calculó el riesgo de cada paciente y se comparó con lo ocurrido hasta los 24 meses.",
+    "resultados": "134 sangrados clínicamente relevantes (18,2 %) y 71 recurrencias (9,7 %).\nDiscriminación para el sangrado: AUROC 0,62 (IC 95 %: 0,57-0,67).\nPara la recurrencia: AUROC 0,54 (0,47-0,61), poco mejor que lanzar una moneda.\nLa escala subestimó los dos riesgos.",
+    "seguridad": "",
+    "limitaciones": "Una cohorte concreta de mayores: no dice nada de cómo funciona en pacientes jóvenes.\nEl abstract no aclara cuántos siguieron anticoagulados durante el seguimiento, que modifica ambos desenlaces.",
+    "implicacion": "En mayores de 65 años no conviene apoyar la decisión en VTE-PREDICT. Subestimar el sangrado es un error peligroso, porque empuja a prolongar.\nSigue siendo preferible razonar paso a paso: si la TEV fue provocada, si hay un factor persistente, caídas, anemia, función renal y fármacos asociados, qué dosis usar y qué prefiere el paciente. Y revisarlo al menos una vez al año."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43202175/"
+    }
    ]
   },
   {
@@ -1700,7 +2234,22 @@
    "nota": "",
    "doi": "10.1093/ehjcvp/pvag112",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Los ACOD se aprobaron a dosis fija y sin controles. Sin embargo, los niveles varían mucho entre personas, y hay situaciones en las que saber cuánto fármaco queda puede cambiar lo que se hace.",
+    "poblacion": "Documento dirigido a pacientes con fibrilación auricular o TEV en tratamiento con ACOD o antivitamina K.",
+    "intervencion": "Consenso de dos grupos de trabajo de la ESC (Farmacoterapia Cardiovascular y Trombosis). Preguntas en formato PICO, evidencia graduada según Oxford y acuerdos por método Delphi.",
+    "resultados": "La variabilidad entre pacientes no tiene, en promedio, consecuencias clínicas: no se plantea medir de rutina.\nLa medición puede ser relevante en escenarios seleccionados de alto riesgo: hemorragia mayor, trombosis a pesar del tratamiento, procedimientos urgentes, trombólisis y personas vulnerables, como mayores o con varias enfermedades.\nEl documento repasa también qué pruebas hay y sus limitaciones.",
+    "seguridad": "",
+    "limitaciones": "Es un consenso de expertos, no una guía con recomendaciones graduadas.\nEl abstract no recoge umbrales concretos ni los porcentajes de acuerdo; hay que ir al texto completo.\nNo hay ensayos que demuestren que ajustar la dosis según los niveles mejore los resultados.",
+    "implicacion": "Conviene saber qué ofrece el laboratorio propio antes de necesitarlo: si dispone de anti-Xa calibrado para cada fármaco, en qué horario y cuánto tarda.\nAl pedirlo hay que anotar la hora de la última toma; sin ese dato el resultado apenas se puede interpretar. Un nivel «alto» o «bajo» aislado no es motivo para cambiar la dosis."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43213304/"
+    }
+   ]
   },
   {
    "id": "43223456",
@@ -1728,7 +2277,22 @@
    "nota": "",
    "doi": "10.1016/j.jtha.2026.11.029",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La tromboprofilaxis reduce la TEV en casi todos los escenarios, y aun así se aplica de forma muy desigual. La revisión busca por qué.",
+    "poblacion": "Adultos hospitalizados y ambulatorios con riesgo de TEV, en distintos contextos clínicos.",
+    "intervencion": "Revisión narrativa de ensayos, revisiones sistemáticas, estudios observacionales y guías recientes.",
+    "resultados": "Los autores señalan varias cuestiones sin resolver:\nNo hay acuerdo sobre a partir de qué riesgo de TEV compensa la profilaxis, ni sobre cuánto debe contar una trombosis hallada solo por cribado.\nLos modelos de riesgo rinden poco y su efecto clínico es limitado.\nEl riesgo basal ha cambiado con la práctica actual, lo que puede alterar el balance.\nEn pacientes frágiles o paliativos, otras causas de muerte y el tiempo necesario para obtener beneficio restan valor a la profilaxis.\nTampoco están claros el fármaco, la dosis ni la duración en algunos contextos.",
+    "seguridad": "",
+    "limitaciones": "Es una revisión narrativa: la selección de estudios depende de los autores y no aporta cifras nuevas.\nLos inhibidores del factor XI se mencionan como línea de investigación, no como opción disponible.",
+    "implicacion": "Sirve para revisar el protocolo del servicio: qué escala se usa, quién la rellena y si se reevalúa al cambiar la situación o al alta.\nRecuerda dos extremos frecuentes: la profilaxis automática en quien camina y tiene poco riesgo, y la que se olvida en quien la necesita."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43223456/"
+    }
+   ]
   },
   {
    "id": "43228259",
@@ -1757,7 +2321,22 @@
    "nota": "",
    "doi": "10.1016/j.chest.2026.11.048",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La hemorragia grave y la cirugía urgente en pacientes anticoagulados exigen decidir en minutos, con una evidencia que los propios autores consideran limitada.",
+    "poblacion": "Pacientes con antivitamina K o con ACOD que sufren una hemorragia grave o necesitan cirugía urgente.",
+    "intervencion": "Guía del American College of Chest Physicians con metodología GRADE. Respondió 8 preguntas PICO y formuló 7 recomendaciones, todas condicionales.",
+    "resultados": "Antivitamina K y hemorragia mayor: se sugiere revertir con concentrado de complejo protrombínico (CCP) antes que con plasma.\nAntivitamina K y cirugía urgente: se sugiere revertir, con plasma o CCP, antes que no hacerlo.\nACOD y hemorragia mayor: se sugiere revertir cuando eso pueda limitar o detener el sangrado.\nTras una hemorragia mayor, con cualquiera de los dos: se sugiere reanudar la anticoagulación antes que no reanudarla.",
+    "seguridad": "",
+    "limitaciones": "Ninguna recomendación es fuerte: refleja la falta de datos, no la falta de importancia.\nEl abstract no especifica el agente para revertir los ACOD ni el momento de reanudar, que son las dos dudas más frecuentes.\n«Condicional» significa que la decisión correcta puede variar de un paciente a otro.",
+    "implicacion": "Da respaldo a dos prácticas: CCP antes que plasma en la hemorragia por antivitamina K, y no dejar la anticoagulación suspendida indefinidamente por inercia.\nAl alta tras una hemorragia mayor debería constar quién decide la reanudación, cuándo y con qué fármaco. Revertir un ACOD no es automático: si el sangrado ya está controlado o el fármaco se ha eliminado, puede aportar solo riesgo trombótico."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43228259/"
+    }
+   ]
   },
   {
    "id": "43233816",
@@ -1809,6 +2388,21 @@
      "relacion": "matiza",
      "motivo": "El estudio de 2015, con 239 pacientes, no halló diferencias de trombosis entre fondaparinux y argatrobán o danaparoide; la cohorte nueva, mayor, observa menos trombosis con fondaparinux."
     }
+   ],
+   "detalle": {
+    "contexto": "En la trombocitopenia inducida por heparina (TIH) hay que suspender la heparina y dar otro anticoagulante. Hay pocas comparaciones directas entre argatrobán, bivalirudina, fondaparinux y ACOD.",
+    "poblacion": "Pacientes hospitalizados con TIH apoyada por pruebas de laboratorio, de la red TriNetX (171-173 organizaciones sanitarias). Entre 326 y 1.428 por grupo tras el emparejamiento.",
+    "intervencion": "Cohorte retrospectiva con seis comparaciones por parejas, emparejadas por puntuación de propensión, según se iniciara el fármaco en 1, 4 o 30 días. Desenlaces a 100 días.",
+    "resultados": "Trombosis: fondaparinux se asoció a menos que argatrobán (RR 1,14-1,31 para argatrobán) y que bivalirudina (RR 1,17-1,24).\nMortalidad: mayor con argatrobán que con ACOD en todas las ventanas (RR 1,25-1,45).\nArgatrobán y bivalirudina no se diferenciaron en ningún desenlace.",
+    "seguridad": "Las diferencias en hemorragia fueron menores y variaron según la ventana; el perfil de los ACOD fue más favorable que el de los inhibidores directos de la trombina parenterales.",
+    "limitaciones": "Confusión por indicación casi segura: argatrobán y bivalirudina se usan en pacientes críticos, con fallo renal o pendientes de cirugía, que mueren más por otros motivos.\nUna prueba de anticuerpos positiva no siempre es una TIH real; el grupo puede incluir falsos positivos.\nLos datos proceden de códigos, sin revisar cada caso.",
+    "implicacion": "Es coherente con usar fondaparinux o un ACOD en el paciente estable, con buena función renal y sin cirugía prevista. No sirve para descartar los fármacos intravenosos en el paciente crítico, donde su vida media corta es una ventaja.\nAntes que la elección, importa no retrasar la suspensión de toda la heparina, incluidos los lavados de catéter."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43233816/"
+    }
    ]
   },
   {
@@ -1853,7 +2447,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Tras la cirugía cardiaca, las plaquetas bajan en casi todos los pacientes, y la trombocitopenia inducida por heparina (TIH) pasa desapercibida con facilidad. Interesa saber qué patrón se sale de lo normal.",
+    "poblacion": "25.040 pacientes operados del corazón en un centro de Canadá; 92 (0,4 %) con TIH confirmada por anticuerpos anti-PF4/heparina y prueba de liberación de serotonina.",
+    "intervencion": "Cohorte retrospectiva que comparó día a día plaquetas, monocitos y neutrófilos en pacientes con y sin TIH.",
+    "resultados": "Sin TIH: mínimo de 124 × 10⁹/L el segundo día (caída del 40 %), con recuperación posterior.\nCon TIH: mínimo de 66 × 10⁹/L el noveno día (caída del 70 %).\nNo haber recuperado las plaquetas al sexto día se asoció a TIH posterior. Los pacientes con TIH tuvieron además un menor aumento de monocitos.\nPresentaron trombosis 47 pacientes con TIH (54,0 %), con una mediana de aparición en el día 11.",
+    "seguridad": "",
+    "limitaciones": "Un solo centro y solo 92 casos.\nEl abstract no da la sensibilidad ni el valor predictivo del criterio del sexto día. Como la TIH es muy infrecuente, la mayoría de quienes no se recuperan al sexto día tendrá otra causa.\nSolo se confirmaron los casos que alguien sospechó.",
+    "implicacion": "Mirar la curva de plaquetas es más útil que mirar una cifra: una cuenta que no remonta al sexto día, o que vuelve a caer, debe hacer pensar en TIH, calcular la probabilidad clínica y, si procede, pedir anticuerpos y cambiar de anticoagulante sin esperar.\nNo justifica pedir anticuerpos a todos los operados."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243097/"
+    }
+   ]
   },
   {
    "id": "43244429",
@@ -1895,7 +2504,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La ecografía a pie de cama permite responder en minutos a la sospecha de TVP. Casi toda la evidencia viene de urgencias; este estudio la prueba en una planta de Medicina Interna.",
+    "poblacion": "53 pacientes ingresados en Medicina Interna (67 piernas) de un hospital público urbano.",
+    "intervencion": "Estudio transversal de precisión diagnóstica: un internista entrenado exploró las piernas y el resultado se comparó con la ecografía de radiología.",
+    "resultados": "Por paciente: sensibilidad del 100 %, especificidad del 90,9 %, valor predictivo positivo del 93,9 % y negativo del 100 %.\nConcordancia con radiología: kappa de 0,92. Cociente de probabilidad positivo de 11,00.",
+    "seguridad": "",
+    "limitaciones": "Muestra muy pequeña y sin intervalos de confianza en el abstract: un 100 % con tan pocos casos puede ocultar fallos.\nLa TVP era muy frecuente entre los explorados; con menos prevalencia, habría más falsos positivos.\nUn solo centro y un explorador entrenado: no representa a alguien que empieza.",
+    "implicacion": "Apoya formar a internistas en ecografía venosa y usarla para decidir con rapidez, sobre todo de noche o en fin de semana.\nUn resultado positivo claro permite empezar a anticoagular mientras llega la confirmación. Uno negativo no cierra el caso si la sospecha es alta: dímero D, ecografía reglada o repetirla en unos días. Conviene acordar con radiología la formación, el registro de imágenes y el control de calidad."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43244429/"
+    }
+   ]
   },
   {
    "id": "43245997",
@@ -1954,6 +2578,21 @@
      "relacion": "relacionado",
      "motivo": "Otra cohorte prospectiva de trombectomía mecánica, centrada en pacientes con cáncer."
     }
+   ],
+   "detalle": {
+    "contexto": "Los pacientes con TEP que no pueden recibir fibrinolíticos suelen quedar fuera de los ensayos, aunque son un problema habitual: recién operados, con cáncer o con anemia.",
+    "poblacion": "142 pacientes con TEP de riesgo intermedio y contraindicación relevante para fibrinolíticos, del ensayo PEERLESS. Edad media de 64,3 años; el 90,1 % tenía troponina elevada, el 33,8 % cirugía reciente y el 27,5 % cáncer activo.",
+    "intervencion": "Cohorte prospectiva paralela, no aleatorizada. A todos se les hizo trombectomía mecánica de gran calibre, con seguimiento de 30 días.",
+    "resultados": "A las 24 horas mejoraron la frecuencia cardiaca (de 108,9 a 87,3 latidos por minuto) y el cociente VD/VI (de 1,32 a 0,94).\nDeterioro clínico en el 3,5 %. El 54,2 % no necesitó cuidados intensivos.\nMortalidad a 30 días: 3,9 % de los casos adjudicados y 4,4 % tras completar el seguimiento a posteriori.",
+    "seguridad": "Hemorragia mayor en el 7,0 %, similar al 6,9 % de los pacientes aleatorizados en PEERLESS, pese a tener más riesgo basal. Ninguna hemorragia intracraneal ni muerte antes del alta.",
+    "limitaciones": "Sin grupo control: los pacientes con TEP anticoagulados también mejoran en 24 horas, y no se sabe cuánto aportó la trombectomía.\nLa mejoría del cociente VD/VI es un dato intermedio, no un resultado para el paciente.\nCentros con experiencia y pacientes seleccionados.",
+    "implicacion": "Muestra que la técnica es factible cuando la fibrinólisis está contraindicada, no que sea mejor que anticoagular y vigilar.\nTiene sentido como opción de rescate, o si hay signos de deterioro, decidida por un equipo multidisciplinar. Conviene saber de antemano a qué centro se derivaría al paciente."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43245997/"
+    }
    ]
   },
   {
@@ -2004,6 +2643,25 @@
      "cita": "Leighl NB, et al. J Clin Oncol. 2024.",
      "relacion": "relacionado",
      "motivo": "PALOMA-3, analizado en la revisión: TEV en el 9 % con amivantamab subcutáneo y en el 14 % con el intravenoso."
+    }
+   ],
+   "detalle": {
+    "contexto": "Amivantamab más lazertinib se ha incorporado a la primera línea del cáncer de pulmón no microcítico con mutación de EGFR. Su riesgo de TEV es más alto de lo habitual y obliga a decidir la profilaxis desde el inicio.",
+    "poblacion": "Pacientes de los ensayos CHRYSALIS, PAPILLON, MARIPOSA, PALOMA-3 y OrigAMI-1.",
+    "intervencion": "Revisión narrativa de datos agregados ya publicados, centrada en cómo y cuándo aparecen las trombosis.",
+    "resultados": "MARIPOSA: TEV en el 37,0 % con la combinación frente al 9,0 % con osimertinib. El 62,0 % de los episodios ocurrió en los 4 primeros meses.\nPALOMA-3, con profilaxis recomendada: TEV en el 9,5 % de quienes la recibieron (32 de 335) y en el 20,9 % de quienes no (17 de 81).\nPor vía de administración: 9,2 % con amivantamab subcutáneo y 14,2 % con el intravenoso.",
+    "seguridad": "Con profilaxis hubo más hemorragias de cualquier grado (27,4 % frente a 12,3 %), pero no más de grado 3-4 (1,1 % frente a 1,2 %).",
+    "limitaciones": "En PALOMA-3 la profilaxis no se asignó al azar y la TEV no era el desenlace principal: ambas comparaciones son exploratorias.\nLos dos ensayos no son comparables entre sí: PALOMA-3 tuvo un seguimiento de 7 meses y MARIPOSA, de 22.\nNo hubo revisión central de las trombosis, ni se separaron las sintomáticas de las incidentales.\nSe ignora qué pasa al retirar la profilaxis a los 4 meses.",
+    "implicacion": "Con esta combinación, lo razonable es dar profilaxis desde el primer día y al menos 4 meses, salvo contraindicación. El mejor fármaco y la dosis no están definidos.\nConviene pactarlo con oncología antes del primer ciclo, revisar plaquetas, función renal e interacciones, y reevaluar a los 4 meses en lugar de suspender por calendario."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43249151/"
+    },
+    {
+     "titulo": "Texto completo en PubMed Central",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13915043/"
     }
    ]
   },
@@ -2066,6 +2724,21 @@
      "relacion": "relacionado",
      "motivo": "Misma pregunta en cirugía torácica: allí la profilaxis tras el alta sí se asoció a menos TEV después de esofagectomía."
     }
+   ],
+   "detalle": {
+    "contexto": "La profilaxis tras el alta se recomienda a menudo en cirugía abdominal oncológica, pero en cirugía pancreática cada hospital actúa de una manera. Comparar dos centros con costumbres distintas es una forma de estudiar su efecto.",
+    "poblacion": "3.321 adultos operados de páncreas entre 2010 y 2025 en dos centros; 599 (18,0 %) recibieron profilaxis al alta.",
+    "intervencion": "Cohorte retrospectiva. Buscó TEV confirmada con imagen después del alta y hasta 28 días tras la cirugía.",
+    "resultados": "TEV en 29 pacientes (0,87 %): 4 de 599 (0,67 %) con profilaxis y 25 de 2.722 (0,92 %) sin ella. OR ajustada 0,75 (IC 95 %: 0,24-1,90).\nCon Caprini modificado ≥5: 0,54 % frente a 1,05 % (p = 0,33).",
+    "seguridad": "Hemorragia clínicamente relevante: 0,67 % con profilaxis y 0,96 % sin ella (p = 0,64).",
+    "limitaciones": "Con 29 episodios, el estudio no puede descartar un beneficio importante: el intervalo llega a 0,24.\nLa profilaxis se dio probablemente a quienes tenían más riesgo, lo que oculta su efecto.\nNo cuenta las trombosis del ingreso ni las posteriores a los 28 días, y pudieron perderse las diagnosticadas en otros hospitales.",
+    "implicacion": "No es motivo para retirar la profilaxis prolongada tras una cirugía pancreática por cáncer, que sigue apoyada por ensayos en cirugía abdominal oncológica.\nSí ayuda a informar al paciente: el riesgo absoluto tras el alta fue bajo. Y respalda individualizar en la cirugía benigna o cuando el riesgo de sangrado es alto."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43252986/"
+    }
    ]
   },
   {
@@ -2094,7 +2767,9 @@
    "nota": "",
    "doi": "10.1001/jama.2026.26934",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "43254048",
@@ -2123,7 +2798,22 @@
    "nota": "",
    "doi": "10.1055/a-3029-9504",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Tras una hemorragia mayor se suspende el anticoagulante, y empieza un periodo de riesgo trombótico que a menudo no recibe la misma atención que el sangrado.",
+    "poblacion": "Pacientes con fibrilación auricular o TEV que sangran durante el tratamiento anticoagulante oral.",
+    "intervencion": "Revisión narrativa sobre la frecuencia, los mecanismos y el manejo de la trombosis después de la hemorragia.",
+    "resultados": "El riesgo trombótico tiene varias causas: la interrupción del fármaco, la propia lesión y la activación de la coagulación, el efecto de los agentes de reversión y las enfermedades de base.\nLos estudios observacionales apoyan, en general, reanudar la anticoagulación si la indicación persiste.\nEl momento óptimo no está definido y cambia según el lugar: la hemorragia digestiva y la intracraneal plantean problemas distintos.",
+    "seguridad": "",
+    "limitaciones": "Evidencia observacional: se reanuda más en quien está mejor, y eso favorece al grupo que reanuda.\nEl abstract no da plazos concretos ni cifras de riesgo.\nRevisión narrativa, sin una búsqueda sistemática descrita en el abstract.",
+    "implicacion": "Tras controlar una hemorragia, tres preguntas ordenan la decisión: si la indicación sigue vigente, si la causa del sangrado se ha corregido y qué consecuencias tendría cada complicación.\nConviene fijar una fecha de reevaluación en el informe. Entre tanto, se pueden valorar medidas no farmacológicas, como la compresión neumática, y en TEV muy reciente con contraindicación absoluta, un filtro de cava temporal.\nEncaja con la guía CHEST de esta misma revisión, que sugiere reanudar."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43254048/"
+    }
+   ]
   },
   {
    "id": "42837664",
@@ -2167,7 +2857,26 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La policitemia vera (PV) y la trombocitemia esencial (TE) elevan el riesgo de trombosis, y la diabetes lo aumenta todavía más. La metformina reduce la inflamación y, en modelos preclínicos, la señal JAK-STAT, de ahí la hipótesis de que proteja también frente a la trombosis.",
+    "poblacion": "1.153 pacientes de 66 años o más con diabetes y diagnóstico de PV o TE entre 2008 y 2019, del registro SEER-Medicare de EE. UU. El texto completo cuenta 528 con PV y 625 con TE; el resumen indica 629 con TE, cifra que no cuadra con el total.\nLa diabetes era grave, según un índice de complicaciones, en el 26,6 %.",
+    "intervencion": "Comparó a 431 pacientes que tomaron metformina al menos 180 días tras el diagnóstico con 722 que no la tomaron. Modelos con la muerte como riesgo competitivo, ajustados por edad, comorbilidad, fragilidad, estatinas, anticoagulantes y tratamiento citorreductor.",
+    "resultados": "Hubo trombosis en el 34,8 % con metformina y en el 46,4 % sin ella. Ajustado: HR 0,78 (IC 95 %: 0,64-0,95; p = 0,02).\nLa asociación se concentró en la diabetes grave (HR 0,58; 0,38-0,89) y no se vio en la leve (HR 0,87; 0,68-1,11).\nFue significativa en la TE (HR 0,72; 0,54-0,96) y no en el conjunto de la PV.\nEl 83,1 % de los pacientes con trombosis tuvo un episodio arterial. Para la trombosis venosa no hubo asociación significativa.",
+    "seguridad": "",
+    "limitaciones": "Los tratados partían con ventaja: eran más jóvenes, menos frágiles y con diabetes menos grave, y usaban más estatinas e hidroxiurea. El ajuste no elimina del todo ese sesgo.\nDefinir el grupo por haber tomado el fármaco 180 días puede favorecerlo, porque exige haber llegado hasta ahí.\nFaltan datos clave: estado de JAK2, tabaco, hemoglobina glicosilada, peso y aspirina.\nSolo incluye mayores con diabetes: no se aplica a jóvenes ni a personas sin diabetes.",
+    "implicacion": "No es motivo para prescribir metformina como antitrombótico. En un paciente con PV o TE y diabetes, es un argumento más para mantenerla si la tolera y no está contraindicada.\nLo que previene trombosis con respaldo sólido sigue siendo el control del hematocrito, la antiagregación, la citorreducción cuando toca y los factores de riesgo cardiovascular."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42837664/"
+    },
+    {
+     "titulo": "Texto completo en PubMed Central",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13876437/"
+    }
+   ]
   },
   {
    "id": "43231675",
@@ -2219,6 +2928,25 @@
      "relacion": "matiza",
      "motivo": "Valida de forma prospectiva la regla LEFt derivada en 2009, pero solo 22 pacientes pudieron evitar la ecografía."
     }
+   ],
+   "detalle": {
+    "contexto": "En el embarazo, la sospecha de TVP obliga casi siempre a una ecografía, que no está disponible a todas horas. La regla LEFt valora tres datos: síntomas en la pierna izquierda, diferencia de perímetro de pantorrilla ≥2 cm y presentación en el primer trimestre. Hasta ahora faltaba probar de forma prospectiva si, con un dímero D negativo, permite prescindir de la imagen.",
+    "poblacion": "359 embarazadas con sospecha de TVP, atendidas en urgencias y consultas de trombosis de Suiza, Canadá, Países Bajos y Suecia entre octubre de 2012 y septiembre de 2024. La prevalencia de TVP fue del 7,3 %.",
+    "intervencion": "Con puntuación improbable (0 o 1) y dímero D negativo, no se hacía ecografía ni se anticoagulaba. Con puntuación probable (≥2) o dímero D positivo, ecografía de compresión. Seguimiento de 3 meses.",
+    "resultados": "Puntuación improbable en 298 (83 %), pero solo 22 de ellas (7,4 %) tenían dímero D negativo. Ninguna presentó tromboembolia: 0,0 % (IC 95 %: 0,0-14,9).\nPuntuación probable en 61 (17 %): 15 (24,6 %) tenían TVP proximal en la primera ecografía. De las 45 restantes, 2 tuvieron tromboembolia en el seguimiento sin anticoagular (4,4 %; 1,2-14,8).",
+    "seguridad": "",
+    "limitaciones": "La seguridad se apoya en 22 mujeres: con cero episodios, el intervalo todavía admite hasta un 14,9 % de fallos.\nLa utilidad práctica es escasa, porque el dímero D sube en el embarazo y pocas pacientes cumplen los dos criterios.\nReclutar 359 pacientes llevó casi doce años, lo que sugiere una muestra seleccionada.",
+    "implicacion": "La ecografía sigue siendo la prueba de referencia ante la sospecha de TVP en el embarazo. La combinación puede ayudar a decidir de madrugada o sin ecógrafo, sabiendo que la evidencia es limitada.\nEl hallazgo más aplicable es el contrario: con LEFt ≥2, una primera ecografía normal no cierra el caso, y conviene repetirla o vigilar."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43231675/"
+    },
+    {
+     "titulo": "Chan et al., Ann Intern Med 2009 (derivación de la regla LEFt)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19620161/"
+    }
    ]
   },
   {
@@ -2261,7 +2989,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "El síndrome VEXAS, descrito hace pocos años, se debe a mutaciones adquiridas en UBA1 y combina inflamación grave y alteraciones hematológicas. Se sabía que producía muchas trombosis, pero no por qué.",
+    "poblacion": "40 pacientes con VEXAS y mutación confirmada, atendidos en los Institutos Nacionales de Salud de EE. UU., y controles de edad similar.",
+    "intervencion": "Estudio de laboratorio: factor von Willebrand (FvW), factor VIII, marcadores de daño endotelial, generación de trombina y resistencia a la proteína C activada.",
+    "resultados": "Trombosis en 21 de los 40 pacientes (52,5 %).\nFrente a los controles, tenían más actividad de FvW y de factor VIII, con acumulación de multímeros grandes de FvW.\nTambién estaban elevados los marcadores de activación y daño del endotelio, como el propéptido del FvW, la angiopoyetina II, VCAM-1 y trombomodulina solubles.\nHabía más generación de trombina y resistencia a la proteína C activada.",
+    "seguridad": "",
+    "limitaciones": "Muestra pequeña de un centro de referencia, que probablemente atiende los casos más graves.\nEstudio transversal de mecanismos: no demuestra que estas alteraciones predigan quién se trombosará.\nEl abstract no da las cifras de los marcadores ni valora el efecto de los corticoides u otros tratamientos.",
+    "implicacion": "En un hombre mayor con TEV, fiebre, condritis, lesiones cutáneas, macrocitosis y marcadores inflamatorios altos, hay que pensar en VEXAS y pedir el estudio de UBA1.\nNo apoya medir FvW o factor VIII para decidir el tratamiento, ni dar profilaxis a todos. Como más de la mitad se trombosó, es razonable un umbral bajo de sospecha y profilaxis en los ingresos."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42809655/"
+    }
+   ]
   },
   {
    "id": "43223458",
@@ -2290,7 +3033,22 @@
    "nota": "",
    "doi": "10.1016/j.jtha.2026.12.008",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "En troponina, «alta sensibilidad» tiene una definición analítica precisa. En dímero D se usa la misma expresión sin que signifique lo mismo, y eso puede confundir al comparar pruebas.",
+    "poblacion": "",
+    "intervencion": "Revisión conceptual sobre las diferencias analíticas y clínicas entre las dos pruebas.",
+    "resultados": "En dímero D, la expresión suele referirse a la sensibilidad clínica dentro de un algoritmo validado, no a la capacidad de medir concentraciones muy bajas.\nLas pruebas detectan mezclas heterogéneas de productos de degradación de la fibrina, y varían en anticuerpos, calibradores, plataformas y unidades.\nMuchas pruebas automatizadas funcionan muy bien para excluir TEV. El problema que señalan los autores no es un error diagnóstico extendido, sino la falta de una categoría común.",
+    "seguridad": "",
+    "limitaciones": "Es una opinión razonada, sin datos nuevos.\nUno de los autores trabaja para un fabricante de pruebas diagnósticas (Siemens Healthineers), dato que consta en su filiación.",
+    "implicacion": "Antes de aplicar un umbral de 500 ng/mL o el ajustado por edad, conviene confirmar con el laboratorio qué prueba se usa, si está validada para excluir TEV y en qué unidades informa: equivalentes de fibrinógeno (FEU) o unidades de dímero D (DDU). Confundirlas supone aproximadamente duplicar o dividir por dos el valor.\nNo se deben comparar cifras de dos hospitales distintos como si fueran la misma prueba."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43223458/"
+    }
+   ]
   },
   {
    "id": "43234159",
@@ -2319,7 +3077,22 @@
    "nota": "",
    "doi": "10.1016/j.jtha.2026.12.005",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "El estudio clásico de trombofilia se limita a cinco alteraciones: déficit de antitrombina, de proteína C y de proteína S, factor V Leiden y protrombina G20210A. Los paneles genéticos permiten estudiar muchos genes a la vez y se están usando más, con poca evidencia clínica.",
+    "poblacion": "Pacientes con TEV en los que se plantea un estudio de trombofilia hereditaria.",
+    "intervencion": "Comunicado conjunto de dos subcomités científicos de la ISTH. Repasa beneficios y dificultades de los paneles y presenta un consenso multidisciplinar entre laboratorio, genética, investigación y clínica.",
+    "resultados": "Parte de que las pruebas clásicas tienen limitaciones importantes y de que las guías actuales ya las reservan para pacientes bien seleccionados.\nReconoce que los paneles se usan cada vez más, pero que la evidencia sobre su uso clínico sigue siendo limitada.\nEl abstract no detalla en qué pacientes los aconseja el consenso.",
+    "seguridad": "",
+    "limitaciones": "Es un acuerdo de expertos, sin graduación formal de la evidencia en el abstract.\nComentario basado solo en el resumen: las indicaciones concretas hay que consultarlas en el texto completo.",
+    "implicacion": "Un panel no debe pedirse de rutina tras una TEV. Antes de solicitarlo, la pregunta útil es si el resultado cambiaría la duración del tratamiento o el consejo a la familia.\nComo valoración que no procede del documento, donde más puede aportar es en trombosis a edad temprana, familias con muchos casos o déficits de antitrombina, proteína C o S sin causa aclarada. Hace falta contar con alguien que interprete variantes de significado incierto y pueda explicarlas."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43234159/"
+    }
+   ]
   },
   {
    "id": "43240831",
@@ -2348,7 +3121,22 @@
    "nota": "",
    "doi": "10.1016/j.jtha.2026.12.011",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Los ensayos de TEV miden recurrencia, hemorragia y muerte. Para quien la ha sufrido, otras consecuencias pueden pesar tanto o más, y cada estudio las recoge a su manera.",
+    "poblacion": "41 entrevistas en ocho países: 33 a pacientes con TVP o TEP previos y 8 a profesionales.",
+    "intervencion": "Estudio cualitativo con entrevistas semiestructuradas, paso previo para acordar un conjunto mínimo de desenlaces internacional.",
+    "resultados": "Los participantes confirmaron la importancia de la recurrencia, la hemorragia y la muerte, y añadieron cuatro áreas:\nVolver a la actividad, al papel y a los planes de vida anteriores.\nLa carga del tratamiento, sus restricciones y las preferencias.\nLos síntomas crónicos: cansancio, falta de aire y secuelas en la pierna.\nEl impacto psicológico: miedo a la recurrencia, ansiedad y pérdida de confianza.\nLos describieron como problemas encadenados, no aislados.",
+    "seguridad": "",
+    "limitaciones": "La investigación cualitativa explora qué importa, no con qué frecuencia ocurre.\nLos participantes se eligieron de forma intencionada; quienes aceptan una entrevista pueden ser los más afectados.\nAún no es la lista definitiva de desenlaces.",
+    "implicacion": "Tiene una aplicación inmediata en la consulta: añadir a la revisión de los 3 meses unas preguntas sobre la vuelta a la actividad, el cansancio, la falta de aire, el miedo a recaer y cómo se lleva el tratamiento.\nPoner nombre al miedo a la recurrencia y dar información clara suele ayudar. Una disnea que persiste obliga además a descartar enfermedad tromboembólica crónica."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240831/"
+    }
+   ]
   },
   {
    "id": "42487451",
@@ -2391,7 +3179,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "El riesgo de tromboembolia venosa (TEV) en el cáncer de mama se conoce bien durante el tratamiento, pero menos en los años siguientes, cuando la paciente ya está en revisiones o ha vuelto a atención primaria.",
+    "poblacion": "112.522 supervivientes de cáncer de mama operadas, del seguro nacional de salud de Corea (2010-2016), emparejadas 1:3 con mujeres sin cáncer. Se excluyó a las que tenían cáncer o TEV previos.",
+    "intervencion": "Cohorte retrospectiva con un seguimiento medio de 7,4 años. Modelo de Fine y Gray con la muerte como riesgo competitivo y análisis por periodos desde el diagnóstico.",
+    "resultados": "3.621 episodios de TEV en las supervivientes: sHR 1,68 (IC 95 %: 1,61-1,75) frente a las mujeres sin cáncer.\nEl exceso se concentró en el primer año: sHR 7,78 (6,88-8,80). Después del primer año bajó a 1,34 (1,28-1,40), pero no desapareció.\nEn el análisis a partir del primer año, los taxanos se asociaron a más riesgo (sHR 1,73; 1,57-1,91) y las antraciclinas, en el límite (sHR 1,11; 1,00-1,23).",
+    "seguridad": "",
+    "limitaciones": "Datos administrativos: los diagnósticos dependen de la codificación.\nLas supervivientes se someten a más pruebas, sobre todo el primer año, y eso puede descubrir más trombosis.\nEl abstract no aporta el riesgo absoluto comparado ni aclara el papel de la hormonoterapia o del catéter venoso. Población solo coreana.",
+    "implicacion": "El antecedente de cáncer de mama sigue contando años después al valorar el riesgo en una cirugía, una inmovilización o un viaje largo, aunque con un peso mucho menor que durante el primer año.\nNo justifica profilaxis prolongada en todas. Sí refuerza explicar los síntomas de alarma durante el primer año, en especial a quienes reciben taxanos."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42487451/"
+    }
+   ]
   },
   {
    "id": "42790256",
@@ -2436,7 +3239,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "El ictus isquémico en una persona con cáncer activo responde a menudo a un estado de hipercoagulabilidad, y no está claro si prevenir el siguiente con antiagregantes o con anticoagulantes.",
+    "poblacion": "311 adultos con cáncer activo e ictus isquémico de un solo centro académico (2015-2021). Recibieron antiagregantes 237 (76,2 %) y anticoagulación 69 (22,2 %).",
+    "intervencion": "Estudio retrospectivo: el tratamiento lo eligió cada médico. Se compararon los grupos con ponderación por probabilidad inversa de tratamiento y riesgos competitivos. Desenlace principal: nuevo ictus isquémico en 180 días.",
+    "resultados": "Se anticoaguló más a quien tenía metástasis (OR 8,39; IC 95 %: 3,86-18,25) o infartos en circulación anterior y posterior a la vez (OR 5,77; 3,23-10,31).\nTras ponderar, la anticoagulación se asoció a menos ictus recurrente: sHR 0,31 (0,19-0,52).",
+    "seguridad": "Con anticoagulación hubo más hemorragia mayor (13,0 % frente a 5,1 %), más TEV (23,2 % frente a 5,5 %) y más mortalidad (55,1 % frente a 25,7 %). Los autores lo atribuyen a una enfermedad más avanzada.",
+    "limitaciones": "Los dos grupos eran muy distintos de partida, y la ponderación solo corrige lo que se midió.\nCon una mortalidad del 55,1 %, hay menos tiempo para sufrir otro ictus; el análisis de riesgos competitivos atenúa el problema, pero no lo elimina.\nSolo 69 pacientes anticoagulados, en un único centro.",
+    "implicacion": "No permite recomendar anticoagulación a todo paciente con cáncer e ictus. Apoya individualizarla cuando hay datos de hipercoagulabilidad (metástasis, infartos en varios territorios, TEV asociada) y el riesgo de sangrado es asumible, en una decisión compartida entre neurología, oncología y quien lleve la anticoagulación.\nSi hay otra indicación clara, como fibrilación auricular o TEV, manda esa indicación."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42790256/"
+    }
+   ]
   },
   {
    "id": "43187048",
@@ -2464,7 +3282,9 @@
    "nota": "",
    "doi": "10.1002/ajh.70567",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "43196142",
@@ -2493,7 +3313,22 @@
    "nota": "",
    "doi": "10.1177/10600280261515131",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Muchos hombres con cáncer de próstata avanzado toman un inhibidor de la vía del receptor androgénico y un ACOD a la vez. Enzalutamida y apalutamida inducen enzimas que podrían reducir el efecto del anticoagulante.",
+    "poblacion": "Estudios de abiraterona, enzalutamida, apalutamida y darolutamida combinados con apixabán, rivaroxabán, edoxabán o dabigatrán. La cohorte clínica principal incluye 2.997 pacientes.",
+    "intervencion": "Revisión narrativa de estudios farmacocinéticos, modelos por ordenador y datos clínicos, con búsqueda hasta septiembre de 2026.",
+    "resultados": "Según modelos, la enzalutamida reduciría la exposición a apixabán en torno al 31 % y a rivaroxabán en torno al 45 %. No se ha confirmado en personas.\nEn la cohorte, los ACOD no se asociaron a más trombosis que otros anticoagulantes con enzalutamida o apalutamida: HR 0,83 (IC 95 %: 0,36-1,93).\nLa enzalutamida apenas modificó el edoxabán (cociente de AUC de 1,03, en 8 personas) y la darolutamida no alteró el dabigatrán.",
+    "seguridad": "Hemorragia con abiraterona y ACOD: HR 1,16 (0,10-13,99), una estimación demasiado imprecisa para sacar conclusiones.",
+    "limitaciones": "El intervalo de 0,36 a 1,93 no excluye casi el doble de trombosis: la falta de diferencia no es una prueba de seguridad.\nLos ACOD se analizaron como grupo, y eso puede ocultar un problema con uno concreto.\nRevisión narrativa, sin datos propios.",
+    "implicacion": "La interacción es plausible, pero no está demostrada clínicamente. Con enzalutamida o apalutamida, edoxabán o dabigatrán dependen menos de CYP3A4, y la HBPM evita el problema.\nSi el paciente ya toma apixabán o rivaroxabán, la decisión depende del riesgo trombótico; con una TEV reciente, es prudente cambiar o consultar con farmacia. Abiraterona y darolutamida no son inductores potentes."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43196142/"
+    }
+   ]
   },
   {
    "id": "43216615",
@@ -2536,7 +3371,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "El dímero D excluye bien la TEV, pero confirma mal. Se buscan marcadores que lo complementen, y la inflamación y el complemento son candidatos lógicos.",
+    "poblacion": "Dos cohortes de descubrimiento, con 96 pacientes de urgencias con sospecha de TEV y 284 personas entre pacientes que ya habían terminado la anticoagulación y controles, más una cohorte independiente de urgencias con 200 pacientes.",
+    "intervencion": "Análisis de 371 proteínas del plasma, comprobación de las candidatas con espectrometría de masas y replicación en la tercera cohorte.",
+    "resultados": "El componente C9 del complemento se asoció a TEV aguda (OR 2,56 por desviación estándar; IC 95 %: 1,55-4,61) y a TEV previa (OR 1,46; 1,13-1,90). La asociación con la aguda se replicó (OR 2,56; 1,78-3,83).\nAñadir C9 al dímero D subió la AUC de 0,82 a 0,89 en la primera cohorte de urgencias y de 0,85 a 0,88 en la de replicación.",
+    "seguridad": "",
+    "limitaciones": "La mejora en la cohorte de replicación es pequeña y los intervalos se solapan.\nSin punto de corte definido ni impacto medido en las decisiones.\nC9 es un reactante inflamatorio: puede elevarse en una infección o un cáncer, que son justo los casos en que también falla el dímero D.",
+    "implicacion": "No cambia nada en la práctica actual: no hay una prueba clínica disponible ni un umbral.\nSu interés es de investigación. Apunta a que el complemento participa en la TEV, y a una posible utilidad futura en pacientes con probabilidad clínica alta, donde el dímero D aporta menos."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43216615/"
+    }
+   ]
   },
   {
    "id": "43149716",
@@ -2589,6 +3439,21 @@
      "relacion": "relacionado",
      "motivo": "Metaanálisis y modelo de riesgo sobre el mismo problema, la trombosis asociada al PICC en pacientes con cáncer."
     }
+   ],
+   "detalle": {
+    "contexto": "El catéter central de inserción periférica (PICC) facilita la quimioterapia, pero puede trombosar la vena. Casi todos los factores de riesgo conocidos dependen del paciente; este estudio señala uno que depende de la organización: cuánto se espera entre colocar el catéter e iniciar el tratamiento.",
+    "poblacion": "2.659 pacientes con cáncer de mama y PICC de tres hospitales terciarios de Hunan (China), entre 2019 y 2023, con al menos una ecografía Doppler antes de retirarlo.",
+    "intervencion": "Estudio observacional. Un modelo de bosque aleatorio ordenó los predictores y una regresión logística identificó los factores independientes.",
+    "resultados": "Trombosis asociada al PICC en el 5,53 %.\nQuimioterapia en las primeras 24 horas tras colocar el catéter: OR 3,00 (IC 95 %: 2,09-4,29).\nOtros factores: catéter venoso central previo (OR 3,28; 1,29-8,28), docetaxel (OR 1,73; 1,03-2,91) y pirarubicina (OR 1,71; 1,18-2,48).\nLa hipertensión apareció como factor protector (OR 0,49; 0,25-0,97), un resultado difícil de explicar que invita a la cautela con todo el modelo.",
+    "seguridad": "",
+    "limitaciones": "Retrospectivo y exploratorio. Quien recibe quimioterapia el mismo día puede ser distinto de quien espera, por urgencia o por extensión del tumor.\nEl abstract no aclara si las trombosis eran sintomáticas o hallazgos de la ecografía.\nExigir una ecografía previa a la retirada puede seleccionar a pacientes con síntomas. Falta validación externa.",
+    "implicacion": "Si el calendario lo permite, parece razonable no encadenar la colocación del PICC y el primer ciclo en el mismo día, pero sin retrasar por ello un tratamiento urgente.\nPesan más las medidas con mejor respaldo: el calibre adecuado, la punta bien situada, evitar catéteres innecesarios y valorar un reservorio cuando el tratamiento va a ser largo."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43149716/"
+    }
    ]
   },
   {
@@ -2633,7 +3498,22 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La TEV posoperatoria es una causa importante de muerte en cirugía oncológica. Un buen modelo de predicción permitiría decidir a quién prolongar la profilaxis; la revisión examina si los que hay son fiables.",
+    "poblacion": "11 estudios y 8.207 pacientes operados de tumores malignos abdominales o pélvicos. Búsqueda hasta septiembre de 2025 en cuatro bases de datos, incluida una china.",
+    "intervencion": "Revisión sistemática y metaanálisis de modelos multivariables. Dos revisores extrajeron los datos con CHARMS y valoraron el riesgo de sesgo con PROBAST.",
+    "resultados": "Incidencia agrupada de TEV posoperatoria: 8,4 % (IC 95 %: 7,8-9,1).\nAUC agrupada: 0,81 (0,76-0,85), con heterogeneidad importante (I² = 72 %).\nPredictores repetidos: quimioterapia (OR 1,87; 1,28-2,75), índice de masa corporal (OR 2,04; 1,07-3,89), dímero D elevado (OR 1,51; 1,28-1,78), hipertensión, edad avanzada y transfusión durante la cirugía.",
+    "seguridad": "",
+    "limitaciones": "La AUC es engañosa: 8 de los 11 estudios (73 %) tenían alto riesgo de sesgo en el análisis, y solo 2 (18 %) tenían un tamaño muestral suficiente. Los modelos así construidos suelen funcionar peor en pacientes nuevos.\nSolo 5 de 11 (45 %) aportaban validación externa.\nEl abstract no informa de la calibración, es decir, de si el riesgo predicho coincide con el real.",
+    "implicacion": "Ninguno de estos modelos está listo para decidir por sí solo la profilaxis. Sirven de recordatorio de qué factores mirar.\nMientras tanto, lo prudente es seguir las guías de profilaxis en cirugía mayor oncológica y la escala que ya use el centro, e individualizar la duración según el riesgo de sangrado."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43171037/"
+    }
+   ]
   },
   {
    "id": "43160340",
@@ -2695,6 +3575,25 @@
      "relacion": "relacionado",
      "motivo": "FLAURA2 aporta la comparación directa de osimertinib más quimioterapia con osimertinib; la HR de progresión es la misma (0,62)."
     }
+   ],
+   "detalle": {
+    "contexto": "El tratamiento de primera línea del cáncer de pulmón no microcítico (CPNM) con mutación de EGFR se está intensificando. Para quien atiende trombosis, el interés está en la toxicidad: una de las combinaciones más eficaces lleva asociado un riesgo de TEV poco habitual.",
+    "poblacion": "30 ensayos aleatorizados en adultos con CPNM avanzado y mutación de EGFR sin tratamiento previo; 28 entraron en la red principal, con 7.817 pacientes para supervivencia libre de progresión y 7.551 para supervivencia global.",
+    "intervencion": "Revisión sistemática y metaanálisis en red de efectos aleatorios, con 15 opciones de tratamiento. Búsqueda hasta el 30 de septiembre de 2026 y riesgo de sesgo con RoB 2.",
+    "resultados": "Supervivencia global frente a osimertinib: amivantamab más lazertinib, HR 0,75 (IC 95 %: 0,59-0,95); osimertinib más quimioterapia, HR 0,77 (0,60-0,99).\nEntre ambas, la comparación indirecta no fue concluyente: HR 1,03 (0,73-1,45).",
+    "seguridad": "TEV asociada a amivantamab en el 37 %, de grado ≥3 en el 11 %.\nEfectos adversos de grado ≥3: 80 % frente a 52 % con amivantamab más lazertinib, y 70 % frente a 34 % con osimertinib más quimioterapia.",
+    "limitaciones": "La trombosis no era el objetivo del metaanálisis: la cifra del 37 % se da sin intervalo de confianza y sin detallar la profilaxis.\nLa comparación entre las dos estrategias intensificadas es indirecta.\nLa supervivencia libre de progresión se estimó con poca precisión.",
+    "implicacion": "Si se elige amivantamab más lazertinib, la profilaxis antitrombótica debe plantearse desde el primer día y no después del primer episodio; los ensayos en curso la recomiendan durante los 4 primeros meses.\nEl riesgo trombótico y hemorrágico del paciente es un argumento legítimo al escoger entre dos opciones con una supervivencia parecida, y conviene llevarlo al comité de tumores."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43160340/"
+    },
+    {
+     "titulo": "Revisión sobre TEV con amivantamab más lazertinib (profilaxis de 4 meses)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13915043/"
+    }
    ]
   },
   {
@@ -2737,7 +3636,26 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Quienes superaron un cáncer en la infancia arrastran efectos tardíos del tratamiento. La TEV se había estudiado sobre todo con datos comunicados por los propios pacientes; aquí se confirmó con la historia clínica.",
+    "poblacion": "5.229 supervivientes de cáncer infantil, al menos 5 años después del diagnóstico, de la cohorte St. Jude Lifetime, y 737 controles de la comunidad. Mediana de edad en la evaluación de 29,6 años en los supervivientes y 31,1 en los controles.",
+    "intervencion": "Cohorte retrospectiva con seguimiento clínico prospectivo. Se contó la TEV tardía, aparecida 5 años o más después del diagnóstico, de gravedad moderada o mayor.",
+    "resultados": "TEV tardía en 94 supervivientes (1,8 %; IC 95 %: 1,5-2,2) y en 5 controles (0,7 %; 0,2-1,6); p = 0,02. El 68 % tuvo la primera antes de los 40 años.\nIncidencia acumulada a los 45 años de edad: 3,6 % frente a 1,2 %.\nPor diagnóstico, la más alta fue la del linfoma de Hodgkin: 7,6 % (4,5-11,8) a los 35 años del diagnóstico.\nFactores asociados: radioterapia torácica (OR 2,0; 1,01-4,0), radioterapia abdominal (OR 2,2; 1,04-4,8) y uso de hormonas sexuales (OR 2,2; 1,2-3,7). Haber tenido una trombosis durante el tratamiento no se asoció a la tardía.",
+    "seguridad": "",
+    "limitaciones": "Son pocos episodios y varios intervalos rozan el 1. Además, la radiación combinada de tórax y abdomen no se asoció a más riesgo (OR 1,2; 0,7-2,0), lo que no encaja con un efecto de dosis.\nNo se comprobó si las hormonas se tomaban antes de la trombosis.\nLos supervivientes se vigilan más que los controles. No se recogieron trombofilias ni anticoagulación.",
+    "implicacion": "En un adulto joven con TEV, preguntar por un cáncer en la infancia y por la radioterapia recibida es sencillo y poco habitual.\nEl riesgo absoluto es bajo y no justifica profilaxis continua, pero sí tenerlo en cuenta en cirugías, inmovilización o embarazo, y al elegir anticonceptivos o terapia hormonal, sobre todo tras un linfoma de Hodgkin."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42815881/"
+    },
+    {
+     "titulo": "Texto completo en PubMed Central",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13832414/"
+    }
+   ]
   },
   {
    "id": "43171233",
@@ -2765,7 +3683,22 @@
    "nota": "",
    "doi": "10.1182/hematology.2026000792",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "La hematopoyesis clonal es la presencia de mutaciones mieloides en la sangre sin criterios de neoplasia. Se ha relacionado con la enfermedad cardiovascular aterosclerótica, y ahora se estudia su papel en la TEV.",
+    "poblacion": "Adultos con TEV en los que se detecta, o podría detectarse, una hematopoyesis clonal.",
+    "intervencion": "Revisión educativa de la American Society of Hematology sobre mecanismos, frecuencia y pronóstico.",
+    "resultados": "Hay una asociación cada vez más reconocida entre hematopoyesis clonal y TEV, sobre todo con mutaciones en JAK2 y TET2.\nEl mecanismo que se propone es una combinación de inflamación y trombosis.\nSigue sin saberse si aumenta la recurrencia de la TEV o el sangrado con anticoagulantes, que es lo que decidiría el tratamiento.",
+    "seguridad": "",
+    "limitaciones": "Revisión narrativa. Este comentario se basa solo en el resumen, que no aporta cifras.\nLa hematopoyesis clonal aumenta con la edad, igual que la TEV: parte de la asociación podría deberse a eso.",
+    "implicacion": "No hay base para buscar mutaciones de forma sistemática tras una TEV.\nSí conviene estudiar JAK2 cuando el hemograma sugiere una neoplasia mieloproliferativa o la trombosis es esplácnica sin causa clara.\nSi aparece una hematopoyesis clonal por casualidad, lo adecuado es derivar a hematología, controlar los factores de riesgo cardiovascular y decidir la anticoagulación con los criterios de siempre."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43171233/"
+    }
+   ]
   },
   {
    "id": "43172078",
@@ -2793,7 +3726,22 @@
    "nota": "",
    "doi": "10.1016/j.soncn.2026.152434",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": {
+    "contexto": "Elegir entre un reservorio implantable, un PICC o un catéter Hickman condiciona las complicaciones de todo el tratamiento oncológico, incluida la trombosis.",
+    "poblacion": "9 estudios publicados entre 2020 y 2024 en adultos con cáncer y un acceso venoso.",
+    "intervencion": "Revisión sistemática con síntesis narrativa, registrada en PROSPERO. Búsqueda en PubMed, Scopus y CINAHL; calidad valorada con CASPe y certeza con GRADE.",
+    "resultados": "Los reservorios tuvieron menos complicaciones y más satisfacción que los PICC y los catéteres Hickman.\nLas complicaciones más frecuentes fueron infección, trombosis y flebitis, y muchas se podían prevenir con protocolos, formación y educación del paciente.\nTambién se asociaron a mejor calidad de vida y a menor coste relacionado con el catéter.",
+    "seguridad": "",
+    "limitaciones": "No hay metaanálisis ni cifras de trombosis en el abstract: no se puede cuantificar la ventaja.\nSolo nueve estudios, heterogéneos.\nEl reservorio se suele poner para tratamientos más largos y a pacientes en mejor estado, lo que puede explicar parte de la diferencia.",
+    "implicacion": "Para tratamientos de varios meses, apoya proponer un reservorio antes que un PICC, sobre todo si hay antecedentes de trombosis o una escala de riesgo alta.\nLa decisión depende también de la duración prevista, el fármaco, las venas del paciente y la urgencia. Retirar el catéter en cuanto deja de hacer falta es la medida más sencilla para evitar trombosis."
+   },
+   "detalleFuentes": [
+    {
+     "titulo": "Resumen del artículo en PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43172078/"
+    }
+   ]
   },
   {
    "id": "43084330",
@@ -2846,7 +3794,9 @@
      "relacion": "confirma",
      "motivo": "Abelacimab, otro inhibidor del factor XI en dosis única, también previno la TEV tras artroplastia de rodilla con poca hemorragia."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "43122953",
@@ -2890,7 +3840,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42669043",
@@ -2943,7 +3895,9 @@
      "relacion": "matiza",
      "motivo": "En ADAPT-TAVR la reducción de trombosis valvular con edoxabán no fue significativa frente a la doble antiagregación."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42998669",
@@ -3005,7 +3959,9 @@
      "relacion": "relacionado",
      "motivo": "Estudio preclínico y de fase 1 de los mismos dos anticuerpos."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42594225",
@@ -3056,7 +4012,9 @@
      "relacion": "contradice",
      "motivo": "El metaanálisis de ensayos de 2008 encontró más TEV con agentes eritropoyéticos (RR 1,57); aquí la asociación desaparece tras el ajuste."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42412361",
@@ -3098,7 +4056,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "43116826",
@@ -3149,7 +4109,9 @@
      "relacion": "matiza",
      "motivo": "En el ensayo aleatorizado MPN-RC 112, interferón e hidroxiurea no difirieron en episodios trombóticos; la ventaja de esta cohorte es sobre un compuesto que incluye la muerte."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "41552715",
@@ -3192,7 +4154,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42095240",
@@ -3222,7 +4186,9 @@
    "nota": "",
    "doi": "10.3324/haematol.2026.301040",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "43117466",
@@ -3273,7 +4239,9 @@
      "relacion": "confirma",
      "motivo": "COBRRA, aleatorizado, también encontró menos hemorragia con apixabán. El metaanálisis podría incluirlo, así que no son del todo independientes."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "43072690",
@@ -3334,7 +4302,9 @@
      "relacion": "confirma",
      "motivo": "La cohorte de 2020, con 96 pacientes, tampoco encontró más hemorragia intracraneal con los anticoagulantes orales directos."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "43102749",
@@ -3376,7 +4346,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42623680",
@@ -3427,7 +4399,9 @@
      "relacion": "contradice",
      "motivo": "El análisis de 2018 no encontró beneficio de la hidroxiurea en la recurrencia esplácnica; aquí la citorreducción en conjunto sí se asocia a menos recurrencia."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "43104549",
@@ -3457,7 +4431,9 @@
    "nota": "Revisión narrativa incluida como referencia de contexto, no como hallazgo con datos propios.",
    "doi": "10.1186/s40364-026-01028-5",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "43056324",
@@ -3499,7 +4475,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "43057126",
@@ -3551,7 +4529,9 @@
      "relacion": "confirma",
      "motivo": "Una cohorte española de 2014 ya describía un manejo ambulatorio seguro, sobre todo en la embolia incidental."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "43053278",
@@ -3593,7 +4573,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42574295",
@@ -3644,7 +4626,9 @@
      "relacion": "relacionado",
      "motivo": "En HI-PRO, con TEV provocada y factores de riesgo persistentes, recurrió el 10,0 % con placebo; también cuestiona que el riesgo sea siempre bajo."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42611791",
@@ -3686,7 +4670,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "43013818",
@@ -3753,7 +4739,9 @@
      "relacion": "matiza",
      "motivo": "En EPCAT II la aspirina no fue inferior, pero todos los pacientes habían recibido antes 5 días de rivaroxabán."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "43032915",
@@ -3782,7 +4770,9 @@
    "nota": "Solo se confirmó literalmente el resumen en lenguaje llano (plain language summary); no el abstract científico completo. NCT06866964.",
    "doi": "10.1080/14796694.2026.2759456",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42971251",
@@ -3834,7 +4824,9 @@
      "relacion": "confirma",
      "motivo": "El estudio MEGA ya describía mayor riesgo de trombosis en pacientes con cáncer portadores de factor V Leiden."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42970177",
@@ -3878,7 +4870,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42982053",
@@ -3907,7 +4901,9 @@
    "nota": "Abstract marcado como 'Not applicable' en PubMed por ser editorial.",
    "doi": "10.1055/a-2997-0434",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42994412",
@@ -3951,7 +4947,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42995106",
@@ -3981,7 +4979,9 @@
    "nota": "",
    "doi": "10.1016/j.ejim.2026.107272",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42960050",
@@ -4026,7 +5026,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42644221",
@@ -4080,7 +5082,9 @@
      "relacion": "relacionado",
      "motivo": "Misma estrategia, inhibir el factor XI para prevenir la TEV posoperatoria, en artroplastia de rodilla."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42928572",
@@ -4134,7 +5138,9 @@
      "relacion": "relacionado",
      "motivo": "Es un análisis post hoc del ensayo AVERT."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42839680",
@@ -4179,7 +5185,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42947155",
@@ -4221,7 +5229,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42866706",
@@ -4265,7 +5275,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42904155",
@@ -4324,7 +5336,9 @@
      "relacion": "confirma",
      "motivo": "El estudio coreano tampoco encontró asociación independiente entre agentes eritropoyéticos y trombosis."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42904160",
@@ -4368,7 +5382,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42944583",
@@ -4411,7 +5427,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42946280",
@@ -4442,7 +5460,9 @@
    "nota": "",
    "doi": "10.1016/j.critrevonc.2026.105677",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42961730",
@@ -4485,7 +5505,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42921757",
@@ -4527,7 +5549,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42913285",
@@ -4572,7 +5596,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42906259",
@@ -4615,7 +5641,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42868038",
@@ -4668,7 +5696,9 @@
      "relacion": "relacionado",
      "motivo": "En otra serie de esofagectomías, todas las TEV tras el alta ocurrieron en pacientes sin la profilaxis indicada según Caprini."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42748394",
@@ -4737,7 +5767,9 @@
      "relacion": "matiza",
      "motivo": "El ensayo de fase 2 AXIOMATIC-SSP no había mostrado una reducción sustancial con milvexián."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42893388",
@@ -4781,7 +5813,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42892330",
@@ -4833,7 +5867,9 @@
      "relacion": "confirma",
      "motivo": "ECLAP, aleatorizado, ya mostró menos episodios trombóticos con aspirina en policitemia vera. El metaanálisis podría incluirlo."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42879162",
@@ -4875,7 +5911,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42886002",
@@ -4904,7 +5942,9 @@
    "nota": "",
    "doi": "",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42886105",
@@ -4934,7 +5974,9 @@
    "nota": "Serie relacionada con PMID 42439484, ya comentado el 11-oct-2026.",
    "doi": "10.1016/j.jaccao.2026.09.011",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42888464",
@@ -4980,7 +6022,9 @@
      "relacion": "relacionado",
      "motivo": "OCEANIC-AF, citado en la revisión: más ictus con asundexián que con apixabán en fibrilación auricular."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42888546",
@@ -5024,7 +6068,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42892331",
@@ -5067,7 +6113,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42341875",
@@ -5109,7 +6157,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42816735",
@@ -5155,7 +6205,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42295501",
@@ -5216,7 +6268,9 @@
      "relacion": "relacionado",
      "motivo": "Caravaggio, uno de los ensayos principales de esta comparación: apixabán no inferior a dalteparina."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42250881",
@@ -5262,7 +6316,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42829084",
@@ -5321,7 +6377,9 @@
      "relacion": "confirma",
      "motivo": "En tumores sólidos en conjunto, las mutaciones de KRAS también se asociaron a más trombosis (HR 1,34)."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42275249",
@@ -5349,7 +6407,9 @@
    "nota": "",
    "doi": "10.1182/blood.2025032276",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42431315",
@@ -5402,7 +6462,9 @@
      "relacion": "confirma",
      "motivo": "El ensayo SOME ya mostró que ampliar el cribado con TC no aporta un beneficio clínico relevante en la TEV no provocada."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42755976",
@@ -5436,7 +6498,9 @@
    "nota": "",
    "doi": "",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42826568",
@@ -5466,7 +6530,9 @@
    "nota": "",
    "doi": "10.1016/j.thromres.2026.109854",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42829086",
@@ -5496,7 +6562,9 @@
    "nota": "",
    "doi": "10.1016/j.jtha.2026.09.039",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42832625",
@@ -5527,7 +6595,9 @@
    "nota": "",
    "doi": "10.1161/CIRCULATIONAHA.125.079141",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42833236",
@@ -5582,7 +6652,9 @@
      "relacion": "relacionado",
      "motivo": "PALOMA-3 estudió amivantamab más lazertinib sin bevacizumab en enfermedad refractaria; TEV en el 9-14 %, frente al 17 % de este ensayo."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42837788",
@@ -5611,7 +6683,9 @@
    "nota": "",
    "doi": "",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42841024",
@@ -5639,7 +6713,9 @@
    "nota": "",
    "doi": "10.2147/BCTT.S637558",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42849190",
@@ -5667,7 +6743,9 @@
    "nota": "",
    "doi": "10.1016/j.thromres.2026.109866",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42849684",
@@ -5713,7 +6791,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42855020",
@@ -5757,7 +6837,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42437322",
@@ -5810,7 +6892,9 @@
      "relacion": "confirma",
      "motivo": "El estudio YEARS original ya mostró que el algoritmo descarta la embolia con seguridad; aquí se confirma en pacientes con cáncer."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42439484",
@@ -5849,7 +6933,9 @@
      "relacion": "relacionado",
      "motivo": "Subanálisis del ensayo API-CAT, según su título (abstract no disponible)."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42379243",
@@ -5902,7 +6988,9 @@
      "relacion": "confirma",
      "motivo": "Tasas de recurrencia bajas con ambas dosis, como en API-CAT, aunque el intervalo es muy amplio y no permite descartar diferencias."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42731732",
@@ -5955,7 +7043,9 @@
      "relacion": "matiza",
      "motivo": "Coincide en el mayor riesgo con ipilimumab más nivolumab, pero no ve diferencias entre inmunoterapia y terapia dirigida en conjunto."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42657315",
@@ -5999,7 +7089,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42495897",
@@ -6052,7 +7144,9 @@
      "relacion": "matiza",
      "motivo": "El grupo de Viena ya asoció la subida precoz de PCR con la TEV; aquí la asociación del índice PCR/albúmina queda en el límite de la significación."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42276273",
@@ -6094,7 +7188,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42107707",
@@ -6145,7 +7241,9 @@
      "relacion": "relacionado",
      "motivo": "Los modelos se desarrollaron con pacientes del ensayo AVERT."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42608360",
@@ -6187,7 +7285,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "librexia-acs",
@@ -6255,7 +7355,9 @@
      "relacion": "relacionado",
      "motivo": "Con otro inhibidor del factor XIa sí hubo beneficio, pero en prevención secundaria del ictus no cardioembólico."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42361291",
@@ -6308,7 +7410,9 @@
      "relacion": "relacionado",
      "motivo": "Describe qué se hizo con la anticoagulación al terminar el ensayo API-CAT."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42366807",
@@ -6336,7 +7440,9 @@
    "nota": "",
    "doi": "",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42377292",
@@ -6365,7 +7471,9 @@
    "nota": "",
    "doi": "10.1016/j.jacc.2026.05.033",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42437501",
@@ -6424,7 +7532,9 @@
      "relacion": "matiza",
      "motivo": "En CRISTAL la aspirina no alcanzó la no inferioridad frente a enoxaparina; difieren el comparador y la inclusión de trombosis distales."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42463352",
@@ -6468,7 +7578,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42555406",
@@ -6523,7 +7635,9 @@
      "relacion": "matiza",
      "motivo": "La puntuación de Khorana se diseñó para quimioterapia; en pacientes con inmunoterapia rindió peor que el modelo nuevo."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42568708",
@@ -6574,7 +7688,9 @@
      "relacion": "confirma",
      "motivo": "Rendimiento similar al de la validación original del mismo modelo (índice C 0,67 frente a 0,68)."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42580413",
@@ -6602,7 +7718,9 @@
    "nota": "",
    "doi": "",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42601051",
@@ -6656,7 +7774,9 @@
      "relacion": "relacionado",
      "motivo": "Es un análisis post hoc por subgrupos del ensayo ONCO PE."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42620909",
@@ -6725,7 +7845,9 @@
      "relacion": "relacionado",
      "motivo": "Es uno de los cinco ensayos analizados."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42657006",
@@ -6769,7 +7891,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42706619",
@@ -6799,7 +7923,9 @@
    "nota": "",
    "doi": "10.1002/ajh.70491",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42769446",
@@ -6843,7 +7969,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "warkentin-pf4",
@@ -6880,7 +8008,9 @@
      "relacion": "relacionado",
      "motivo": "Trabajo original sobre la hipermutación que explica los anticuerpos anti-PF4 tras exposición a adenovirus, descrita en la revisión."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42727375",
@@ -6911,7 +8041,9 @@
    "nota": "Corregido el 25-sep: el 22-sep se presentó como estudio clínico; es una encuesta.",
    "doi": "10.1016/j.thromres.2026.109828",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42721543",
@@ -6964,7 +8096,9 @@
      "relacion": "matiza",
      "motivo": "Coincide en la menor recurrencia con los orales directos, pero la diferencia se atenúa al tener en cuenta la mortalidad como riesgo competitivo."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42767263",
@@ -7011,7 +8145,9 @@
      "relacion": "relacionado",
      "motivo": "CASSINI evaluó el mismo fármaco, rivaroxabán 10 mg, en pacientes ambulatorios con cáncer y riesgo alto."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42767508",
@@ -7040,7 +8176,9 @@
    "nota": "",
    "doi": "10.1016/j.jtha.2026.09.020",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42762902",
@@ -7077,7 +8215,9 @@
      "relacion": "relacionado",
      "motivo": "Resultados principales del mismo ensayo."
     }
-   ]
+   ],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42710245",
@@ -7120,7 +8260,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42731247",
@@ -7162,7 +8304,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42735717",
@@ -7204,7 +8348,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42762901",
@@ -7247,7 +8393,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42762903",
@@ -7275,7 +8423,9 @@
    "nota": "",
    "doi": "",
    "resultado": null,
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   },
   {
    "id": "42767509",
@@ -7317,7 +8467,9 @@
     "calculado": [],
     "fuente": "abstract"
    },
-   "relacionados": []
+   "relacionados": [],
+   "detalle": null,
+   "detalleFuentes": []
   }
  ]
 }
