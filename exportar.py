@@ -27,6 +27,10 @@ OMITIDOS = {"paraMi"}
 RESULTADO = ["poblacion", "comparacion", "desenlace", "medida", "valor", "ic", "nivelIc", "p", "grupos", "rar", "nnt"]
 RELACION = {"confirma", "contradice", "matiza", "relacionado"}
 RELACIONADO = ["pmid", "titulo", "cita", "relacion", "motivo"]
+# Comentario en profundidad, en párrafos de texto separados por saltos de línea; "" si no hay nada que decir.
+DETALLE = ["contexto", "poblacion", "intervencion", "resultados", "seguridad", "limitaciones", "implicacion"]
+DETALLE_MINIMO = ["contexto", "resultados", "limitaciones", "implicacion"]
+DETALLE_DESDE = "2027-01-01"  # a partir de esta revisión se avisa si falta en un artículo con abstract
 
 
 def leer(ruta):
@@ -63,11 +67,30 @@ def relacionados(v, propio, ids):
     return sale, mal
 
 
+def detalle(v, fuentes):
+    """Devuelve (detalle, fuentes, problemas). Un comentario mal escrito se omite entero; una fuente mal escrita, solo ella."""
+    if v is None: return None, [], []
+    if not isinstance(v, dict): return None, [], ["detalle no es un objeto"]
+    if set(v) - set(DETALLE): return None, [], [f"detalle con apartados desconocidos: {sorted(set(v) - set(DETALLE))}"]
+    if any(not isinstance(x, str) for x in v.values()): return None, [], ["detalle con valores que no son texto"]
+    faltan = [c for c in DETALLE_MINIMO if not v.get(c, "").strip()]
+    if faltan: return None, [], [f"detalle sin {', '.join(faltan)}"]
+    sale, mal = [], []
+    if not isinstance(fuentes or [], list): fuentes, mal = [], ["detalleFuentes no es una lista"]
+    for x in fuentes or []:
+        if (not isinstance(x, dict) or not isinstance(x.get("titulo"), str) or not x["titulo"].strip()
+                or not isinstance(x.get("url", ""), str) or not re.match(r"(https://\S+)?$", x.get("url", ""))):
+            mal.append(f"fuente del detalle no válida: {str(x)[:80]}"); continue
+        sale.append({"titulo": x["titulo"], "url": x.get("url", "")})
+    if not sale: mal.append("detalle sin fuentes")
+    return {c: v.get(c, "") for c in DETALLE}, sale, mal
+
+
 def articulo(doc, errores, ids, avisos):
     i, d = doc["id"], doc["data"]
     def error(m): errores.append(f"artículo {i}: {m}")
     conocidos = set(TEXTOS) | OMITIDOS | {"pmid", "revision", "imprescindible", "orden", "relevancia", "fuente", "temas", "categorias",
-                                          "resultado", "relacionados"}
+                                          "resultado", "relacionados", "detalle", "detalleFuentes"}
     if set(d) - conocidos:
         error(f"campos nuevos sin describir: {sorted(set(d) - conocidos)}")
     pmid = d.get("pmid") or ""
@@ -98,6 +121,10 @@ def articulo(doc, errores, ids, avisos):
     if mal: avisos.append(f"AVISO: artículo {i}: {mal}; se publica sin resultado")
     sale["relacionados"], mal = relacionados(d.get("relacionados"), pmid, ids)
     avisos += [f"AVISO: artículo {i}: {m}; se omite" for m in mal]
+    sale["detalle"], sale["detalleFuentes"], mal = detalle(d.get("detalle"), d.get("detalleFuentes"))
+    avisos += [f"AVISO: artículo {i}: {m}" + ("; se publica sin comentario en profundidad" if sale["detalle"] is None else "") for m in mal]
+    if d.get("detalle") is None and d.get("fuente") == "abstract" and (d.get("revision") or "") >= DETALLE_DESDE:
+        avisos.append(f"AVISO: artículo {i}: falta el comentario en profundidad (detalle)")
     return sale
 
 

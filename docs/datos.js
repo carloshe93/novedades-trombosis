@@ -18,6 +18,18 @@ const Datos = (() => {
     return titulo && { pmid: /^\d+$/.test(pmid) ? pmid : "", id: txt(r.id), titulo, cita: txt(r.cita), relacion: txt(r.relacion), motivo: txt(r.motivo) };
   }
 
+  /* Comentario en profundidad: apartados de texto, con un párrafo por línea. */
+  const APARTADOS = ["contexto", "poblacion", "intervencion", "resultados", "seguridad", "limitaciones", "implicacion"];
+  function detalle(v) {
+    if (!v || typeof v !== "object") return null;
+    const o = {}; APARTADOS.forEach(k => { const t = txt(v[k]); if (t) o[k] = t; });
+    return Object.keys(o).length ? o : null;
+  }
+  function fuenteDetalle(f) {
+    const titulo = txt(f && f.titulo), url = txt(f && f.url);
+    return titulo && { titulo, url: /^https:\/\/\S+$/.test(url) ? url : "" };
+  }
+
   function normalizar(bruto) {
     if (!bruto || !Array.isArray(bruto.articulos)) throw new Error("El archivo no contiene una lista de artículos.");
     if (bruto.version !== 1) throw new Error("Este archivo necesita una versión más nueva de la app.");
@@ -36,6 +48,7 @@ const Datos = (() => {
         temas: lista(a.categorias).length ? lista(a.categorias) : [SIN],
         subtemas: lista(a.subtemas), guia: a.guia === true || lista(a.temas).includes("guia"),
         resultado: resultado(a.resultado), relacionados: (Array.isArray(a.relacionados) ? a.relacionados : []).map(relacionado).filter(Boolean),
+        detalle: detalle(a.detalle), detalleFuentes: (Array.isArray(a.detalleFuentes) ? a.detalleFuentes : []).map(fuenteDetalle).filter(Boolean),
         imprescindible: a.imprescindible === true, orden: Number.isFinite(a.orden) ? a.orden : null };
     });
     if (!articulos.length) throw new Error("El archivo no contiene ningún artículo.");

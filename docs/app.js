@@ -47,7 +47,7 @@
     D = d; TEMAS = d.temas; SUBS = d.subtemas;
     porId = new Map(d.articulos.map(a => [a.id, a]));
     d.articulos.forEach(a => { a.tipo = deducirTipo(a); });
-    d.articulos.forEach(a => { a.busca = norm([a.titular,a.mensaje,a.dato,a.ojo,a.cita,a.diseno,a.pmid,a.doi,a.nota].concat(a.resultado ? [a.resultado.poblacion, a.resultado.comparacion, a.resultado.desenlace] : []).join(" ")); });
+    d.articulos.forEach(a => { a.busca = norm([a.titular,a.mensaje,a.dato,a.ojo,a.cita,a.diseno,a.pmid,a.doi,a.nota].concat(a.resultado ? [a.resultado.poblacion, a.resultado.comparacion, a.resultado.desenlace] : [], a.detalle ? Object.values(a.detalle) : []).join(" ")); });
     const revs = Array.from(new Set(d.articulos.map(a => a.revision))).sort().reverse();
     D.revs = revs;
     if (!revs.includes(F.rev)) F.rev = "";
@@ -197,6 +197,22 @@
     return s;
   }
 
+  const APARTADO = {contexto:"Por qué importa", poblacion:"A quién se estudió", intervencion:"Qué se hizo", resultados:"Qué se encontró", seguridad:"Seguridad", limitaciones:"Limitaciones", implicacion:"Qué hacer con esto"};
+  function bloqueDetalle(a) {
+    const s = el("section", "res det"); s.appendChild(el("h2", null, "En profundidad"));
+    Object.keys(APARTADO).forEach(k => {
+      if (!a.detalle[k]) return;
+      s.appendChild(el("h3", null, APARTADO[k]));
+      a.detalle[k].split(/\n+/).forEach(t => { if (t.trim()) s.appendChild(el("p", null, t.trim())); });
+    });
+    if (a.detalleFuentes.length) {
+      s.appendChild(el("h3", null, "Fuentes")); const ul = el("ul");
+      a.detalleFuentes.forEach(f => { const li = el("li"), x = el(f.url ? "a" : "span", null, f.titulo); if (f.url) { x.href = f.url; x.rel = "noopener"; } li.appendChild(x); ul.appendChild(li); });
+      s.appendChild(ul);
+    }
+    return s;
+  }
+
   const RELACION = {confirma:["Confirma", "Lo confirma"], contradice:["Contradice", "Lo contradice"], matiza:["Matiza", "Lo matiza"], relacionado:["Relacionado", "Relacionado"]};
   function bloqueRelacionados(a) {
     const suyos = a.relacionados, vistos = new Set(suyos.map(r => r.id || r.pmid));
@@ -245,6 +261,7 @@
     if (a.mensaje) c.appendChild(el("p", "l", a.mensaje));
     if (a.ojo) { const l = el("dl"); l.appendChild(el("dt", null, "Limitaciones")); l.appendChild(el("dd", null, a.ojo)); c.appendChild(l); }
     if (a.resultado) c.appendChild(bloqueResultado(a.resultado));
+    if (a.detalle) c.appendChild(bloqueDetalle(a));
     const otros = bloqueRelacionados(a); if (otros) c.appendChild(otros);
     const dl = el("dl");
     [[a.resultado ? "Más datos" : "Dato clave", a.resultado && /^no verificado/i.test(a.dato) ? "" : a.dato], ["Muestra", a.n], ["Nota", a.nota], ["Cita", a.cita], ["PMID", a.pmid], ["DOI", a.doi],

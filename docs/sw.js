@@ -1,5 +1,5 @@
 /* Guarda la app para abrirla sin conexión. Los artículos nuevos no pasan por aquí: los descarga y guarda datos.js. */
-const CACHE = "trombosis-7534cd1706e3", ARCHIVOS = ["app.js", "citas.js", "config.js", "datos-iniciales.js", "datos.js", "estilo.css", "icono-180.png", "icono-192.png", "icono-512.png", "index.html", "manifest.webmanifest", "mio.js", "movil-web.js", "referencias.js", "source-sans-3-LICENSE.txt", "source-sans-3.woff2"];
+const CACHE = "trombosis-0bc2ff88be54", ARCHIVOS = ["app.js", "citas.js", "config.js", "datos-iniciales.js", "datos.js", "estilo.css", "icono-180.png", "icono-192.png", "icono-512.png", "index.html", "manifest.webmanifest", "mio.js", "movil-web.js", "referencias.js", "source-sans-3-LICENSE.txt", "source-sans-3.woff2"];
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE)
   .then(c => c.addAll(ARCHIVOS.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys()
